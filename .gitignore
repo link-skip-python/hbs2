@@ -1,0 +1,5 @@
+.godot/
+build/
+native/bin/*.pdb
+native/obj/
+*.tmp
