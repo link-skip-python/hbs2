@@ -3,7 +3,8 @@ extends RefCounted
 
 enum Kind { PARK, DOWNTOWN, MIDTOWN, WATERFRONT, SUBURB, DOCKS, HOSPITAL, POLICE, MALL }
 
-const N := 7
+const N := 5
+const C := N / 2
 const WALK := 4.5
 const AVENUE := 20.0
 const STREET := 13.0
@@ -28,14 +29,14 @@ var quay: float
 func _init() -> void:
 	var rng := RandomNumberGenerator.new()
 	rng.seed = 2026
-	var avenues := [0, 3, 4, 7]
+	var avenues := [0, C, C + 1, N]
 	for axis in 2:
 		var widths := PackedFloat32Array()
 		var sizes := PackedFloat32Array()
 		for k in N + 1:
 			widths.append(AVENUE if k in avenues else STREET)
 		for k in N:
-			sizes.append(rng.randf_range(62.0, 84.0) if k != 3 else 90.0)
+			sizes.append(rng.randf_range(62.0, 84.0) if k != C else 90.0)
 		var total := 0.0
 		for w in widths:
 			total += w
@@ -66,24 +67,21 @@ func _init() -> void:
 			blocks.append({"i": i, "j": j, "rect": rect, "kind": _kind(i, j)})
 
 func _kind(i: int, j: int) -> Kind:
-	if i == 3 and j == 3:
+	if i == C and j == C:
 		return Kind.PARK
-	if Vector2i(i, j) == Vector2i(1, 2):
+	if Vector2i(i, j) == Vector2i(0, 1):
 		return Kind.HOSPITAL
-	if Vector2i(i, j) == Vector2i(4, 5):
+	if Vector2i(i, j) == Vector2i(C + 1, N - 1):
 		return Kind.POLICE
-	if Vector2i(i, j) == Vector2i(5, 2):
+	if Vector2i(i, j) == Vector2i(C + 1, C - 1):
 		return Kind.MALL
-	var d := maxi(absi(i - 3), absi(j - 3))
-	if d <= 1:
+	if maxi(absi(i - C), absi(j - C)) <= 1:
 		return Kind.DOWNTOWN
-	if d == 2:
-		return Kind.MIDTOWN
 	if i == N - 1:
 		return Kind.DOCKS
 	if j == N - 1:
 		return Kind.WATERFRONT
-	return Kind.SUBURB
+	return Kind.MIDTOWN if (i + j) % 2 == 1 else Kind.SUBURB
 
 func block_at(i: int, j: int) -> Dictionary:
 	return blocks[j * N + i]
