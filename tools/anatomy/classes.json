@@ -1,0 +1,8938 @@
+{
+"FJ1252": {
+"tissue": "gland",
+"name": "gingiva of upper jaw"
+},
+"FJ1253": {
+"tissue": "gland",
+"name": "gingiva of lower jaw"
+},
+"FJ1254": {
+"tissue": "tooth",
+"name": "left lower first secondary molar tooth"
+},
+"FJ1255": {
+"tissue": "tooth",
+"name": "left lower first secondary premolar tooth"
+},
+"FJ1256": {
+"tissue": "tooth",
+"name": "left lower second secondary molar tooth"
+},
+"FJ1257": {
+"tissue": "tooth",
+"name": "left lower second secondary premolar tooth"
+},
+"FJ1258": {
+"tissue": "tooth",
+"name": "left lower central secondary incisor tooth"
+},
+"FJ1259": {
+"tissue": "tooth",
+"name": "left lower lateral secondary incisor tooth"
+},
+"FJ1260": {
+"tissue": "tooth",
+"name": "left lower secondary canine tooth"
+},
+"FJ1261": {
+"tissue": "tooth",
+"name": "left upper first secondary molar tooth"
+},
+"FJ1262": {
+"tissue": "tooth",
+"name": "left upper first secondary premolar tooth"
+},
+"FJ1263": {
+"tissue": "tooth",
+"name": "left upper second secondary molar tooth"
+},
+"FJ1264": {
+"tissue": "tooth",
+"name": "left upper second secondary premolar tooth"
+},
+"FJ1265": {
+"tissue": "tooth",
+"name": "left upper central secondary incisor tooth"
+},
+"FJ1266": {
+"tissue": "tooth",
+"name": "left upper lateral secondary incisor tooth"
+},
+"FJ1267": {
+"tissue": "tooth",
+"name": "left upper secondary canine tooth"
+},
+"FJ1268": {
+"tissue": "tooth",
+"name": "right lower first secondary molar tooth"
+},
+"FJ1269": {
+"tissue": "tooth",
+"name": "right lower first secondary premolar tooth"
+},
+"FJ1270": {
+"tissue": "tooth",
+"name": "right lower second secondary molar tooth"
+},
+"FJ1271": {
+"tissue": "tooth",
+"name": "right lower second secondary premolar tooth"
+},
+"FJ1272": {
+"tissue": "tooth",
+"name": "right lower central secondary incisor tooth"
+},
+"FJ1273": {
+"tissue": "tooth",
+"name": "right lower lateral secondary incisor tooth"
+},
+"FJ1274": {
+"tissue": "tooth",
+"name": "right lower secondary canine tooth"
+},
+"FJ1275": {
+"tissue": "tooth",
+"name": "right upper second secondary molar tooth"
+},
+"FJ1276": {
+"tissue": "tooth",
+"name": "right upper first secondary molar tooth"
+},
+"FJ1277": {
+"tissue": "tooth",
+"name": "right upper first secondary premolar tooth"
+},
+"FJ1278": {
+"tissue": "tooth",
+"name": "right upper second secondary premolar tooth"
+},
+"FJ1279": {
+"tissue": "tooth",
+"name": "right upper central secondary incisor tooth"
+},
+"FJ1280": {
+"tissue": "tooth",
+"name": "right upper lateral secondary incisor tooth"
+},
+"FJ1281": {
+"tissue": "tooth",
+"name": "right upper secondary canine tooth"
+},
+"FJ1282": {
+"tissue": "eye",
+"name": "anterior chamber of left eyeball"
+},
+"FJ1283": {
+"tissue": "nerve",
+"name": "left anterior ethmoidal nerve"
+},
+"FJ1284": {
+"tissue": "tendon",
+"name": "check ligament of left lateral rectus"
+},
+"FJ1285": {
+"tissue": "skip",
+"name": "left choroid"
+},
+"FJ1286": {
+"tissue": "skip",
+"name": "left choroid"
+},
+"FJ1287": {
+"tissue": "skip",
+"name": "left corona ciliaris"
+},
+"FJ1288": {
+"tissue": "nerve",
+"name": "left ciliary ganglion"
+},
+"FJ1289": {
+"tissue": "eye",
+"name": "left cornea"
+},
+"FJ1290": {
+"tissue": "nerve",
+"name": "left frontal nerve"
+},
+"FJ1291": {
+"tissue": "other",
+"name": "left common tendinous ring"
+},
+"FJ1292": {
+"tissue": "tendon",
+"name": "check ligament of left medial rectus"
+},
+"FJ1293": {
+"tissue": "nerve",
+"name": "inferior branch of left oculomotor nerve"
+},
+"FJ1294": {
+"tissue": "muscle",
+"name": "left inferior oblique"
+},
+"FJ1295": {
+"tissue": "muscle",
+"name": "left inferior rectus"
+},
+"FJ1296": {
+"tissue": "nerve",
+"name": "left infratrochlear nerve"
+},
+"FJ1297": {
+"tissue": "eye",
+"name": "left iris"
+},
+"FJ1298": {
+"tissue": "gland",
+"name": "left lacrimal canaliculus"
+},
+"FJ1299": {
+"tissue": "gland",
+"name": "left lacrimal gland"
+},
+"FJ1300": {
+"tissue": "gland",
+"name": "left lacrimal nerve"
+},
+"FJ1301": {
+"tissue": "gland",
+"name": "left lacrimal lake"
+},
+"FJ1302": {
+"tissue": "gland",
+"name": "left nasolacrimal duct"
+},
+"FJ1304": {
+"tissue": "muscle",
+"name": "left lateral rectus"
+},
+"FJ1305": {
+"tissue": "eye",
+"name": "left lens"
+},
+"FJ1306": {
+"tissue": "muscle",
+"name": "left levator palpebrae superioris"
+},
+"FJ1308": {
+"tissue": "muscle",
+"name": "left medial rectus"
+},
+"FJ1309": {
+"tissue": "gland",
+"name": "left lacrimal sac"
+},
+"FJ1310": {
+"tissue": "nerve",
+"name": "left nasociliary nerve"
+},
+"FJ1311": {
+"tissue": "nerve",
+"name": "communicating branch of left nasociliary nerve with left ciliary ganglion"
+},
+"FJ1312": {
+"tissue": "nerve",
+"name": "left ophthalmic nerve"
+},
+"FJ1313": {
+"tissue": "nerve",
+"name": "left optic nerve"
+},
+"FJ1315": {
+"tissue": "nerve",
+"name": "left posterior ethmoidal nerve"
+},
+"FJ1316": {
+"tissue": "skip",
+"name": "optic part of left retina"
+},
+"FJ1317": {
+"tissue": "eye",
+"name": "left sclera"
+},
+"FJ1318": {
+"tissue": "nerve",
+"name": "left long ciliary nerve"
+},
+"FJ1319": {
+"tissue": "nerve",
+"name": "branch of ciliary ganglion"
+},
+"FJ1320": {
+"tissue": "skip",
+"name": "suspensory ligament of left lens"
+},
+"FJ1321": {
+"tissue": "nerve",
+"name": "superior branch of left oculomotor nerve"
+},
+"FJ1322": {
+"tissue": "muscle",
+"name": "left superior oblique"
+},
+"FJ1323": {
+"tissue": "muscle",
+"name": "left superior rectus"
+},
+"FJ1324": {
+"tissue": "bone",
+"name": "tarsal plate of left upper eyelid"
+},
+"FJ1325": {
+"tissue": "nerve",
+"name": "left supra-orbital nerve"
+},
+"FJ1326": {
+"tissue": "nerve",
+"name": "left supratrochlear nerve"
+},
+"FJ1328": {
+"tissue": "bone",
+"name": "tarsal plate of left lower eyelid"
+},
+"FJ1329": {
+"tissue": "muscle",
+"name": "trochlea of left superior oblique"
+},
+"FJ1330": {
+"tissue": "nerve",
+"name": "left trochlear nerve"
+},
+"FJ1331": {
+"tissue": "eye",
+"name": "left vitreous body"
+},
+"FJ1332": {
+"tissue": "eye",
+"name": "anterior chamber of right eyeball"
+},
+"FJ1333": {
+"tissue": "nerve",
+"name": "right anterior ethmoidal nerve"
+},
+"FJ1334": {
+"tissue": "tendon",
+"name": "check ligament of right lateral rectus"
+},
+"FJ1335": {
+"tissue": "tendon",
+"name": "check ligament of right medial rectus"
+},
+"FJ1336": {
+"tissue": "skip",
+"name": "right choroid"
+},
+"FJ1337": {
+"tissue": "skip",
+"name": "right choroid"
+},
+"FJ1338": {
+"tissue": "skip",
+"name": "right corona ciliaris"
+},
+"FJ1339": {
+"tissue": "nerve",
+"name": "right ciliary ganglion"
+},
+"FJ1340": {
+"tissue": "eye",
+"name": "right cornea"
+},
+"FJ1341": {
+"tissue": "nerve",
+"name": "right frontal nerve"
+},
+"FJ1342": {
+"tissue": "other",
+"name": "right common tendinous ring"
+},
+"FJ1343": {
+"tissue": "tendon",
+"name": "tendon of levator palpebrae superioris"
+},
+"FJ1344": {
+"tissue": "nerve",
+"name": "inferior branch of right oculomotor nerve"
+},
+"FJ1345": {
+"tissue": "muscle",
+"name": "right inferior oblique"
+},
+"FJ1346": {
+"tissue": "muscle",
+"name": "right inferior rectus"
+},
+"FJ1347": {
+"tissue": "nerve",
+"name": "right infratrochlear nerve"
+},
+"FJ1348": {
+"tissue": "eye",
+"name": "right iris"
+},
+"FJ1349": {
+"tissue": "gland",
+"name": "right lacrimal canaliculus"
+},
+"FJ1350": {
+"tissue": "gland",
+"name": "right lacrimal gland"
+},
+"FJ1351": {
+"tissue": "gland",
+"name": "right lacrimal nerve"
+},
+"FJ1352": {
+"tissue": "gland",
+"name": "right lacrimal lake"
+},
+"FJ1353": {
+"tissue": "gland",
+"name": "right nasolacrimal duct"
+},
+"FJ1355": {
+"tissue": "muscle",
+"name": "right lateral rectus"
+},
+"FJ1356": {
+"tissue": "eye",
+"name": "right lens"
+},
+"FJ1357": {
+"tissue": "muscle",
+"name": "right levator palpebrae superioris"
+},
+"FJ1359": {
+"tissue": "muscle",
+"name": "right medial rectus"
+},
+"FJ1360": {
+"tissue": "gland",
+"name": "right lacrimal sac"
+},
+"FJ1361": {
+"tissue": "nerve",
+"name": "right nasociliary nerve"
+},
+"FJ1362": {
+"tissue": "nerve",
+"name": "communicating branch of right nasociliary nerve with right ciliary ganglion"
+},
+"FJ1363": {
+"tissue": "nerve",
+"name": "right ophthalmic nerve"
+},
+"FJ1364": {
+"tissue": "nerve",
+"name": "right optic nerve"
+},
+"FJ1366": {
+"tissue": "nerve",
+"name": "right posterior ethmoidal nerve"
+},
+"FJ1367": {
+"tissue": "skip",
+"name": "optic part of right retina"
+},
+"FJ1368": {
+"tissue": "eye",
+"name": "right sclera"
+},
+"FJ1369": {
+"tissue": "nerve",
+"name": "right long ciliary nerve"
+},
+"FJ1370": {
+"tissue": "nerve",
+"name": "branch of ciliary ganglion"
+},
+"FJ1371": {
+"tissue": "skip",
+"name": "suspensory ligament of right lens"
+},
+"FJ1372": {
+"tissue": "nerve",
+"name": "superior branch of right oculomotor nerve"
+},
+"FJ1373": {
+"tissue": "muscle",
+"name": "right superior oblique"
+},
+"FJ1374": {
+"tissue": "muscle",
+"name": "right superior rectus"
+},
+"FJ1375": {
+"tissue": "bone",
+"name": "tarsal plate of right upper eyelid"
+},
+"FJ1376": {
+"tissue": "nerve",
+"name": "right supra-orbital nerve"
+},
+"FJ1377": {
+"tissue": "nerve",
+"name": "right supratrochlear nerve"
+},
+"FJ1379": {
+"tissue": "bone",
+"name": "tarsal plate of right lower eyelid"
+},
+"FJ1380": {
+"tissue": "muscle",
+"name": "trochlea of right superior oblique"
+},
+"FJ1381": {
+"tissue": "nerve",
+"name": "right trochlear nerve"
+},
+"FJ1382": {
+"tissue": "eye",
+"name": "right vitreous body"
+},
+"FJ1383": {
+"tissue": "muscle",
+"name": "first lumbrical of right foot"
+},
+"FJ1383M": {
+"tissue": "muscle",
+"name": "first lumbrical of left foot"
+},
+"FJ1384": {
+"tissue": "muscle",
+"name": "first plantar interosseous of right foot"
+},
+"FJ1384M": {
+"tissue": "muscle",
+"name": "first plantar interosseous of left foot"
+},
+"FJ1385": {
+"tissue": "muscle",
+"name": "second lumbrical of right foot"
+},
+"FJ1385M": {
+"tissue": "muscle",
+"name": "second lumbrical of left foot"
+},
+"FJ1386": {
+"tissue": "muscle",
+"name": "second plantar interosseous of right foot"
+},
+"FJ1386M": {
+"tissue": "muscle",
+"name": "second plantar interosseous of left foot"
+},
+"FJ1387": {
+"tissue": "muscle",
+"name": "third lumbrical of right foot"
+},
+"FJ1387M": {
+"tissue": "muscle",
+"name": "third lumbrical of left foot"
+},
+"FJ1388": {
+"tissue": "muscle",
+"name": "third plantar interosseous of right foot"
+},
+"FJ1388M": {
+"tissue": "muscle",
+"name": "third plantar interosseous of left foot"
+},
+"FJ1389": {
+"tissue": "muscle",
+"name": "fourth lumbrical of right foot"
+},
+"FJ1389M": {
+"tissue": "muscle",
+"name": "fourth lumbrical of left foot"
+},
+"FJ1390": {
+"tissue": "muscle",
+"name": "abductor digiti minimi of right foot"
+},
+"FJ1390M": {
+"tissue": "muscle",
+"name": "abductor digiti minimi of left foot"
+},
+"FJ1391": {
+"tissue": "muscle",
+"name": "flexor digiti minimi brevis of right foot"
+},
+"FJ1391M": {
+"tissue": "muscle",
+"name": "flexor digiti minimi brevis of left foot"
+},
+"FJ1392": {
+"tissue": "tendon",
+"name": "interosseous membrane of right leg"
+},
+"FJ1392M": {
+"tissue": "tendon",
+"name": "interosseous membrane of left leg"
+},
+"FJ1393": {
+"tissue": "muscle",
+"name": "lateral head of right flexor hallucis brevis"
+},
+"FJ1393M": {
+"tissue": "muscle",
+"name": "lateral head of left flexor hallucis brevis"
+},
+"FJ1394": {
+"tissue": "muscle",
+"name": "lateral head of right gastrocnemius"
+},
+"FJ1394M": {
+"tissue": "muscle",
+"name": "lateral head of left gastrocnemius"
+},
+"FJ1395": {
+"tissue": "muscle",
+"name": "long head of right biceps femoris"
+},
+"FJ1395M": {
+"tissue": "muscle",
+"name": "long head of left biceps femoris"
+},
+"FJ1396": {
+"tissue": "muscle",
+"name": "medial head of right flexor hallucis brevis"
+},
+"FJ1396M": {
+"tissue": "muscle",
+"name": "medial head of left flexor hallucis brevis"
+},
+"FJ1397": {
+"tissue": "muscle",
+"name": "medial head of right gastrocnemius"
+},
+"FJ1397M": {
+"tissue": "muscle",
+"name": "medial head of left gastrocnemius"
+},
+"FJ1398": {
+"tissue": "muscle",
+"name": "oblique head of right adductor hallucis"
+},
+"FJ1398M": {
+"tissue": "muscle",
+"name": "oblique head of left adductor hallucis"
+},
+"FJ1399": {
+"tissue": "muscle",
+"name": "opponens digiti minimi of right foot"
+},
+"FJ1399M": {
+"tissue": "muscle",
+"name": "opponens digiti minimi of left foot"
+},
+"FJ1400": {
+"tissue": "muscle",
+"name": "right abductor hallucis"
+},
+"FJ1400M": {
+"tissue": "muscle",
+"name": "left abductor hallucis"
+},
+"FJ1401": {
+"tissue": "muscle",
+"name": "right adductor brevis"
+},
+"FJ1401M": {
+"tissue": "muscle",
+"name": "left adductor brevis"
+},
+"FJ1402": {
+"tissue": "muscle",
+"name": "right adductor longus"
+},
+"FJ1402M": {
+"tissue": "muscle",
+"name": "left adductor longus"
+},
+"FJ1403": {
+"tissue": "muscle",
+"name": "right adductor magnus"
+},
+"FJ1403M": {
+"tissue": "muscle",
+"name": "left adductor magnus"
+},
+"FJ1404": {
+"tissue": "muscle",
+"name": "right adductor minimus"
+},
+"FJ1404M": {
+"tissue": "muscle",
+"name": "left adductor minimus"
+},
+"FJ1405": {
+"tissue": "tendon",
+"name": "right calcaneal tendon"
+},
+"FJ1405M": {
+"tissue": "tendon",
+"name": "left calcaneal tendon"
+},
+"FJ1406": {
+"tissue": "muscle",
+"name": "right extensor digitorum longus"
+},
+"FJ1406M": {
+"tissue": "muscle",
+"name": "left extensor digitorum longus"
+},
+"FJ1407": {
+"tissue": "muscle",
+"name": "right extensor hallucis brevis"
+},
+"FJ1407M": {
+"tissue": "muscle",
+"name": "left extensor hallucis brevis"
+},
+"FJ1408": {
+"tissue": "muscle",
+"name": "right extensor hallucis longus"
+},
+"FJ1408M": {
+"tissue": "muscle",
+"name": "left extensor hallucis longus"
+},
+"FJ1409": {
+"tissue": "muscle",
+"name": "right fibularis brevis"
+},
+"FJ1409M": {
+"tissue": "muscle",
+"name": "left fibularis brevis"
+},
+"FJ1410": {
+"tissue": "muscle",
+"name": "right fibularis longus"
+},
+"FJ1410M": {
+"tissue": "muscle",
+"name": "left fibularis longus"
+},
+"FJ1411": {
+"tissue": "muscle",
+"name": "right fibularis tertius"
+},
+"FJ1411M": {
+"tissue": "muscle",
+"name": "left fibularis tertius"
+},
+"FJ1412": {
+"tissue": "muscle",
+"name": "right flexor accessorius"
+},
+"FJ1412M": {
+"tissue": "muscle",
+"name": "left flexor accessorius"
+},
+"FJ1413": {
+"tissue": "muscle",
+"name": "right flexor digitorum brevis"
+},
+"FJ1413M": {
+"tissue": "muscle",
+"name": "left flexor digitorum brevis"
+},
+"FJ1414": {
+"tissue": "muscle",
+"name": "right flexor digitorum longus"
+},
+"FJ1414M": {
+"tissue": "muscle",
+"name": "left flexor digitorum longus"
+},
+"FJ1415": {
+"tissue": "muscle",
+"name": "right flexor hallucis longus"
+},
+"FJ1415M": {
+"tissue": "muscle",
+"name": "left flexor hallucis longus"
+},
+"FJ1416": {
+"tissue": "muscle",
+"name": "right gemellus inferior"
+},
+"FJ1416M": {
+"tissue": "muscle",
+"name": "left gemellus inferior"
+},
+"FJ1417": {
+"tissue": "muscle",
+"name": "right gemellus superior"
+},
+"FJ1417M": {
+"tissue": "muscle",
+"name": "left gemellus superior"
+},
+"FJ1418": {
+"tissue": "muscle",
+"name": "right gluteus maximus"
+},
+"FJ1418M": {
+"tissue": "muscle",
+"name": "left gluteus maximus"
+},
+"FJ1419": {
+"tissue": "muscle",
+"name": "right gluteus medius"
+},
+"FJ1419M": {
+"tissue": "muscle",
+"name": "left gluteus medius"
+},
+"FJ1420": {
+"tissue": "muscle",
+"name": "right gluteus minimus"
+},
+"FJ1420M": {
+"tissue": "muscle",
+"name": "left gluteus minimus"
+},
+"FJ1421": {
+"tissue": "muscle",
+"name": "right gracilis"
+},
+"FJ1421M": {
+"tissue": "muscle",
+"name": "left gracilis"
+},
+"FJ1422": {
+"tissue": "muscle",
+"name": "right iliacus"
+},
+"FJ1422M": {
+"tissue": "muscle",
+"name": "left iliacus"
+},
+"FJ1423": {
+"tissue": "tendon",
+"name": "right iliotibial tract"
+},
+"FJ1423M": {
+"tissue": "tendon",
+"name": "left iliotibial tract"
+},
+"FJ1424": {
+"tissue": "tendon",
+"name": "right long plantar ligament"
+},
+"FJ1424M": {
+"tissue": "tendon",
+"name": "left long plantar ligament"
+},
+"FJ1425": {
+"tissue": "muscle",
+"name": "right obturator externus"
+},
+"FJ1425M": {
+"tissue": "muscle",
+"name": "left obturator externus"
+},
+"FJ1426": {
+"tissue": "muscle",
+"name": "right obturator internus"
+},
+"FJ1426M": {
+"tissue": "muscle",
+"name": "left obturator internus"
+},
+"FJ1427": {
+"tissue": "muscle",
+"name": "right pectineus"
+},
+"FJ1427M": {
+"tissue": "muscle",
+"name": "left pectineus"
+},
+"FJ1428": {
+"tissue": "muscle",
+"name": "right piriformis"
+},
+"FJ1428M": {
+"tissue": "muscle",
+"name": "left piriformis"
+},
+"FJ1429": {
+"tissue": "muscle",
+"name": "right plantaris"
+},
+"FJ1429M": {
+"tissue": "muscle",
+"name": "left plantaris"
+},
+"FJ1430": {
+"tissue": "muscle",
+"name": "right popliteus"
+},
+"FJ1430M": {
+"tissue": "muscle",
+"name": "left popliteus"
+},
+"FJ1431": {
+"tissue": "muscle",
+"name": "right psoas major"
+},
+"FJ1431M": {
+"tissue": "muscle",
+"name": "left psoas major"
+},
+"FJ1432": {
+"tissue": "muscle",
+"name": "right quadratus femoris"
+},
+"FJ1432M": {
+"tissue": "muscle",
+"name": "left quadratus femoris"
+},
+"FJ1433": {
+"tissue": "muscle",
+"name": "right rectus femoris"
+},
+"FJ1433M": {
+"tissue": "muscle",
+"name": "left rectus femoris"
+},
+"FJ1434": {
+"tissue": "muscle",
+"name": "right sartorius"
+},
+"FJ1434M": {
+"tissue": "muscle",
+"name": "left sartorius"
+},
+"FJ1435": {
+"tissue": "muscle",
+"name": "right semimembranosus"
+},
+"FJ1435M": {
+"tissue": "muscle",
+"name": "left semimembranosus"
+},
+"FJ1436": {
+"tissue": "muscle",
+"name": "right semitendinosus"
+},
+"FJ1436M": {
+"tissue": "muscle",
+"name": "left semitendinosus"
+},
+"FJ1437": {
+"tissue": "muscle",
+"name": "right soleus"
+},
+"FJ1437M": {
+"tissue": "muscle",
+"name": "left soleus"
+},
+"FJ1438": {
+"tissue": "muscle",
+"name": "right tensor fasciae latae"
+},
+"FJ1438M": {
+"tissue": "muscle",
+"name": "left tensor fasciae latae"
+},
+"FJ1439": {
+"tissue": "muscle",
+"name": "right tibialis anterior"
+},
+"FJ1439M": {
+"tissue": "muscle",
+"name": "left tibialis anterior"
+},
+"FJ1440": {
+"tissue": "muscle",
+"name": "right tibialis posterior"
+},
+"FJ1440M": {
+"tissue": "muscle",
+"name": "left tibialis posterior"
+},
+"FJ1441": {
+"tissue": "muscle",
+"name": "right vastus intermedius"
+},
+"FJ1441M": {
+"tissue": "muscle",
+"name": "left vastus intermedius"
+},
+"FJ1442": {
+"tissue": "muscle",
+"name": "right vastus lateralis"
+},
+"FJ1442M": {
+"tissue": "muscle",
+"name": "left vastus lateralis"
+},
+"FJ1443": {
+"tissue": "muscle",
+"name": "right vastus medialis"
+},
+"FJ1443M": {
+"tissue": "muscle",
+"name": "left vastus medialis"
+},
+"FJ1444": {
+"tissue": "muscle",
+"name": "short head of right biceps femoris"
+},
+"FJ1444M": {
+"tissue": "muscle",
+"name": "short head of left biceps femoris"
+},
+"FJ1445": {
+"tissue": "muscle",
+"name": "transverse head of right adductor hallucis"
+},
+"FJ1445M": {
+"tissue": "muscle",
+"name": "transverse head of left adductor hallucis"
+},
+"FJ1446": {
+"tissue": "muscle",
+"name": "abdominal part of right pectoralis major"
+},
+"FJ1446M": {
+"tissue": "muscle",
+"name": "abdominal part of left pectoralis major"
+},
+"FJ1447": {
+"tissue": "muscle",
+"name": "clavicular part of right pectoralis major"
+},
+"FJ1447M": {
+"tissue": "muscle",
+"name": "clavicular part of left pectoralis major"
+},
+"FJ1448": {
+"tissue": "tendon",
+"name": "decussation"
+},
+"FJ1449M": {
+"tissue": "muscle",
+"name": "left coccygeus"
+},
+"FJ1450": {
+"tissue": "muscle",
+"name": "external anal sphincter"
+},
+"FJ1450M": {
+"tissue": "muscle",
+"name": "external anal sphincter"
+},
+"FJ1451": {
+"tissue": "muscle",
+"name": "external intercostal muscle"
+},
+"FJ1451M": {
+"tissue": "muscle",
+"name": "external intercostal muscle"
+},
+"FJ1452": {
+"tissue": "muscle",
+"name": "right external oblique"
+},
+"FJ1452M": {
+"tissue": "muscle",
+"name": "left external oblique"
+},
+"FJ1453M": {
+"tissue": "muscle",
+"name": "left iliococcygeus"
+},
+"FJ1454": {
+"tissue": "muscle",
+"name": "innermost intercostal muscle"
+},
+"FJ1454M": {
+"tissue": "muscle",
+"name": "innermost intercostal muscle"
+},
+"FJ1455": {
+"tissue": "muscle",
+"name": "internal intercostal muscle"
+},
+"FJ1455M": {
+"tissue": "muscle",
+"name": "internal intercostal muscle"
+},
+"FJ1456": {
+"tissue": "muscle",
+"name": "right pectoralis minor"
+},
+"FJ1456M": {
+"tissue": "muscle",
+"name": "left pectoralis minor"
+},
+"FJ1457M": {
+"tissue": "muscle",
+"name": "left pubococcygeus"
+},
+"FJ1458M": {
+"tissue": "muscle",
+"name": "left puborectalis"
+},
+"FJ1459": {
+"tissue": "muscle",
+"name": "right serratus anterior"
+},
+"FJ1459M": {
+"tissue": "muscle",
+"name": "left serratus anterior"
+},
+"FJ1460": {
+"tissue": "muscle",
+"name": "right subclavius"
+},
+"FJ1460M": {
+"tissue": "muscle",
+"name": "left subclavius"
+},
+"FJ1461": {
+"tissue": "muscle",
+"name": "right transversus thoracis"
+},
+"FJ1461M": {
+"tissue": "muscle",
+"name": "left transversus thoracis"
+},
+"FJ1462": {
+"tissue": "muscle",
+"name": "set of right levatores costarum breves"
+},
+"FJ1462M": {
+"tissue": "muscle",
+"name": "set of left levatores costarum breves"
+},
+"FJ1463": {
+"tissue": "muscle",
+"name": "set of right levatores costarum longi"
+},
+"FJ1463M": {
+"tissue": "muscle",
+"name": "set of left levatores costarum longi"
+},
+"FJ1464": {
+"tissue": "muscle",
+"name": "sternocostal part of right pectoralis major"
+},
+"FJ1464M": {
+"tissue": "muscle",
+"name": "sternocostal part of left pectoralis major"
+},
+"FJ1465": {
+"tissue": "muscle",
+"name": "tendinous arch of levator ani"
+},
+"FJ1465M": {
+"tissue": "muscle",
+"name": "tendinous arch of levator ani"
+},
+"FJ1466": {
+"tissue": "muscle",
+"name": "abductor digiti minimi of right hand"
+},
+"FJ1466M": {
+"tissue": "muscle",
+"name": "abductor digiti minimi of left hand"
+},
+"FJ1467": {
+"tissue": "muscle",
+"name": "acromial part of right deltoid"
+},
+"FJ1467M": {
+"tissue": "muscle",
+"name": "acromial part of left deltoid"
+},
+"FJ1468": {
+"tissue": "muscle",
+"name": "clavicular part of right deltoid"
+},
+"FJ1468M": {
+"tissue": "muscle",
+"name": "clavicular part of left deltoid"
+},
+"FJ1469": {
+"tissue": "muscle",
+"name": "left flexor pollicis brevis"
+},
+"FJ1469M": {
+"tissue": "muscle",
+"name": "right flexor pollicis brevis"
+},
+"FJ1470": {
+"tissue": "muscle",
+"name": "flexor digiti minimi brevis of right hand"
+},
+"FJ1470M": {
+"tissue": "muscle",
+"name": "flexor digiti minimi brevis of left hand"
+},
+"FJ1471": {
+"tissue": "skip",
+"name": "flexor retinaculum of right wrist"
+},
+"FJ1471M": {
+"tissue": "skip",
+"name": "flexor retinaculum of left wrist"
+},
+"FJ1472": {
+"tissue": "muscle",
+"name": "right extensor carpi ulnaris"
+},
+"FJ1472M": {
+"tissue": "muscle",
+"name": "left extensor carpi ulnaris"
+},
+"FJ1473": {
+"tissue": "bone",
+"name": "humeral head of right flexor carpi ulnaris"
+},
+"FJ1473M": {
+"tissue": "bone",
+"name": "humeral head of left flexor carpi ulnaris"
+},
+"FJ1474": {
+"tissue": "muscle",
+"name": "humeral head of right pronator teres"
+},
+"FJ1474M": {
+"tissue": "muscle",
+"name": "humeral head of left pronator teres"
+},
+"FJ1475": {
+"tissue": "muscle",
+"name": "right flexor digitorum superficialis"
+},
+"FJ1475M": {
+"tissue": "muscle",
+"name": "left flexor digitorum superficialis"
+},
+"FJ1476": {
+"tissue": "tendon",
+"name": "interosseous membrane of right forearm"
+},
+"FJ1476M": {
+"tissue": "tendon",
+"name": "interosseous membrane of left forearm"
+},
+"FJ1477": {
+"tissue": "muscle",
+"name": "lateral head of right triceps brachii"
+},
+"FJ1477M": {
+"tissue": "muscle",
+"name": "lateral head of left triceps brachii"
+},
+"FJ1478": {
+"tissue": "muscle",
+"name": "long head of right biceps brachii"
+},
+"FJ1478M": {
+"tissue": "muscle",
+"name": "long head of left biceps brachii"
+},
+"FJ1479": {
+"tissue": "muscle",
+"name": "long head of right triceps brachii"
+},
+"FJ1479M": {
+"tissue": "muscle",
+"name": "long head of left triceps brachii"
+},
+"FJ1480": {
+"tissue": "muscle",
+"name": "medial head of right triceps brachii"
+},
+"FJ1480M": {
+"tissue": "muscle",
+"name": "medial head of left triceps brachii"
+},
+"FJ1481": {
+"tissue": "muscle",
+"name": "oblique head of right adductor pollicis"
+},
+"FJ1481M": {
+"tissue": "muscle",
+"name": "oblique head of left adductor pollicis"
+},
+"FJ1482": {
+"tissue": "muscle",
+"name": "opponens digiti minimi of right hand"
+},
+"FJ1482M": {
+"tissue": "muscle",
+"name": "opponens digiti minimi of left hand"
+},
+"FJ1483": {
+"tissue": "muscle",
+"name": "right abductor pollicis brevis"
+},
+"FJ1483M": {
+"tissue": "muscle",
+"name": "left abductor pollicis brevis"
+},
+"FJ1484": {
+"tissue": "muscle",
+"name": "right abductor pollicis longus"
+},
+"FJ1484M": {
+"tissue": "muscle",
+"name": "left abductor pollicis longus"
+},
+"FJ1485": {
+"tissue": "muscle",
+"name": "right anconeus"
+},
+"FJ1485M": {
+"tissue": "muscle",
+"name": "left anconeus"
+},
+"FJ1486": {
+"tissue": "muscle",
+"name": "right brachialis"
+},
+"FJ1486M": {
+"tissue": "muscle",
+"name": "left brachialis"
+},
+"FJ1487": {
+"tissue": "muscle",
+"name": "right brachioradialis"
+},
+"FJ1487M": {
+"tissue": "muscle",
+"name": "left brachioradialis"
+},
+"FJ1488": {
+"tissue": "muscle",
+"name": "right coracobrachialis"
+},
+"FJ1488M": {
+"tissue": "muscle",
+"name": "left coracobrachialis"
+},
+"FJ1489": {
+"tissue": "muscle",
+"name": "right extensor carpi radialis brevis"
+},
+"FJ1489M": {
+"tissue": "muscle",
+"name": "left extensor carpi radialis brevis"
+},
+"FJ1490": {
+"tissue": "muscle",
+"name": "right extensor carpi radialis longus"
+},
+"FJ1490M": {
+"tissue": "muscle",
+"name": "left extensor carpi radialis longus"
+},
+"FJ1491": {
+"tissue": "muscle",
+"name": "right extensor digiti minimi"
+},
+"FJ1491M": {
+"tissue": "muscle",
+"name": "left extensor digiti minimi"
+},
+"FJ1492": {
+"tissue": "muscle",
+"name": "right extensor digitorum"
+},
+"FJ1492M": {
+"tissue": "muscle",
+"name": "left extensor digitorum"
+},
+"FJ1493": {
+"tissue": "muscle",
+"name": "right extensor indicis"
+},
+"FJ1493M": {
+"tissue": "muscle",
+"name": "left extensor indicis"
+},
+"FJ1494": {
+"tissue": "muscle",
+"name": "right extensor pollicis brevis"
+},
+"FJ1494M": {
+"tissue": "muscle",
+"name": "left extensor pollicis brevis"
+},
+"FJ1495": {
+"tissue": "muscle",
+"name": "right extensor pollicis longus"
+},
+"FJ1495M": {
+"tissue": "muscle",
+"name": "left extensor pollicis longus"
+},
+"FJ1496": {
+"tissue": "muscle",
+"name": "right flexor carpi radialis"
+},
+"FJ1496M": {
+"tissue": "muscle",
+"name": "left flexor carpi radialis"
+},
+"FJ1497": {
+"tissue": "muscle",
+"name": "right flexor digitorum profundus"
+},
+"FJ1497M": {
+"tissue": "muscle",
+"name": "left flexor digitorum profundus"
+},
+"FJ1498": {
+"tissue": "muscle",
+"name": "right flexor pollicis longus"
+},
+"FJ1498M": {
+"tissue": "muscle",
+"name": "left flexor pollicis longus"
+},
+"FJ1499": {
+"tissue": "muscle",
+"name": "right flexor digitorum superficialis"
+},
+"FJ1499M": {
+"tissue": "muscle",
+"name": "left flexor digitorum superficialis"
+},
+"FJ1500": {
+"tissue": "muscle",
+"name": "right infraspinatus muscle"
+},
+"FJ1500M": {
+"tissue": "muscle",
+"name": "left infraspinatus muscle"
+},
+"FJ1501": {
+"tissue": "muscle",
+"name": "right opponens pollicis"
+},
+"FJ1501M": {
+"tissue": "muscle",
+"name": "left opponens pollicis"
+},
+"FJ1502": {
+"tissue": "muscle",
+"name": "right palmaris longus"
+},
+"FJ1502M": {
+"tissue": "muscle",
+"name": "left palmaris longus"
+},
+"FJ1503": {
+"tissue": "muscle",
+"name": "right pronator quadratus"
+},
+"FJ1503M": {
+"tissue": "muscle",
+"name": "left pronator quadratus"
+},
+"FJ1504": {
+"tissue": "muscle",
+"name": "right subscapularis"
+},
+"FJ1504M": {
+"tissue": "muscle",
+"name": "left subscapularis"
+},
+"FJ1505": {
+"tissue": "muscle",
+"name": "right supinator"
+},
+"FJ1505M": {
+"tissue": "muscle",
+"name": "left supinator"
+},
+"FJ1506": {
+"tissue": "muscle",
+"name": "right supraspinatus"
+},
+"FJ1506M": {
+"tissue": "muscle",
+"name": "left supraspinatus"
+},
+"FJ1507": {
+"tissue": "muscle",
+"name": "right teres major"
+},
+"FJ1507M": {
+"tissue": "muscle",
+"name": "left teres major"
+},
+"FJ1508": {
+"tissue": "muscle",
+"name": "right teres minor"
+},
+"FJ1508M": {
+"tissue": "muscle",
+"name": "left teres minor"
+},
+"FJ1509": {
+"tissue": "muscle",
+"name": "set of dorsal interossei of right hand"
+},
+"FJ1509M": {
+"tissue": "muscle",
+"name": "set of dorsal interossei of left hand"
+},
+"FJ1510": {
+"tissue": "muscle",
+"name": "set of lumbricals of right hand"
+},
+"FJ1510M": {
+"tissue": "muscle",
+"name": "set of lumbricals of left hand"
+},
+"FJ1511": {
+"tissue": "muscle",
+"name": "set of palmar interossei of right hand"
+},
+"FJ1511M": {
+"tissue": "muscle",
+"name": "set of palmar interossei of left hand"
+},
+"FJ1512": {
+"tissue": "muscle",
+"name": "short head of right biceps brachii"
+},
+"FJ1512M": {
+"tissue": "muscle",
+"name": "short head of left biceps brachii"
+},
+"FJ1513": {
+"tissue": "muscle",
+"name": "spinal part of right deltoid"
+},
+"FJ1513M": {
+"tissue": "muscle",
+"name": "spinal part of left deltoid"
+},
+"FJ1514": {
+"tissue": "muscle",
+"name": "superficial head of right flexor pollicis brevis"
+},
+"FJ1514M": {
+"tissue": "muscle",
+"name": "superficial head of left flexor pollicis brevis"
+},
+"FJ1515": {
+"tissue": "muscle",
+"name": "transverse head of right adductor pollicis"
+},
+"FJ1515M": {
+"tissue": "muscle",
+"name": "transverse head of left adductor pollicis"
+},
+"FJ1516": {
+"tissue": "bone",
+"name": "ulnar head of right pronator teres"
+},
+"FJ1516M": {
+"tissue": "bone",
+"name": "ulnar head of left pronator teres"
+},
+"FJ1517": {
+"tissue": "muscle",
+"name": "right extensor carpi ulnaris"
+},
+"FJ1517M": {
+"tissue": "muscle",
+"name": "left extensor carpi ulnaris"
+},
+"FJ1518": {
+"tissue": "bone",
+"name": "ulnar head of right flexor carpi ulnaris"
+},
+"FJ1518M": {
+"tissue": "bone",
+"name": "ulnar head of left flexor carpi ulnaris"
+},
+"FJ1520": {
+"tissue": "muscle",
+"name": "ascending part of right trapezius"
+},
+"FJ1520M": {
+"tissue": "muscle",
+"name": "ascending part of left trapezius"
+},
+"FJ1521": {
+"tissue": "muscle",
+"name": "descending part of right trapezius"
+},
+"FJ1521M": {
+"tissue": "muscle",
+"name": "descending part of left trapezius"
+},
+"FJ1522": {
+"tissue": "muscle",
+"name": "right lumbar rotator"
+},
+"FJ1522M": {
+"tissue": "muscle",
+"name": "left lumbar rotator"
+},
+"FJ1524": {
+"tissue": "muscle",
+"name": "right cervical rotator"
+},
+"FJ1524M": {
+"tissue": "muscle",
+"name": "left cervical rotator"
+},
+"FJ1525": {
+"tissue": "muscle",
+"name": "thoracic rotator"
+},
+"FJ1525M": {
+"tissue": "muscle",
+"name": "thoracic rotator"
+},
+"FJ1526": {
+"tissue": "muscle",
+"name": "right iliocostalis cervicis"
+},
+"FJ1526M": {
+"tissue": "muscle",
+"name": "left iliocostalis cervicis"
+},
+"FJ1527": {
+"tissue": "muscle",
+"name": "right iliocostalis lumborum"
+},
+"FJ1527M": {
+"tissue": "muscle",
+"name": "left iliocostalis lumborum"
+},
+"FJ1528": {
+"tissue": "muscle",
+"name": "right iliocostalis thoracis"
+},
+"FJ1528M": {
+"tissue": "muscle",
+"name": "left iliocostalis thoracis"
+},
+"FJ1532": {
+"tissue": "muscle",
+"name": "right levator scapulae"
+},
+"FJ1532M": {
+"tissue": "muscle",
+"name": "left levator scapulae"
+},
+"FJ1533": {
+"tissue": "muscle",
+"name": "right longissimus capitis"
+},
+"FJ1533M": {
+"tissue": "muscle",
+"name": "left longissimus capitis"
+},
+"FJ1534": {
+"tissue": "muscle",
+"name": "right longissimus cervicis"
+},
+"FJ1534M": {
+"tissue": "muscle",
+"name": "left longissimus cervicis"
+},
+"FJ1535": {
+"tissue": "muscle",
+"name": "right longissimus thoracis"
+},
+"FJ1535M": {
+"tissue": "muscle",
+"name": "left longissimus thoracis"
+},
+"FJ1536": {
+"tissue": "muscle",
+"name": "right rhomboid major"
+},
+"FJ1536M": {
+"tissue": "muscle",
+"name": "left rhomboid major"
+},
+"FJ1537": {
+"tissue": "muscle",
+"name": "right rhomboid minor"
+},
+"FJ1537M": {
+"tissue": "muscle",
+"name": "left rhomboid minor"
+},
+"FJ1538": {
+"tissue": "muscle",
+"name": "right semispinalis capitis"
+},
+"FJ1538M": {
+"tissue": "muscle",
+"name": "left semispinalis capitis"
+},
+"FJ1539": {
+"tissue": "muscle",
+"name": "right semispinalis cervicis"
+},
+"FJ1539M": {
+"tissue": "muscle",
+"name": "left semispinalis cervicis"
+},
+"FJ1540": {
+"tissue": "muscle",
+"name": "right semispinalis thoracis"
+},
+"FJ1540M": {
+"tissue": "muscle",
+"name": "left semispinalis thoracis"
+},
+"FJ1541": {
+"tissue": "muscle",
+"name": "right serratus posterior inferior"
+},
+"FJ1541M": {
+"tissue": "muscle",
+"name": "left serratus posterior inferior"
+},
+"FJ1542": {
+"tissue": "muscle",
+"name": "right serratus posterior superior"
+},
+"FJ1542M": {
+"tissue": "muscle",
+"name": "left serratus posterior superior"
+},
+"FJ1543": {
+"tissue": "muscle",
+"name": "spinalis"
+},
+"FJ1543M": {
+"tissue": "muscle",
+"name": "spinalis"
+},
+"FJ1544": {
+"tissue": "muscle",
+"name": "right spinalis thoracis"
+},
+"FJ1544M": {
+"tissue": "muscle",
+"name": "left spinalis thoracis"
+},
+"FJ1545": {
+"tissue": "muscle",
+"name": "right splenius capitis"
+},
+"FJ1545M": {
+"tissue": "muscle",
+"name": "left splenius capitis"
+},
+"FJ1546": {
+"tissue": "muscle",
+"name": "right splenius cervicis"
+},
+"FJ1546M": {
+"tissue": "muscle",
+"name": "left splenius cervicis"
+},
+"FJ1547": {
+"tissue": "muscle",
+"name": "lateral lumbar intertransversarius"
+},
+"FJ1547M": {
+"tissue": "muscle",
+"name": "lateral lumbar intertransversarius"
+},
+"FJ1548": {
+"tissue": "muscle",
+"name": "medial lumbar intertransversarius"
+},
+"FJ1548M": {
+"tissue": "muscle",
+"name": "medial lumbar intertransversarius"
+},
+"FJ1549": {
+"tissue": "muscle",
+"name": "set of anterior cervical intertransversarii"
+},
+"FJ1549M": {
+"tissue": "muscle",
+"name": "set of anterior cervical intertransversarii"
+},
+"FJ1550": {
+"tissue": "muscle",
+"name": "set of interspinales lumborum"
+},
+"FJ1550M": {
+"tissue": "muscle",
+"name": "set of interspinales lumborum"
+},
+"FJ1551": {
+"tissue": "muscle",
+"name": "right interspinalis thoracis"
+},
+"FJ1551M": {
+"tissue": "muscle",
+"name": "left interspinalis thoracis"
+},
+"FJ1552": {
+"tissue": "muscle",
+"name": "set of interspinales cervicis"
+},
+"FJ1552M": {
+"tissue": "muscle",
+"name": "set of interspinales cervicis"
+},
+"FJ1553": {
+"tissue": "muscle",
+"name": "set of posterior cervical intertransversarii"
+},
+"FJ1553M": {
+"tissue": "muscle",
+"name": "set of posterior cervical intertransversarii"
+},
+"FJ1554": {
+"tissue": "muscle",
+"name": "transverse part of right trapezius"
+},
+"FJ1554M": {
+"tissue": "muscle",
+"name": "transverse part of left trapezius"
+},
+"FJ1555": {
+"tissue": "muscle",
+"name": "left digastric"
+},
+"FJ1556": {
+"tissue": "muscle",
+"name": "right digastric"
+},
+"FJ1557": {
+"tissue": "muscle",
+"name": "inferior oblique part of left longus colli"
+},
+"FJ1558": {
+"tissue": "muscle",
+"name": "left platysma"
+},
+"FJ1559": {
+"tissue": "muscle",
+"name": "left geniohyoid"
+},
+"FJ1560": {
+"tissue": "muscle",
+"name": "left digastric"
+},
+"FJ1561": {
+"tissue": "muscle",
+"name": "left longus capitis"
+},
+"FJ1562": {
+"tissue": "muscle",
+"name": "left mylohyoid"
+},
+"FJ1563": {
+"tissue": "muscle",
+"name": "left obliquus capitis inferior"
+},
+"FJ1564": {
+"tissue": "muscle",
+"name": "left obliquus capitis superior"
+},
+"FJ1565": {
+"tissue": "muscle",
+"name": "left omohyoid"
+},
+"FJ1566": {
+"tissue": "muscle",
+"name": "left rectus capitis anterior"
+},
+"FJ1567": {
+"tissue": "muscle",
+"name": "left rectus capitis posterior major"
+},
+"FJ1568": {
+"tissue": "muscle",
+"name": "left rectus capitis posterior minor"
+},
+"FJ1569": {
+"tissue": "muscle",
+"name": "left rectus capitis lateralis"
+},
+"FJ1570": {
+"tissue": "muscle",
+"name": "left scalenus anterior"
+},
+"FJ1571": {
+"tissue": "muscle",
+"name": "left scalenus medius"
+},
+"FJ1572": {
+"tissue": "muscle",
+"name": "left scalenus posterior"
+},
+"FJ1573": {
+"tissue": "muscle",
+"name": "left sternocleidomastoid"
+},
+"FJ1574": {
+"tissue": "muscle",
+"name": "left sternohyoid"
+},
+"FJ1575": {
+"tissue": "muscle",
+"name": "left sternothyroid"
+},
+"FJ1576": {
+"tissue": "muscle",
+"name": "left stylohyoid"
+},
+"FJ1577": {
+"tissue": "muscle",
+"name": "left thyrohyoid"
+},
+"FJ1578": {
+"tissue": "muscle",
+"name": "left digastric"
+},
+"FJ1579": {
+"tissue": "muscle",
+"name": "right digastric"
+},
+"FJ1580": {
+"tissue": "muscle",
+"name": "right geniohyoid"
+},
+"FJ1581": {
+"tissue": "tendon",
+"name": "intermediate tendon"
+},
+"FJ1582": {
+"tissue": "muscle",
+"name": "right longus capitis"
+},
+"FJ1583": {
+"tissue": "muscle",
+"name": "right mylohyoid"
+},
+"FJ1584": {
+"tissue": "muscle",
+"name": "right obliquus capitis inferior"
+},
+"FJ1585": {
+"tissue": "muscle",
+"name": "right obliquus capitis superior"
+},
+"FJ1586": {
+"tissue": "muscle",
+"name": "right omohyoid"
+},
+"FJ1587": {
+"tissue": "muscle",
+"name": "right platysma"
+},
+"FJ1588": {
+"tissue": "muscle",
+"name": "right rectus capitis anterior"
+},
+"FJ1589": {
+"tissue": "muscle",
+"name": "right rectus capitis posterior major"
+},
+"FJ1590": {
+"tissue": "muscle",
+"name": "right rectus capitis posterior minor"
+},
+"FJ1591": {
+"tissue": "muscle",
+"name": "right rectus capitis lateralis"
+},
+"FJ1592": {
+"tissue": "muscle",
+"name": "right scalenus anterior"
+},
+"FJ1593": {
+"tissue": "muscle",
+"name": "right scalenus medius"
+},
+"FJ1594": {
+"tissue": "muscle",
+"name": "right scalenus posterior"
+},
+"FJ1595": {
+"tissue": "muscle",
+"name": "right sternocleidomastoid"
+},
+"FJ1596": {
+"tissue": "muscle",
+"name": "right sternohyoid"
+},
+"FJ1597": {
+"tissue": "muscle",
+"name": "right sternothyroid"
+},
+"FJ1598": {
+"tissue": "muscle",
+"name": "right stylohyoid"
+},
+"FJ1599": {
+"tissue": "muscle",
+"name": "right thyrohyoid"
+},
+"FJ1600": {
+"tissue": "muscle",
+"name": "superior oblique part of left longus colli"
+},
+"FJ1601": {
+"tissue": "muscle",
+"name": "vertical intermediate part of left longus colli"
+},
+"FJ1654": {
+"tissue": "brain",
+"name": "right anterior cerebral artery"
+},
+"FJ1654M": {
+"tissue": "brain",
+"name": "left anterior cerebral artery"
+},
+"FJ1655": {
+"tissue": "artery",
+"name": "anterior communicating artery"
+},
+"FJ1656": {
+"tissue": "artery",
+"name": "anterior inferior cerebellar artery"
+},
+"FJ1656M": {
+"tissue": "artery",
+"name": "anterior inferior cerebellar artery"
+},
+"FJ1657": {
+"tissue": "artery",
+"name": "right anterior spinal artery"
+},
+"FJ1657M": {
+"tissue": "artery",
+"name": "left anterior spinal artery"
+},
+"FJ1658": {
+"tissue": "skip",
+"name": "right anterior choroidal artery"
+},
+"FJ1658M": {
+"tissue": "skip",
+"name": "left anterior choroidal artery"
+},
+"FJ1659": {
+"tissue": "artery",
+"name": "right anterior temporal artery"
+},
+"FJ1659M": {
+"tissue": "artery",
+"name": "left anterior temporal artery"
+},
+"FJ1660": {
+"tissue": "brain",
+"name": "insular part of right middle cerebral artery"
+},
+"FJ1660M": {
+"tissue": "brain",
+"name": "insular part of left middle cerebral artery"
+},
+"FJ1661": {
+"tissue": "artery",
+"name": "anterior temporal branch of right lateral occipital artery"
+},
+"FJ1661M": {
+"tissue": "artery",
+"name": "anterior temporal branch of left lateral occipital artery"
+},
+"FJ1662": {
+"tissue": "brain",
+"name": "anterolateral central branch of right middle cerebral artery"
+},
+"FJ1662M": {
+"tissue": "brain",
+"name": "anterolateral central branch of left middle cerebral artery"
+},
+"FJ1663": {
+"tissue": "brain",
+"name": "anterolateral central branch of right middle cerebral artery"
+},
+"FJ1663M": {
+"tissue": "brain",
+"name": "anterolateral central branch of left middle cerebral artery"
+},
+"FJ1664": {
+"tissue": "artery",
+"name": "artery of central sulcus"
+},
+"FJ1664M": {
+"tissue": "artery",
+"name": "artery of central sulcus"
+},
+"FJ1665": {
+"tissue": "artery",
+"name": "artery of central sulcus"
+},
+"FJ1665M": {
+"tissue": "artery",
+"name": "artery of central sulcus"
+},
+"FJ1666": {
+"tissue": "artery",
+"name": "artery of right postcentral sulcus"
+},
+"FJ1666M": {
+"tissue": "artery",
+"name": "artery of left postcentral sulcus"
+},
+"FJ1667": {
+"tissue": "artery",
+"name": "right anterior parietal artery"
+},
+"FJ1667M": {
+"tissue": "artery",
+"name": "left anterior parietal artery"
+},
+"FJ1668": {
+"tissue": "artery",
+"name": "artery of right precentral sulcus"
+},
+"FJ1668M": {
+"tissue": "artery",
+"name": "artery of left precentral sulcus"
+},
+"FJ1669": {
+"tissue": "artery",
+"name": "artery of right precentral sulcus"
+},
+"FJ1669M": {
+"tissue": "artery",
+"name": "artery of left precentral sulcus"
+},
+"FJ1670": {
+"tissue": "artery",
+"name": "artery of right precentral sulcus"
+},
+"FJ1670M": {
+"tissue": "artery",
+"name": "artery of left precentral sulcus"
+},
+"FJ1671": {
+"tissue": "artery",
+"name": "precuneal branch of right pericallosal artery"
+},
+"FJ1671M": {
+"tissue": "artery",
+"name": "precuneal branch of left pericallosal artery"
+},
+"FJ1672": {
+"tissue": "artery",
+"name": "basilar artery"
+},
+"FJ1673": {
+"tissue": "brain",
+"name": "branch of right middle cerebral artery to right angular gyrus"
+},
+"FJ1673M": {
+"tissue": "brain",
+"name": "branch of left middle cerebral artery to left angular gyrus"
+},
+"FJ1674": {
+"tissue": "skip",
+"name": "branch of right anterior choroidal artery to posterior limb of right internal capsule"
+},
+"FJ1674M": {
+"tissue": "skip",
+"name": "branch of left anterior choroidal artery to posterior limb of left internal capsule"
+},
+"FJ1675": {
+"tissue": "artery",
+"name": "right thalamogeniculate artery"
+},
+"FJ1675M": {
+"tissue": "artery",
+"name": "left thalamogeniculate artery"
+},
+"FJ1676": {
+"tissue": "artery",
+"name": "right callosomarginal artery"
+},
+"FJ1676M": {
+"tissue": "artery",
+"name": "left callosomarginal artery"
+},
+"FJ1677": {
+"tissue": "artery",
+"name": "right splenial artery"
+},
+"FJ1677M": {
+"tissue": "artery",
+"name": "left splenial artery"
+},
+"FJ1678": {
+"tissue": "artery",
+"name": "right splenial artery"
+},
+"FJ1678M": {
+"tissue": "artery",
+"name": "left splenial artery"
+},
+"FJ1679": {
+"tissue": "artery",
+"name": "hypothalamic branch of right posterior communicating artery"
+},
+"FJ1679M": {
+"tissue": "artery",
+"name": "hypothalamic branch of left posterior communicating artery"
+},
+"FJ1680": {
+"tissue": "artery",
+"name": "middle temporal branch of right lateral occipital artery"
+},
+"FJ1680M": {
+"tissue": "artery",
+"name": "middle temporal branch of left lateral occipital artery"
+},
+"FJ1681": {
+"tissue": "artery",
+"name": "intermediomedial branch of right callosomarginal artery"
+},
+"FJ1681M": {
+"tissue": "artery",
+"name": "intermediomedial branch of left callosomarginal artery"
+},
+"FJ1682": {
+"tissue": "artery",
+"name": "right internal carotid artery"
+},
+"FJ1682M": {
+"tissue": "artery",
+"name": "left internal carotid artery"
+},
+"FJ1683": {
+"tissue": "artery",
+"name": "lateral branch of right superior cerebellar artery"
+},
+"FJ1683M": {
+"tissue": "artery",
+"name": "lateral branch of left superior cerebellar artery"
+},
+"FJ1684": {
+"tissue": "artery",
+"name": "lateral branch of right pontine artery"
+},
+"FJ1684M": {
+"tissue": "artery",
+"name": "lateral branch of left pontine artery"
+},
+"FJ1685": {
+"tissue": "artery",
+"name": "right lateral frontobasal artery"
+},
+"FJ1685M": {
+"tissue": "artery",
+"name": "left lateral frontobasal artery"
+},
+"FJ1686": {
+"tissue": "artery",
+"name": "right lateral frontobasal artery"
+},
+"FJ1686M": {
+"tissue": "artery",
+"name": "left lateral frontobasal artery"
+},
+"FJ1687": {
+"tissue": "artery",
+"name": "right lateral occipital artery"
+},
+"FJ1687M": {
+"tissue": "artery",
+"name": "left lateral occipital artery"
+},
+"FJ1688": {
+"tissue": "artery",
+"name": "medial branch of right superior cerebellar artery"
+},
+"FJ1688M": {
+"tissue": "artery",
+"name": "medial branch of left superior cerebellar artery"
+},
+"FJ1689": {
+"tissue": "artery",
+"name": "medial branch of right pontine artery"
+},
+"FJ1689M": {
+"tissue": "artery",
+"name": "medial branch of left pontine artery"
+},
+"FJ1690": {
+"tissue": "artery",
+"name": "right medial frontobasal artery"
+},
+"FJ1690M": {
+"tissue": "artery",
+"name": "left medial frontobasal artery"
+},
+"FJ1691": {
+"tissue": "artery",
+"name": "right medial occipital artery"
+},
+"FJ1691M": {
+"tissue": "artery",
+"name": "left medial occipital artery"
+},
+"FJ1692": {
+"tissue": "brain",
+"name": "sphenoid part of right middle cerebral artery"
+},
+"FJ1692M": {
+"tissue": "brain",
+"name": "sphenoid part of left middle cerebral artery"
+},
+"FJ1693": {
+"tissue": "brain",
+"name": "middle temporal branch of right middle cerebral artery"
+},
+"FJ1693M": {
+"tissue": "brain",
+"name": "middle temporal branch of left middle cerebral artery"
+},
+"FJ1694": {
+"tissue": "brain",
+"name": "insular part of right middle cerebral artery"
+},
+"FJ1694M": {
+"tissue": "brain",
+"name": "insular part of left middle cerebral artery"
+},
+"FJ1695": {
+"tissue": "artery",
+"name": "right ophthalmic artery"
+},
+"FJ1695M": {
+"tissue": "artery",
+"name": "left ophthalmic artery"
+},
+"FJ1696": {
+"tissue": "artery",
+"name": "paracentral branch of right callosomarginal artery"
+},
+"FJ1696M": {
+"tissue": "artery",
+"name": "paracentral branch of left callosomarginal artery"
+},
+"FJ1697": {
+"tissue": "artery",
+"name": "paracentral branch of right callosomarginal artery"
+},
+"FJ1697M": {
+"tissue": "artery",
+"name": "paracentral branch of left callosomarginal artery"
+},
+"FJ1698": {
+"tissue": "artery",
+"name": "paracentral branch of right callosomarginal artery"
+},
+"FJ1698M": {
+"tissue": "artery",
+"name": "paracentral branch of left callosomarginal artery"
+},
+"FJ1699": {
+"tissue": "artery",
+"name": "right pericallosal artery"
+},
+"FJ1699M": {
+"tissue": "artery",
+"name": "left pericallosal artery"
+},
+"FJ1700": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1700M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1701": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1701M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1702": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1702M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1703": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1703M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1704": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1704M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1705": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1705M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1706": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1706M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1707": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1707M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1708": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1708M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1709": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1709M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1710": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1710M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1711": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1711M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1712": {
+"tissue": "artery",
+"name": "right polar temporal artery"
+},
+"FJ1712M": {
+"tissue": "artery",
+"name": "left polar temporal artery"
+},
+"FJ1713": {
+"tissue": "artery",
+"name": "right posterior communicating artery"
+},
+"FJ1713M": {
+"tissue": "artery",
+"name": "left posterior communicating artery"
+},
+"FJ1714": {
+"tissue": "brain",
+"name": "postcommunicating part of right posterior cerebral artery"
+},
+"FJ1714M": {
+"tissue": "brain",
+"name": "postcommunicating part of left posterior cerebral artery"
+},
+"FJ1715": {
+"tissue": "artery",
+"name": "right posterior inferior cerebellar artery"
+},
+"FJ1715M": {
+"tissue": "artery",
+"name": "left posterior inferior cerebellar artery"
+},
+"FJ1716": {
+"tissue": "artery",
+"name": "right posterior parietal artery"
+},
+"FJ1716M": {
+"tissue": "artery",
+"name": "left posterior parietal artery"
+},
+"FJ1717": {
+"tissue": "brain",
+"name": "posterior temporal branch of right middle cerebral artery"
+},
+"FJ1717M": {
+"tissue": "brain",
+"name": "posterior temporal branch of left middle cerebral artery"
+},
+"FJ1718": {
+"tissue": "brain",
+"name": "trunk of inferior terminal branch of right middle cerebral artery"
+},
+"FJ1718M": {
+"tissue": "brain",
+"name": "trunk of inferior terminal branch of left middle cerebral artery"
+},
+"FJ1719": {
+"tissue": "artery",
+"name": "set of posterior temporal branches of lateral occipital artery"
+},
+"FJ1719M": {
+"tissue": "artery",
+"name": "set of posterior temporal branches of lateral occipital artery"
+},
+"FJ1720": {
+"tissue": "artery",
+"name": "right thalamoperforating artery"
+},
+"FJ1720M": {
+"tissue": "artery",
+"name": "left thalamoperforating artery"
+},
+"FJ1721": {
+"tissue": "brain",
+"name": "posteromedial central branch of right posterior cerebral artery"
+},
+"FJ1721M": {
+"tissue": "brain",
+"name": "posteromedial central branch of left posterior cerebral artery"
+},
+"FJ1722": {
+"tissue": "artery",
+"name": "posteromedial branch of right callosomarginal artery"
+},
+"FJ1722M": {
+"tissue": "artery",
+"name": "posteromedial branch of left callosomarginal artery"
+},
+"FJ1723": {
+"tissue": "brain",
+"name": "precommunicating part of right posterior cerebral artery"
+},
+"FJ1723M": {
+"tissue": "brain",
+"name": "precommunicating part of left posterior cerebral artery"
+},
+"FJ1724": {
+"tissue": "artery",
+"name": "right prefrontal artery"
+},
+"FJ1724M": {
+"tissue": "artery",
+"name": "left prefrontal artery"
+},
+"FJ1725": {
+"tissue": "artery",
+"name": "right vertebral artery"
+},
+"FJ1725M": {
+"tissue": "artery",
+"name": "left vertebral artery"
+},
+"FJ1726": {
+"tissue": "artery",
+"name": "right superior cerebellar artery"
+},
+"FJ1726M": {
+"tissue": "artery",
+"name": "left superior cerebellar artery"
+},
+"FJ1727": {
+"tissue": "skip",
+"name": "right posterior medial choroidal artery"
+},
+"FJ1727M": {
+"tissue": "skip",
+"name": "left posterior medial choroidal artery"
+},
+"FJ1728": {
+"tissue": "artery",
+"name": "superior vermian branch of medial branch of right superior cerebellar artery"
+},
+"FJ1728M": {
+"tissue": "artery",
+"name": "superior vermian branch of medial branch of left superior cerebellar artery"
+},
+"FJ1729": {
+"tissue": "brain",
+"name": "temporo-occipital branch of right middle cerebral artery"
+},
+"FJ1729M": {
+"tissue": "brain",
+"name": "temporo-occipital branch of left middle cerebral artery"
+},
+"FJ1730": {
+"tissue": "skip",
+"name": "third ventricle"
+},
+"FJ1731": {
+"tissue": "skip",
+"name": "fourth ventricle"
+},
+"FJ1732": {
+"tissue": "brain",
+"name": "left angular gyrus"
+},
+"FJ1733": {
+"tissue": "brain",
+"name": "right angular gyrus"
+},
+"FJ1734": {
+"tissue": "brain_white",
+"name": "anterior commissure"
+},
+"FJ1735": {
+"tissue": "brain",
+"name": "brachium of left superior colliculus"
+},
+"FJ1736": {
+"tissue": "brain",
+"name": "brachium of right superior colliculus"
+},
+"FJ1737": {
+"tissue": "cord",
+"name": "central canal of spinal cord"
+},
+"FJ1738": {
+"tissue": "brain",
+"name": "cerebral aqueduct"
+},
+"FJ1739": {
+"tissue": "brain",
+"name": "left cingulate gyrus"
+},
+"FJ1740": {
+"tissue": "brain",
+"name": "right cingulate gyrus"
+},
+"FJ1741": {
+"tissue": "brain_white",
+"name": "commissure of fornix of forebrain"
+},
+"FJ1742": {
+"tissue": "brain_white",
+"name": "corpus callosum"
+},
+"FJ1743": {
+"tissue": "brain",
+"name": "habenula"
+},
+"FJ1744": {
+"tissue": "brain",
+"name": "left inferior frontal gyrus"
+},
+"FJ1745": {
+"tissue": "brain",
+"name": "right inferior frontal gyrus"
+},
+"FJ1746": {
+"tissue": "brain",
+"name": "left inferior temporal gyrus"
+},
+"FJ1747": {
+"tissue": "brain",
+"name": "right inferior temporal gyrus"
+},
+"FJ1748": {
+"tissue": "brain",
+"name": "left insula"
+},
+"FJ1749": {
+"tissue": "brain",
+"name": "right insula"
+},
+"FJ1750": {
+"tissue": "brain_white",
+"name": "left internal capsule"
+},
+"FJ1751": {
+"tissue": "brain_white",
+"name": "right internal capsule"
+},
+"FJ1752": {
+"tissue": "heart",
+"name": "anatomical conduit space"
+},
+"FJ1753": {
+"tissue": "brain",
+"name": "left amygdala"
+},
+"FJ1754": {
+"tissue": "brain",
+"name": "left caudate nucleus"
+},
+"FJ1755": {
+"tissue": "skip",
+"name": "choroid plexus of cerebral hemisphere"
+},
+"FJ1756": {
+"tissue": "brain_white",
+"name": "left fornix of forebrain"
+},
+"FJ1757": {
+"tissue": "brain",
+"name": "left globus pallidus"
+},
+"FJ1758": {
+"tissue": "brain_white",
+"name": "white matter of left cerebral hemisphere"
+},
+"FJ1759": {
+"tissue": "brain",
+"name": "left hippocampus"
+},
+"FJ1760": {
+"tissue": "brain",
+"name": "hypothalamus"
+},
+"FJ1761": {
+"tissue": "brain",
+"name": "brachium of left inferior colliculus"
+},
+"FJ1762": {
+"tissue": "brain",
+"name": "left inferior colliculus"
+},
+"FJ1763": {
+"tissue": "dura",
+"name": "anatomical compartment space"
+},
+"FJ1764": {
+"tissue": "brain",
+"name": "lamina of cerebral hemisphere"
+},
+"FJ1766": {
+"tissue": "brain",
+"name": "left lateral geniculate body"
+},
+"FJ1767": {
+"tissue": "skip",
+"name": "left lateral ventricle"
+},
+"FJ1768": {
+"tissue": "brain",
+"name": "gray matter of diencephalon"
+},
+"FJ1769": {
+"tissue": "cord",
+"name": "medulla oblongata"
+},
+"FJ1770": {
+"tissue": "brain",
+"name": "cardinal segment of brain"
+},
+"FJ1771": {
+"tissue": "nerve",
+"name": "optic chiasm"
+},
+"FJ1772": {
+"tissue": "nerve",
+"name": "left optic nerve"
+},
+"FJ1773": {
+"tissue": "tendon",
+"name": "left optic tract"
+},
+"FJ1774": {
+"tissue": "brain_white",
+"name": "peduncle of midbrain"
+},
+"FJ1775": {
+"tissue": "brain_white",
+"name": "pons"
+},
+"FJ1776": {
+"tissue": "brain",
+"name": "left putamen"
+},
+"FJ1777": {
+"tissue": "brain",
+"name": "left stria medullaris of thalamus"
+},
+"FJ1778": {
+"tissue": "brain",
+"name": "left stria terminalis"
+},
+"FJ1779": {
+"tissue": "brain",
+"name": "left superior colliculus"
+},
+"FJ1780": {
+"tissue": "brain",
+"name": "tuber cinereum"
+},
+"FJ1781": {
+"tissue": "brain",
+"name": "cerebellum"
+},
+"FJ1782": {
+"tissue": "brain",
+"name": "left thalamus"
+},
+"FJ1783": {
+"tissue": "brain",
+"name": "left fusiform gyrus"
+},
+"FJ1784": {
+"tissue": "brain",
+"name": "right fusiform gyrus"
+},
+"FJ1785": {
+"tissue": "brain",
+"name": "left parahippocampal gyrus"
+},
+"FJ1786": {
+"tissue": "brain",
+"name": "right parahippocampal gyrus"
+},
+"FJ1787": {
+"tissue": "brain",
+"name": "left middle frontal gyrus"
+},
+"FJ1788": {
+"tissue": "brain",
+"name": "right middle frontal gyrus"
+},
+"FJ1789": {
+"tissue": "brain",
+"name": "left middle temporal gyrus"
+},
+"FJ1790": {
+"tissue": "brain",
+"name": "right middle temporal gyrus"
+},
+"FJ1791": {
+"tissue": "brain",
+"name": "left occipital lobe"
+},
+"FJ1792": {
+"tissue": "brain",
+"name": "right occipital lobe"
+},
+"FJ1793": {
+"tissue": "brain",
+"name": "orbital gyrus"
+},
+"FJ1794": {
+"tissue": "brain",
+"name": "orbital gyrus"
+},
+"FJ1795": {
+"tissue": "brain",
+"name": "circumventricular organ of neuraxis"
+},
+"FJ1796": {
+"tissue": "brain",
+"name": "pituitary gland"
+},
+"FJ1797": {
+"tissue": "brain",
+"name": "left postcentral gyrus"
+},
+"FJ1798": {
+"tissue": "brain",
+"name": "right postcentral gyrus"
+},
+"FJ1799": {
+"tissue": "brain_white",
+"name": "commissure of diencephalon"
+},
+"FJ1800": {
+"tissue": "brain",
+"name": "left precentral gyrus"
+},
+"FJ1801": {
+"tissue": "brain",
+"name": "right precentral gyrus"
+},
+"FJ1802": {
+"tissue": "brain",
+"name": "right caudate nucleus"
+},
+"FJ1803": {
+"tissue": "skip",
+"name": "choroid plexus of cerebral hemisphere"
+},
+"FJ1804": {
+"tissue": "brain_white",
+"name": "right fornix of forebrain"
+},
+"FJ1805": {
+"tissue": "brain",
+"name": "right globus pallidus"
+},
+"FJ1806": {
+"tissue": "brain_white",
+"name": "white matter of right cerebral hemisphere"
+},
+"FJ1807": {
+"tissue": "brain",
+"name": "right hippocampus"
+},
+"FJ1808": {
+"tissue": "brain",
+"name": "hypothalamus"
+},
+"FJ1809": {
+"tissue": "brain",
+"name": "brachium of right inferior colliculus"
+},
+"FJ1810": {
+"tissue": "brain",
+"name": "right inferior colliculus"
+},
+"FJ1811": {
+"tissue": "dura",
+"name": "anatomical compartment space"
+},
+"FJ1812": {
+"tissue": "brain",
+"name": "lamina of cerebral hemisphere"
+},
+"FJ1813": {
+"tissue": "brain",
+"name": "right lateral geniculate body"
+},
+"FJ1814": {
+"tissue": "skip",
+"name": "right lateral ventricle"
+},
+"FJ1815": {
+"tissue": "brain",
+"name": "gray matter of diencephalon"
+},
+"FJ1816": {
+"tissue": "brain",
+"name": "right medial geniculate body"
+},
+"FJ1816M": {
+"tissue": "brain",
+"name": "left medial geniculate body"
+},
+"FJ1817": {
+"tissue": "brain",
+"name": "cardinal segment of brain"
+},
+"FJ1818": {
+"tissue": "nerve",
+"name": "optic chiasm"
+},
+"FJ1819": {
+"tissue": "nerve",
+"name": "right optic nerve"
+},
+"FJ1820": {
+"tissue": "tendon",
+"name": "right optic tract"
+},
+"FJ1821": {
+"tissue": "brain_white",
+"name": "peduncle of midbrain"
+},
+"FJ1822": {
+"tissue": "brain_white",
+"name": "pons"
+},
+"FJ1823": {
+"tissue": "brain",
+"name": "right putamen"
+},
+"FJ1824": {
+"tissue": "brain",
+"name": "right stria medullaris of thalamus"
+},
+"FJ1825": {
+"tissue": "brain",
+"name": "stria of telencephalon"
+},
+"FJ1826": {
+"tissue": "brain",
+"name": "right superior colliculus"
+},
+"FJ1827": {
+"tissue": "brain",
+"name": "right thalamus"
+},
+"FJ1828": {
+"tissue": "brain",
+"name": "tuber cinereum"
+},
+"FJ1829": {
+"tissue": "brain",
+"name": "right amygdala"
+},
+"FJ1830": {
+"tissue": "brain",
+"name": "cerebellum"
+},
+"FJ1831": {
+"tissue": "cord",
+"name": "medulla oblongata"
+},
+"FJ1832": {
+"tissue": "brain",
+"name": "septum of neuraxis"
+},
+"FJ1833": {
+"tissue": "brain",
+"name": "left superior frontal gyrus"
+},
+"FJ1834": {
+"tissue": "brain",
+"name": "right superior frontal gyrus"
+},
+"FJ1835": {
+"tissue": "brain",
+"name": "left superior parietal lobule"
+},
+"FJ1836": {
+"tissue": "brain",
+"name": "right superior parietal lobule"
+},
+"FJ1837": {
+"tissue": "brain",
+"name": "anterior part of left superior temporal gyrus"
+},
+"FJ1838": {
+"tissue": "brain",
+"name": "anterior part of right superior temporal gyrus"
+},
+"FJ1839": {
+"tissue": "brain",
+"name": "posterior part of left superior temporal gyrus"
+},
+"FJ1840": {
+"tissue": "brain",
+"name": "posterior part of right superior temporal gyrus"
+},
+"FJ1841": {
+"tissue": "brain",
+"name": "left supramarginal gyrus"
+},
+"FJ1842": {
+"tissue": "brain",
+"name": "right supramarginal gyrus"
+},
+"FJ1843": {
+"tissue": "dura",
+"name": "region of dura mater"
+},
+"FJ1844": {
+"tissue": "artery",
+"name": "basilar artery"
+},
+"FJ1846": {
+"tissue": "artery",
+"name": "celiac artery"
+},
+"FJ1853": {
+"tissue": "liver",
+"name": "hepatic portal vein"
+},
+"FJ1858": {
+"tissue": "liver",
+"name": "hepatovenous segment ix"
+},
+"FJ1867": {
+"tissue": "liver",
+"name": "tributary of middle hepatic vein"
+},
+"FJ1874": {
+"tissue": "liver",
+"name": "left lobe branch of left hepatic artery"
+},
+"FJ1883": {
+"tissue": "liver",
+"name": "caudate lobe tributary of left hepatic biliary tree"
+},
+"FJ1893": {
+"tissue": "vein",
+"name": "left portal vein"
+},
+"FJ1895": {
+"tissue": "gland",
+"name": "pancreas"
+},
+"FJ1896": {
+"tissue": "gland",
+"name": "pancreatic duct"
+},
+"FJ1913": {
+"tissue": "vein",
+"name": "right portal vein"
+},
+"FJ1914": {
+"tissue": "vein",
+"name": "caudate lobe branch of right portal vein"
+},
+"FJ1916": {
+"tissue": "liver",
+"name": "caudate lobe branch of right hepatic artery"
+},
+"FJ1924": {
+"tissue": "liver",
+"name": "right lobe branch of right hepatic artery"
+},
+"FJ1928": {
+"tissue": "artery",
+"name": "superior mesenteric artery"
+},
+"FJ1931": {
+"tissue": "artery",
+"name": "descending thoracic aorta"
+},
+"FJ1932": {
+"tissue": "artery",
+"name": "abdominal aorta"
+},
+"FJ1933": {
+"tissue": "airway",
+"name": "bronchial artery"
+},
+"FJ1934": {
+"tissue": "gut",
+"name": "esophageal artery"
+},
+"FJ1935": {
+"tissue": "artery",
+"name": "right superior intercostal artery"
+},
+"FJ1936": {
+"tissue": "artery",
+"name": "right superior epigastric artery"
+},
+"FJ1937": {
+"tissue": "artery",
+"name": "right internal thoracic artery"
+},
+"FJ1938": {
+"tissue": "artery",
+"name": "right lateral thoracic artery"
+},
+"FJ1939": {
+"tissue": "artery",
+"name": "right first posterior intercostal artery"
+},
+"FJ1950": {
+"tissue": "artery",
+"name": "right second posterior intercostal artery"
+},
+"FJ1961": {
+"tissue": "artery",
+"name": "posterior intercostal arteries"
+},
+"FJ1967": {
+"tissue": "artery",
+"name": "right subcostal artery"
+},
+"FJ1969": {
+"tissue": "artery",
+"name": "right musculophrenic artery"
+},
+"FJ1970": {
+"tissue": "artery",
+"name": "left superior intercostal artery"
+},
+"FJ1971": {
+"tissue": "artery",
+"name": "left superior epigastric artery"
+},
+"FJ1972": {
+"tissue": "artery",
+"name": "left internal thoracic artery"
+},
+"FJ1973": {
+"tissue": "artery",
+"name": "left first posterior intercostal artery"
+},
+"FJ1974": {
+"tissue": "artery",
+"name": "left second posterior intercostal artery"
+},
+"FJ1975": {
+"tissue": "artery",
+"name": "posterior intercostal arteries"
+},
+"FJ1976": {
+"tissue": "artery",
+"name": "left lateral thoracic artery"
+},
+"FJ1977": {
+"tissue": "artery",
+"name": "left subcostal artery"
+},
+"FJ1979": {
+"tissue": "artery",
+"name": "left musculophrenic artery"
+},
+"FJ1981": {
+"tissue": "vein",
+"name": "accessory hemiazygos vein"
+},
+"FJ1985": {
+"tissue": "vein",
+"name": "set of anterior intercostal veins"
+},
+"FJ1986": {
+"tissue": "vein",
+"name": "left superior intercostal vein"
+},
+"FJ1987": {
+"tissue": "vein",
+"name": "left subcostal vein"
+},
+"FJ1988": {
+"tissue": "vein",
+"name": "left musculophrenic vein"
+},
+"FJ1991": {
+"tissue": "vein",
+"name": "right superior intercostal vein"
+},
+"FJ1993": {
+"tissue": "vein",
+"name": "internal thoracic vein"
+},
+"FJ1994": {
+"tissue": "vein",
+"name": "set of anterior intercostal veins"
+},
+"FJ1995": {
+"tissue": "vein",
+"name": "right subcostal vein"
+},
+"FJ1996": {
+"tissue": "vein",
+"name": "right musculophrenic vein"
+},
+"FJ2011": {
+"tissue": "artery",
+"name": "superior mesenteric artery"
+},
+"FJ2013": {
+"tissue": "artery",
+"name": "celiac artery"
+},
+"FJ2025": {
+"tissue": "artery",
+"name": "marginal colic artery"
+},
+"FJ2034": {
+"tissue": "artery",
+"name": "ileal branch of inferior branch of ileocolic artery"
+},
+"FJ2038": {
+"tissue": "artery",
+"name": "right renal artery"
+},
+"FJ2041": {
+"tissue": "artery",
+"name": "right anterior segmental artery"
+},
+"FJ2042": {
+"tissue": "artery",
+"name": "superior segmental branch of right renal artery"
+},
+"FJ2043": {
+"tissue": "artery",
+"name": "inferior segmental branch of right renal artery"
+},
+"FJ2044": {
+"tissue": "artery",
+"name": "right anterior segmental artery"
+},
+"FJ2045": {
+"tissue": "artery",
+"name": "posterior segmental branch of right renal artery"
+},
+"FJ2046": {
+"tissue": "artery",
+"name": "left renal artery"
+},
+"FJ2049": {
+"tissue": "artery",
+"name": "inferior segmental branch of left renal artery"
+},
+"FJ2052": {
+"tissue": "artery",
+"name": "superior segmental branch of left renal artery"
+},
+"FJ2053": {
+"tissue": "artery",
+"name": "posterior segmental branch of left renal artery"
+},
+"FJ2054": {
+"tissue": "artery",
+"name": "posterior segmental branch of left renal artery"
+},
+"FJ2055": {
+"tissue": "artery",
+"name": "right dorsalis pedis artery"
+},
+"FJ2056": {
+"tissue": "gland",
+"name": "deep dorsal vein of penis"
+},
+"FJ2057": {
+"tissue": "artery",
+"name": "descending branch of right lateral circumflex femoral artery"
+},
+"FJ2058": {
+"tissue": "artery",
+"name": "branch of lateral plantar artery"
+},
+"FJ2059": {
+"tissue": "vein",
+"name": "dorsal venous arch of left foot"
+},
+"FJ2060": {
+"tissue": "vein",
+"name": "dorsal venous arch of left foot"
+},
+"FJ2061": {
+"tissue": "vein",
+"name": "dorsal venous arch of right foot"
+},
+"FJ2062": {
+"tissue": "vein",
+"name": "dorsal venous arch of right foot"
+},
+"FJ2063": {
+"tissue": "artery",
+"name": "descending branch of left lateral circumflex femoral artery"
+},
+"FJ2064": {
+"tissue": "artery",
+"name": "branch of lateral plantar artery"
+},
+"FJ2065": {
+"tissue": "artery",
+"name": "left anterior tibial artery"
+},
+"FJ2066": {
+"tissue": "artery",
+"name": "left anterior tibial recurrent artery"
+},
+"FJ2067": {
+"tissue": "artery",
+"name": "left arcuate artery"
+},
+"FJ2068": {
+"tissue": "artery",
+"name": "left deep plantar artery"
+},
+"FJ2069": {
+"tissue": "artery",
+"name": "left descending genicular artery"
+},
+"FJ2072": {
+"tissue": "artery",
+"name": "digital artery of foot"
+},
+"FJ2073": {
+"tissue": "artery",
+"name": "left dorsalis pedis artery"
+},
+"FJ2074": {
+"tissue": "artery",
+"name": "left femoral artery"
+},
+"FJ2076": {
+"tissue": "artery",
+"name": "left inferior lateral genicular artery"
+},
+"FJ2077": {
+"tissue": "artery",
+"name": "left inferior medial genicular artery"
+},
+"FJ2078": {
+"tissue": "artery",
+"name": "left lateral circumflex femoral artery"
+},
+"FJ2079": {
+"tissue": "artery",
+"name": "left lateral plantar artery"
+},
+"FJ2080": {
+"tissue": "artery",
+"name": "left lateral superior genicular artery"
+},
+"FJ2081": {
+"tissue": "artery",
+"name": "left lateral tarsal artery"
+},
+"FJ2082": {
+"tissue": "artery",
+"name": "left medial plantar artery"
+},
+"FJ2083": {
+"tissue": "artery",
+"name": "left medial superior genicular artery"
+},
+"FJ2084": {
+"tissue": "artery",
+"name": "left middle genicular artery"
+},
+"FJ2085": {
+"tissue": "artery",
+"name": "left plantar arch"
+},
+"FJ2086": {
+"tissue": "artery",
+"name": "left popliteal artery"
+},
+"FJ2087": {
+"tissue": "artery",
+"name": "left posterior tibial artery"
+},
+"FJ2089": {
+"tissue": "artery",
+"name": "left superficial medial plantar artery"
+},
+"FJ2090": {
+"tissue": "artery",
+"name": "set of perforating arteries"
+},
+"FJ2091": {
+"tissue": "artery",
+"name": "set of calcaneal branches of posterior tibial artery"
+},
+"FJ2092": {
+"tissue": "artery",
+"name": "set of common plantar digital arteries"
+},
+"FJ2093": {
+"tissue": "artery",
+"name": "set of dorsal digital arteries"
+},
+"FJ2094": {
+"tissue": "artery",
+"name": "set of perforating arteries"
+},
+"FJ2095": {
+"tissue": "artery",
+"name": "set of plantar digital arteries proper"
+},
+"FJ2096": {
+"tissue": "artery",
+"name": "plantar metatarsal artery"
+},
+"FJ2097": {
+"tissue": "vein",
+"name": "left anterior tibial vein"
+},
+"FJ2099": {
+"tissue": "vein",
+"name": "left deep femoral vein"
+},
+"FJ2100": {
+"tissue": "vein",
+"name": "set of perforating veins"
+},
+"FJ2102": {
+"tissue": "vein",
+"name": "left femoral vein"
+},
+"FJ2103": {
+"tissue": "vein",
+"name": "left great saphenous vein"
+},
+"FJ2107": {
+"tissue": "vein",
+"name": "left genicular vein"
+},
+"FJ2108": {
+"tissue": "vein",
+"name": "left genicular vein"
+},
+"FJ2113": {
+"tissue": "vein",
+"name": "tributary of plantar venous arch"
+},
+"FJ2115": {
+"tissue": "vein",
+"name": "tributary of plantar venous arch"
+},
+"FJ2117": {
+"tissue": "vein",
+"name": "left popliteal vein"
+},
+"FJ2118": {
+"tissue": "vein",
+"name": "left posterior tibial vein"
+},
+"FJ2119": {
+"tissue": "vein",
+"name": "set of perforating veins"
+},
+"FJ2120": {
+"tissue": "vein",
+"name": "set of plantar digital veins"
+},
+"FJ2121": {
+"tissue": "vein",
+"name": "left small saphenous vein"
+},
+"FJ2122": {
+"tissue": "vein",
+"name": "left superficial epigastric vein"
+},
+"FJ2124": {
+"tissue": "vein",
+"name": "left genicular vein"
+},
+"FJ2125": {
+"tissue": "vein",
+"name": "left genicular vein"
+},
+"FJ2127": {
+"tissue": "artery",
+"name": "set of perforating arteries"
+},
+"FJ2128": {
+"tissue": "vein",
+"name": "plantar venous arch of left foot"
+},
+"FJ2129": {
+"tissue": "vein",
+"name": "plantar venous arch of right foot"
+},
+"FJ2130": {
+"tissue": "artery",
+"name": "right anterior tibial artery"
+},
+"FJ2131": {
+"tissue": "artery",
+"name": "right anterior tibial recurrent artery"
+},
+"FJ2132": {
+"tissue": "vein",
+"name": "right anterior tibial vein"
+},
+"FJ2133": {
+"tissue": "artery",
+"name": "right arcuate artery"
+},
+"FJ2135": {
+"tissue": "vein",
+"name": "right deep femoral vein"
+},
+"FJ2136": {
+"tissue": "artery",
+"name": "right deep plantar artery"
+},
+"FJ2137": {
+"tissue": "artery",
+"name": "right descending genicular artery"
+},
+"FJ2138": {
+"tissue": "vein",
+"name": "set of perforating veins"
+},
+"FJ2141": {
+"tissue": "artery",
+"name": "digital artery of foot"
+},
+"FJ2143": {
+"tissue": "artery",
+"name": "right femoral artery"
+},
+"FJ2144": {
+"tissue": "vein",
+"name": "right femoral vein"
+},
+"FJ2145": {
+"tissue": "vein",
+"name": "right great saphenous vein"
+},
+"FJ2150": {
+"tissue": "artery",
+"name": "right inferior lateral genicular artery"
+},
+"FJ2151": {
+"tissue": "vein",
+"name": "right genicular vein"
+},
+"FJ2152": {
+"tissue": "artery",
+"name": "right inferior medial genicular artery"
+},
+"FJ2153": {
+"tissue": "vein",
+"name": "right genicular vein"
+},
+"FJ2158": {
+"tissue": "artery",
+"name": "right lateral circumflex femoral artery"
+},
+"FJ2159": {
+"tissue": "artery",
+"name": "right lateral plantar artery"
+},
+"FJ2160": {
+"tissue": "vein",
+"name": "tributary of plantar venous arch"
+},
+"FJ2162": {
+"tissue": "artery",
+"name": "right lateral superior genicular artery"
+},
+"FJ2163": {
+"tissue": "artery",
+"name": "right lateral tarsal artery"
+},
+"FJ2164": {
+"tissue": "artery",
+"name": "right medial plantar artery"
+},
+"FJ2165": {
+"tissue": "vein",
+"name": "tributary of plantar venous arch"
+},
+"FJ2166": {
+"tissue": "artery",
+"name": "right medial superior genicular artery"
+},
+"FJ2167": {
+"tissue": "artery",
+"name": "right middle genicular artery"
+},
+"FJ2169": {
+"tissue": "artery",
+"name": "right plantar arch"
+},
+"FJ2170": {
+"tissue": "artery",
+"name": "right popliteal artery"
+},
+"FJ2171": {
+"tissue": "vein",
+"name": "right popliteal vein"
+},
+"FJ2172": {
+"tissue": "artery",
+"name": "right posterior tibial artery"
+},
+"FJ2173": {
+"tissue": "vein",
+"name": "right posterior tibial vein"
+},
+"FJ2174": {
+"tissue": "vein",
+"name": "set of perforating veins"
+},
+"FJ2175": {
+"tissue": "vein",
+"name": "set of plantar digital veins"
+},
+"FJ2176": {
+"tissue": "vein",
+"name": "right small saphenous vein"
+},
+"FJ2178": {
+"tissue": "vein",
+"name": "right superficial epigastric vein"
+},
+"FJ2179": {
+"tissue": "artery",
+"name": "right superficial medial plantar artery"
+},
+"FJ2181": {
+"tissue": "vein",
+"name": "right genicular vein"
+},
+"FJ2182": {
+"tissue": "vein",
+"name": "right genicular vein"
+},
+"FJ2183": {
+"tissue": "vein",
+"name": "left anterior tibial vein"
+},
+"FJ2184": {
+"tissue": "vein",
+"name": "left fibular vein"
+},
+"FJ2185": {
+"tissue": "vein",
+"name": "set of dorsal digital veins"
+},
+"FJ2186": {
+"tissue": "vein",
+"name": "dorsal metacarpal vein"
+},
+"FJ2187": {
+"tissue": "vein",
+"name": "left fibular vein"
+},
+"FJ2188": {
+"tissue": "vein",
+"name": "left lateral circumflex femoral vein"
+},
+"FJ2189": {
+"tissue": "vein",
+"name": "left medial circumflex femoral vein"
+},
+"FJ2190": {
+"tissue": "vein",
+"name": "right fibular vein"
+},
+"FJ2191": {
+"tissue": "vein",
+"name": "plantar metatarsal vein"
+},
+"FJ2192": {
+"tissue": "vein",
+"name": "set of perforating veins"
+},
+"FJ2193": {
+"tissue": "vein",
+"name": "right anterior tibial vein"
+},
+"FJ2194": {
+"tissue": "vein",
+"name": "right fibular vein"
+},
+"FJ2195": {
+"tissue": "artery",
+"name": "set of calcaneal branches of posterior tibial artery"
+},
+"FJ2196": {
+"tissue": "artery",
+"name": "set of common plantar digital arteries"
+},
+"FJ2197": {
+"tissue": "artery",
+"name": "set of dorsal digital arteries"
+},
+"FJ2198": {
+"tissue": "vein",
+"name": "set of dorsal digital veins"
+},
+"FJ2199": {
+"tissue": "vein",
+"name": "dorsal metacarpal vein"
+},
+"FJ2200": {
+"tissue": "vein",
+"name": "right fibular vein"
+},
+"FJ2201": {
+"tissue": "vein",
+"name": "right lateral circumflex femoral vein"
+},
+"FJ2202": {
+"tissue": "vein",
+"name": "right medial circumflex femoral vein"
+},
+"FJ2203": {
+"tissue": "artery",
+"name": "set of perforating arteries"
+},
+"FJ2204": {
+"tissue": "artery",
+"name": "set of plantar digital arteries proper"
+},
+"FJ2205": {
+"tissue": "artery",
+"name": "set of plantar digital arteries proper"
+},
+"FJ2206": {
+"tissue": "artery",
+"name": "plantar metatarsal artery"
+},
+"FJ2207": {
+"tissue": "vein",
+"name": "plantar metatarsal vein"
+},
+"FJ2208": {
+"tissue": "vein",
+"name": "superficial dorsal vein of penis"
+},
+"FJ2209": {
+"tissue": "artery",
+"name": "right inferior thyroid artery"
+},
+"FJ2210": {
+"tissue": "artery",
+"name": "left inferior thyroid artery"
+},
+"FJ2211": {
+"tissue": "artery",
+"name": "acromial branch of left thoraco-acromial artery"
+},
+"FJ2212": {
+"tissue": "artery",
+"name": "left anterior circumflex humeral artery"
+},
+"FJ2213": {
+"tissue": "vein",
+"name": "left anterior circumflex humeral vein"
+},
+"FJ2214": {
+"tissue": "artery",
+"name": "left anterior interosseous artery"
+},
+"FJ2215": {
+"tissue": "artery",
+"name": "left inferior ulnar collateral artery"
+},
+"FJ2216": {
+"tissue": "artery",
+"name": "left axillary artery"
+},
+"FJ2217": {
+"tissue": "vein",
+"name": "left axillary vein"
+},
+"FJ2218": {
+"tissue": "vein",
+"name": "left basilic vein"
+},
+"FJ2219": {
+"tissue": "artery",
+"name": "left brachial artery"
+},
+"FJ2220": {
+"tissue": "vein",
+"name": "left cephalic vein"
+},
+"FJ2221": {
+"tissue": "artery",
+"name": "left circumflex scapular artery"
+},
+"FJ2222": {
+"tissue": "vein",
+"name": "left circumflex scapular vein"
+},
+"FJ2223": {
+"tissue": "artery",
+"name": "left common interosseous artery"
+},
+"FJ2224": {
+"tissue": "artery",
+"name": "left costocervical trunk"
+},
+"FJ2225": {
+"tissue": "artery",
+"name": "left deep brachial artery"
+},
+"FJ2226": {
+"tissue": "artery",
+"name": "left deep cervical artery"
+},
+"FJ2227": {
+"tissue": "artery",
+"name": "left deep palmar arch"
+},
+"FJ2228": {
+"tissue": "vein",
+"name": "dorsal venous network of left hand"
+},
+"FJ2229": {
+"tissue": "vein",
+"name": "left deep palmar venous arch"
+},
+"FJ2230": {
+"tissue": "artery",
+"name": "deltoid branch of left thoraco-acromial artery"
+},
+"FJ2231": {
+"tissue": "artery",
+"name": "dorsal carpal branch of left radial artery"
+},
+"FJ2232": {
+"tissue": "artery",
+"name": "left dorsal scapular artery"
+},
+"FJ2233": {
+"tissue": "vein",
+"name": "left lateral thoracic vein"
+},
+"FJ2234": {
+"tissue": "vein",
+"name": "left median antebrachial vein"
+},
+"FJ2235": {
+"tissue": "vein",
+"name": "left median cubital vein"
+},
+"FJ2236": {
+"tissue": "artery",
+"name": "left dorsal carpal branch of ulnar artery"
+},
+"FJ2237": {
+"tissue": "artery",
+"name": "left palmar metacarpal artery"
+},
+"FJ2238": {
+"tissue": "vein",
+"name": "left palmar metacarpal vein"
+},
+"FJ2239": {
+"tissue": "artery",
+"name": "left posterior circumflex humeral artery"
+},
+"FJ2240": {
+"tissue": "artery",
+"name": "left posterior circumflex humeral artery"
+},
+"FJ2241": {
+"tissue": "artery",
+"name": "left posterior ulnar recurrent artery"
+},
+"FJ2242": {
+"tissue": "artery",
+"name": "left radial artery"
+},
+"FJ2243": {
+"tissue": "artery",
+"name": "left radial recurrent artery"
+},
+"FJ2244": {
+"tissue": "vein",
+"name": "left radial vein"
+},
+"FJ2245": {
+"tissue": "artery",
+"name": "left recurrent interosseous artery"
+},
+"FJ2246": {
+"tissue": "artery",
+"name": "left subscapular artery"
+},
+"FJ2247": {
+"tissue": "vein",
+"name": "left subscapular vein"
+},
+"FJ2248": {
+"tissue": "artery",
+"name": "left superficial palmar arterial arch"
+},
+"FJ2249": {
+"tissue": "vein",
+"name": "left superficial palmar venous arch"
+},
+"FJ2250": {
+"tissue": "vein",
+"name": "left suprascapular vein"
+},
+"FJ2251": {
+"tissue": "artery",
+"name": "left suprascapular artery"
+},
+"FJ2252": {
+"tissue": "artery",
+"name": "trunk of left thoraco-acromial artery"
+},
+"FJ2253": {
+"tissue": "artery",
+"name": "left thoracodorsal artery"
+},
+"FJ2254": {
+"tissue": "vein",
+"name": "left thoracodorsal vein"
+},
+"FJ2255": {
+"tissue": "artery",
+"name": "left thyrocervical trunk"
+},
+"FJ2256": {
+"tissue": "artery",
+"name": "left superficial cervical artery"
+},
+"FJ2257": {
+"tissue": "artery",
+"name": "left transverse cervical artery"
+},
+"FJ2258": {
+"tissue": "artery",
+"name": "left ulnar artery"
+},
+"FJ2259": {
+"tissue": "artery",
+"name": "left anterior ulnar recurrent artery"
+},
+"FJ2260": {
+"tissue": "vein",
+"name": "left ulnar vein"
+},
+"FJ2261": {
+"tissue": "artery",
+"name": "radial collateral branch of left deep brachial artery"
+},
+"FJ2262": {
+"tissue": "artery",
+"name": "radial collateral branch of right deep brachial artery"
+},
+"FJ2263": {
+"tissue": "artery",
+"name": "acromial branch of right thoraco-acromial artery"
+},
+"FJ2264": {
+"tissue": "artery",
+"name": "right anterior circumflex humeral artery"
+},
+"FJ2265": {
+"tissue": "vein",
+"name": "right anterior circumflex humeral vein"
+},
+"FJ2266": {
+"tissue": "artery",
+"name": "right anterior interosseous artery"
+},
+"FJ2267": {
+"tissue": "artery",
+"name": "right inferior ulnar collateral artery"
+},
+"FJ2268": {
+"tissue": "artery",
+"name": "right axillary artery"
+},
+"FJ2269": {
+"tissue": "vein",
+"name": "right axillary vein"
+},
+"FJ2270": {
+"tissue": "vein",
+"name": "right basilic vein"
+},
+"FJ2271": {
+"tissue": "artery",
+"name": "right brachial artery"
+},
+"FJ2272": {
+"tissue": "vein",
+"name": "right cephalic vein"
+},
+"FJ2273": {
+"tissue": "artery",
+"name": "right circumflex scapular artery"
+},
+"FJ2274": {
+"tissue": "vein",
+"name": "right circumflex scapular vein"
+},
+"FJ2275": {
+"tissue": "artery",
+"name": "right common interosseous artery"
+},
+"FJ2276": {
+"tissue": "artery",
+"name": "right costocervical trunk"
+},
+"FJ2277": {
+"tissue": "artery",
+"name": "right deep brachial artery"
+},
+"FJ2278": {
+"tissue": "artery",
+"name": "right deep cervical artery"
+},
+"FJ2279": {
+"tissue": "artery",
+"name": "right deep palmar arch"
+},
+"FJ2280": {
+"tissue": "vein",
+"name": "dorsal venous network of right hand"
+},
+"FJ2281": {
+"tissue": "vein",
+"name": "right deep palmar venous arch"
+},
+"FJ2282": {
+"tissue": "artery",
+"name": "deltoid branch of right thoraco-acromial artery"
+},
+"FJ2283": {
+"tissue": "artery",
+"name": "dorsal carpal branch of right radial artery"
+},
+"FJ2284": {
+"tissue": "artery",
+"name": "right dorsal scapular artery"
+},
+"FJ2285": {
+"tissue": "vein",
+"name": "right lateral thoracic vein"
+},
+"FJ2286": {
+"tissue": "vein",
+"name": "right median antebrachial vein"
+},
+"FJ2287": {
+"tissue": "vein",
+"name": "right median cubital vein"
+},
+"FJ2288": {
+"tissue": "artery",
+"name": "right dorsal carpal branch of ulnar artery"
+},
+"FJ2289": {
+"tissue": "artery",
+"name": "right palmar metacarpal artery"
+},
+"FJ2290": {
+"tissue": "vein",
+"name": "right palmar metacarpal vein"
+},
+"FJ2291": {
+"tissue": "artery",
+"name": "right posterior circumflex humeral artery"
+},
+"FJ2292": {
+"tissue": "artery",
+"name": "right posterior circumflex humeral artery"
+},
+"FJ2293": {
+"tissue": "artery",
+"name": "right posterior ulnar recurrent artery"
+},
+"FJ2294": {
+"tissue": "artery",
+"name": "right radial artery"
+},
+"FJ2295": {
+"tissue": "artery",
+"name": "right radial recurrent artery"
+},
+"FJ2296": {
+"tissue": "vein",
+"name": "right radial vein"
+},
+"FJ2297": {
+"tissue": "artery",
+"name": "right recurrent interosseous artery"
+},
+"FJ2298": {
+"tissue": "artery",
+"name": "right subscapular artery"
+},
+"FJ2299": {
+"tissue": "vein",
+"name": "right subscapular vein"
+},
+"FJ2300": {
+"tissue": "artery",
+"name": "right superficial palmar arterial arch"
+},
+"FJ2301": {
+"tissue": "vein",
+"name": "right superficial palmar venous arch"
+},
+"FJ2302": {
+"tissue": "vein",
+"name": "right suprascapular vein"
+},
+"FJ2303": {
+"tissue": "artery",
+"name": "right suprascapular artery"
+},
+"FJ2304": {
+"tissue": "artery",
+"name": "trunk of right thoraco-acromial artery"
+},
+"FJ2305": {
+"tissue": "artery",
+"name": "right thoracodorsal artery"
+},
+"FJ2306": {
+"tissue": "vein",
+"name": "right thoracodorsal vein"
+},
+"FJ2307": {
+"tissue": "artery",
+"name": "right thyrocervical trunk"
+},
+"FJ2308": {
+"tissue": "artery",
+"name": "right superficial cervical artery"
+},
+"FJ2309": {
+"tissue": "artery",
+"name": "right transverse cervical artery"
+},
+"FJ2310": {
+"tissue": "artery",
+"name": "right ulnar artery"
+},
+"FJ2311": {
+"tissue": "artery",
+"name": "right anterior ulnar recurrent artery"
+},
+"FJ2312": {
+"tissue": "vein",
+"name": "right ulnar vein"
+},
+"FJ2313": {
+"tissue": "vein",
+"name": "left medial brachial vein"
+},
+"FJ2314": {
+"tissue": "artery",
+"name": "left arteria radialis indicis"
+},
+"FJ2315": {
+"tissue": "artery",
+"name": "left first common palmar digital artery"
+},
+"FJ2316": {
+"tissue": "artery",
+"name": "left second common palmar digital artery"
+},
+"FJ2317": {
+"tissue": "artery",
+"name": "left third common palmar digital artery"
+},
+"FJ2318": {
+"tissue": "artery",
+"name": "set of dorsal digital arteries"
+},
+"FJ2319": {
+"tissue": "vein",
+"name": "proper palmar digital vein of left little finger"
+},
+"FJ2320": {
+"tissue": "vein",
+"name": "left palmar metacarpal vein"
+},
+"FJ2321": {
+"tissue": "vein",
+"name": "proper palmar digital vein of left little finger"
+},
+"FJ2322": {
+"tissue": "vein",
+"name": "common palmar digital vein"
+},
+"FJ2323": {
+"tissue": "vein",
+"name": "left palmar metacarpal vein"
+},
+"FJ2324": {
+"tissue": "vein",
+"name": "proper palmar digital vein of left index finger"
+},
+"FJ2325": {
+"tissue": "vein",
+"name": "proper palmar digital vein of left index finger"
+},
+"FJ2326": {
+"tissue": "vein",
+"name": "proper palmar digital vein of left middle finger"
+},
+"FJ2327": {
+"tissue": "vein",
+"name": "proper palmar digital vein of left ring finger"
+},
+"FJ2328": {
+"tissue": "vein",
+"name": "proper palmar digital vein of left ring finger"
+},
+"FJ2329": {
+"tissue": "vein",
+"name": "proper palmar digital vein of left little finger"
+},
+"FJ2330": {
+"tissue": "artery",
+"name": "pectoral branch of left thoraco-acromial artery"
+},
+"FJ2331": {
+"tissue": "artery",
+"name": "middle collateral branch of left deep brachial artery"
+},
+"FJ2332": {
+"tissue": "artery",
+"name": "left arteria radialis indicis"
+},
+"FJ2333": {
+"tissue": "artery",
+"name": "medial proper palmar digital artery of left index finger"
+},
+"FJ2334": {
+"tissue": "artery",
+"name": "lateral proper palmar digital artery of left middle finger"
+},
+"FJ2335": {
+"tissue": "artery",
+"name": "lateral proper palmar digital artery of left ring finger"
+},
+"FJ2336": {
+"tissue": "artery",
+"name": "lateral proper palmar digital artery of left little finger"
+},
+"FJ2337": {
+"tissue": "artery",
+"name": "left fourth common palmar digital artery"
+},
+"FJ2338": {
+"tissue": "artery",
+"name": "left arteria princeps pollicis"
+},
+"FJ2339": {
+"tissue": "artery",
+"name": "left arteria princeps pollicis"
+},
+"FJ2340": {
+"tissue": "vein",
+"name": "proper palmar digital vein of left middle finger"
+},
+"FJ2341": {
+"tissue": "vein",
+"name": "right medial brachial vein"
+},
+"FJ2342": {
+"tissue": "artery",
+"name": "right arteria radialis indicis"
+},
+"FJ2343": {
+"tissue": "artery",
+"name": "right first common palmar digital artery"
+},
+"FJ2344": {
+"tissue": "artery",
+"name": "right second common palmar digital artery"
+},
+"FJ2345": {
+"tissue": "artery",
+"name": "right third common palmar digital artery"
+},
+"FJ2346": {
+"tissue": "artery",
+"name": "set of dorsal digital arteries"
+},
+"FJ2347": {
+"tissue": "artery",
+"name": "set of dorsal metacarpal arteries"
+},
+"FJ2348": {
+"tissue": "artery",
+"name": "set of dorsal metacarpal arteries"
+},
+"FJ2349": {
+"tissue": "vein",
+"name": "proper palmar digital vein of right little finger"
+},
+"FJ2350": {
+"tissue": "vein",
+"name": "right palmar metacarpal vein"
+},
+"FJ2351": {
+"tissue": "vein",
+"name": "proper palmar digital vein of right little finger"
+},
+"FJ2352": {
+"tissue": "vein",
+"name": "common palmar digital vein"
+},
+"FJ2353": {
+"tissue": "vein",
+"name": "right palmar metacarpal vein"
+},
+"FJ2354": {
+"tissue": "vein",
+"name": "proper palmar digital vein of right index finger"
+},
+"FJ2355": {
+"tissue": "vein",
+"name": "proper palmar digital vein of right index finger"
+},
+"FJ2356": {
+"tissue": "vein",
+"name": "proper palmar digital vein of right middle finger"
+},
+"FJ2357": {
+"tissue": "vein",
+"name": "proper palmar digital vein of right middle finger"
+},
+"FJ2358": {
+"tissue": "vein",
+"name": "proper palmar digital vein of right ring finger"
+},
+"FJ2359": {
+"tissue": "vein",
+"name": "proper palmar digital vein of right ring finger"
+},
+"FJ2360": {
+"tissue": "vein",
+"name": "proper palmar digital vein of right little finger"
+},
+"FJ2361": {
+"tissue": "artery",
+"name": "pectoral branch of right thoraco-acromial artery"
+},
+"FJ2362": {
+"tissue": "artery",
+"name": "middle collateral branch of right deep brachial artery"
+},
+"FJ2363": {
+"tissue": "artery",
+"name": "right arteria radialis indicis"
+},
+"FJ2364": {
+"tissue": "artery",
+"name": "medial proper palmar digital artery of right index finger"
+},
+"FJ2365": {
+"tissue": "artery",
+"name": "lateral proper palmar digital artery of right middle finger"
+},
+"FJ2366": {
+"tissue": "artery",
+"name": "lateral proper palmar digital artery of right ring finger"
+},
+"FJ2367": {
+"tissue": "artery",
+"name": "medial proper palmar digital artery of middle finger"
+},
+"FJ2368": {
+"tissue": "artery",
+"name": "lateral proper palmar digital artery of right little finger"
+},
+"FJ2369": {
+"tissue": "artery",
+"name": "medial proper palmar digital artery of right ring finger"
+},
+"FJ2370": {
+"tissue": "artery",
+"name": "right fourth common palmar digital artery"
+},
+"FJ2371": {
+"tissue": "artery",
+"name": "right arteria princeps pollicis"
+},
+"FJ2372": {
+"tissue": "artery",
+"name": "right arteria princeps pollicis"
+},
+"FJ2373": {
+"tissue": "artery",
+"name": "right superior ulnar collateral artery"
+},
+"FJ2374": {
+"tissue": "artery",
+"name": "left superior ulnar collateral artery"
+},
+"FJ2386": {
+"tissue": "liver",
+"name": "caudate lobe branch of right hepatic artery"
+},
+"FJ2394": {
+"tissue": "liver",
+"name": "right lobe branch of right hepatic artery"
+},
+"FJ2404": {
+"tissue": "vein",
+"name": "left portal vein"
+},
+"FJ2405": {
+"tissue": "vein",
+"name": "right portal vein"
+},
+"FJ2409": {
+"tissue": "liver",
+"name": "hepatovenous segment vii"
+},
+"FJ2414": {
+"tissue": "liver",
+"name": "middle hepatic vein"
+},
+"FJ2415": {
+"tissue": "liver",
+"name": "left hepatic vein"
+},
+"FJ2416": {
+"tissue": "liver",
+"name": "right hepatic vein"
+},
+"FJ2417": {
+"tissue": "heart",
+"name": "left anterior cusp of pulmonary valve"
+},
+"FJ2418": {
+"tissue": "heart",
+"name": "anterolateral head of lateral papillary muscle of left ventricle"
+},
+"FJ2419": {
+"tissue": "heart",
+"name": "anterior papillary muscle of right ventricle"
+},
+"FJ2420": {
+"tissue": "heart",
+"name": "anterior leaflet of mitral valve"
+},
+"FJ2421": {
+"tissue": "heart",
+"name": "anterior leaflet of tricuspid valve"
+},
+"FJ2422": {
+"tissue": "heart",
+"name": "cavity of left ventricle"
+},
+"FJ2423": {
+"tissue": "heart",
+"name": "cavity of right ventricle"
+},
+"FJ2424": {
+"tissue": "heart",
+"name": "cavity of right atrium"
+},
+"FJ2425": {
+"tissue": "heart",
+"name": "cavity of left atrium"
+},
+"FJ2426": {
+"tissue": "heart",
+"name": "left posterior cusp of aortic valve"
+},
+"FJ2427": {
+"tissue": "heart",
+"name": "posterior cusp of pulmonary valve"
+},
+"FJ2428": {
+"tissue": "heart",
+"name": "wall of ventricle"
+},
+"FJ2429": {
+"tissue": "heart",
+"name": "lateral papillary muscle of left ventricle"
+},
+"FJ2430": {
+"tissue": "heart",
+"name": "posterior papillary muscle of right ventricle"
+},
+"FJ2431": {
+"tissue": "heart",
+"name": "right posterior cusp of aortic valve"
+},
+"FJ2432": {
+"tissue": "heart",
+"name": "posterior leaflet of mitral valve"
+},
+"FJ2433": {
+"tissue": "heart",
+"name": "posterior leaflet of tricuspid valve"
+},
+"FJ2434": {
+"tissue": "heart",
+"name": "right anterior cusp of pulmonary valve"
+},
+"FJ2435": {
+"tissue": "heart",
+"name": "anterior cusp of aortic valve"
+},
+"FJ2436": {
+"tissue": "heart",
+"name": "septal leaflet of tricuspid valve"
+},
+"FJ2437": {
+"tissue": "heart",
+"name": "septal papillary muscle of right ventricle"
+},
+"FJ2438": {
+"tissue": "heart",
+"name": "wall of left atrium"
+},
+"FJ2439": {
+"tissue": "heart",
+"name": "wall of right atrium"
+},
+"FJ2440": {
+"tissue": "airway",
+"name": "cricoid cartilage"
+},
+"FJ2441": {
+"tissue": "lung",
+"name": "inferior lingular bronchial tree"
+},
+"FJ2442": {
+"tissue": "lung",
+"name": "left medial basal segmental bronchial tree"
+},
+"FJ2443": {
+"tissue": "lung",
+"name": "left anterior segmental bronchial tree"
+},
+"FJ2444": {
+"tissue": "lung",
+"name": "left apical segmental bronchial tree"
+},
+"FJ2445": {
+"tissue": "lung",
+"name": "left lateral basal segmental bronchial tree"
+},
+"FJ2446": {
+"tissue": "lung",
+"name": "left posterior basal segmental bronchial tree"
+},
+"FJ2447": {
+"tissue": "lung",
+"name": "left posterior segmental bronchial tree"
+},
+"FJ2448": {
+"tissue": "lung",
+"name": "left superior segmental bronchial tree"
+},
+"FJ2449": {
+"tissue": "lung",
+"name": "lateral segmental bronchial tree"
+},
+"FJ2450": {
+"tissue": "airway",
+"name": "left main bronchus"
+},
+"FJ2451": {
+"tissue": "lung",
+"name": "medial segmental bronchial tree"
+},
+"FJ2452": {
+"tissue": "lung",
+"name": "right anterior basal segmental bronchial tree"
+},
+"FJ2453": {
+"tissue": "lung",
+"name": "right anterior segmental bronchial tree"
+},
+"FJ2454": {
+"tissue": "lung",
+"name": "right apical segmental bronchial tree"
+},
+"FJ2455": {
+"tissue": "lung",
+"name": "right lateral basal segmental bronchial tree"
+},
+"FJ2456": {
+"tissue": "lung",
+"name": "right medial basal segmental bronchial tree"
+},
+"FJ2457": {
+"tissue": "lung",
+"name": "right posterior basal segmental bronchial tree"
+},
+"FJ2458": {
+"tissue": "lung",
+"name": "right posterior segmental bronchial tree"
+},
+"FJ2459": {
+"tissue": "lung",
+"name": "right superior segmental bronchial tree"
+},
+"FJ2460": {
+"tissue": "lung",
+"name": "left apical segmental bronchial tree"
+},
+"FJ2461": {
+"tissue": "lung",
+"name": "left apical segmental bronchial tree"
+},
+"FJ2462": {
+"tissue": "lung",
+"name": "left apical segmental bronchial tree"
+},
+"FJ2463": {
+"tissue": "lung",
+"name": "left apical segmental bronchial tree"
+},
+"FJ2464": {
+"tissue": "lung",
+"name": "left apical segmental bronchial tree"
+},
+"FJ2465": {
+"tissue": "lung",
+"name": "left posterior segmental bronchial tree"
+},
+"FJ2466": {
+"tissue": "lung",
+"name": "left posterior segmental bronchial tree"
+},
+"FJ2467": {
+"tissue": "lung",
+"name": "left anterior segmental bronchial tree"
+},
+"FJ2468": {
+"tissue": "lung",
+"name": "left anterior segmental bronchial tree"
+},
+"FJ2469": {
+"tissue": "lung",
+"name": "left anterior segmental bronchial tree"
+},
+"FJ2470": {
+"tissue": "lung",
+"name": "right posterior basal segmental bronchial tree"
+},
+"FJ2471": {
+"tissue": "lung",
+"name": "left anterior segmental bronchial tree"
+},
+"FJ2472": {
+"tissue": "lung",
+"name": "left anterior segmental bronchial tree"
+},
+"FJ2473": {
+"tissue": "lung",
+"name": "left anterior segmental bronchial tree"
+},
+"FJ2474": {
+"tissue": "lung",
+"name": "left anterior segmental bronchial tree"
+},
+"FJ2475": {
+"tissue": "lung",
+"name": "inferior lingular bronchial tree"
+},
+"FJ2476": {
+"tissue": "lung",
+"name": "superior lingular bronchial tree"
+},
+"FJ2477": {
+"tissue": "lung",
+"name": "superior lingular bronchial tree"
+},
+"FJ2478": {
+"tissue": "lung",
+"name": "superior lingular bronchial tree"
+},
+"FJ2479": {
+"tissue": "lung",
+"name": "left superior segmental bronchial tree"
+},
+"FJ2480": {
+"tissue": "lung",
+"name": "left superior segmental bronchial tree"
+},
+"FJ2481": {
+"tissue": "lung",
+"name": "right posterior basal segmental bronchial tree"
+},
+"FJ2482": {
+"tissue": "lung",
+"name": "left superior segmental bronchial tree"
+},
+"FJ2483": {
+"tissue": "lung",
+"name": "left superior segmental bronchial tree"
+},
+"FJ2484": {
+"tissue": "lung",
+"name": "left superior segmental bronchial tree"
+},
+"FJ2485": {
+"tissue": "lung",
+"name": "left superior segmental bronchial tree"
+},
+"FJ2486": {
+"tissue": "lung",
+"name": "right posterior basal segmental bronchial tree"
+},
+"FJ2487": {
+"tissue": "lung",
+"name": "right posterior basal segmental bronchial tree"
+},
+"FJ2488": {
+"tissue": "lung",
+"name": "right medial basal segmental bronchial tree"
+},
+"FJ2489": {
+"tissue": "lung",
+"name": "right posterior basal segmental bronchial tree"
+},
+"FJ2490": {
+"tissue": "lung",
+"name": "right lateral basal segmental bronchial tree"
+},
+"FJ2491": {
+"tissue": "lung",
+"name": "right lateral basal segmental bronchial tree"
+},
+"FJ2492": {
+"tissue": "lung",
+"name": "right lateral basal segmental bronchial tree"
+},
+"FJ2493": {
+"tissue": "lung",
+"name": "right anterior basal segmental bronchial tree"
+},
+"FJ2494": {
+"tissue": "lung",
+"name": "right anterior basal segmental bronchial tree"
+},
+"FJ2495": {
+"tissue": "lung",
+"name": "right superior segmental bronchial tree"
+},
+"FJ2496": {
+"tissue": "lung",
+"name": "right superior segmental bronchial tree"
+},
+"FJ2497": {
+"tissue": "lung",
+"name": "right superior segmental bronchial tree"
+},
+"FJ2498": {
+"tissue": "lung",
+"name": "right superior segmental bronchial tree"
+},
+"FJ2499": {
+"tissue": "lung",
+"name": "right superior segmental bronchial tree"
+},
+"FJ2500": {
+"tissue": "lung",
+"name": "right superior segmental bronchial tree"
+},
+"FJ2501": {
+"tissue": "lung",
+"name": "right superior segmental bronchial tree"
+},
+"FJ2502": {
+"tissue": "lung",
+"name": "right superior segmental bronchial tree"
+},
+"FJ2503": {
+"tissue": "lung",
+"name": "lateral segmental bronchial tree"
+},
+"FJ2504": {
+"tissue": "lung",
+"name": "lateral segmental bronchial tree"
+},
+"FJ2505": {
+"tissue": "lung",
+"name": "lateral segmental bronchial tree"
+},
+"FJ2506": {
+"tissue": "lung",
+"name": "medial segmental bronchial tree"
+},
+"FJ2507": {
+"tissue": "lung",
+"name": "medial segmental bronchial tree"
+},
+"FJ2508": {
+"tissue": "lung",
+"name": "medial segmental bronchial tree"
+},
+"FJ2509": {
+"tissue": "lung",
+"name": "right anterior segmental bronchial tree"
+},
+"FJ2510": {
+"tissue": "lung",
+"name": "right anterior segmental bronchial tree"
+},
+"FJ2511": {
+"tissue": "lung",
+"name": "right anterior segmental bronchial tree"
+},
+"FJ2512": {
+"tissue": "lung",
+"name": "right anterior segmental bronchial tree"
+},
+"FJ2513": {
+"tissue": "lung",
+"name": "right anterior segmental bronchial tree"
+},
+"FJ2514": {
+"tissue": "lung",
+"name": "right anterior segmental bronchial tree"
+},
+"FJ2515": {
+"tissue": "lung",
+"name": "right posterior segmental bronchial tree"
+},
+"FJ2516": {
+"tissue": "lung",
+"name": "right posterior segmental bronchial tree"
+},
+"FJ2517": {
+"tissue": "lung",
+"name": "right posterior segmental bronchial tree"
+},
+"FJ2518": {
+"tissue": "lung",
+"name": "right posterior segmental bronchial tree"
+},
+"FJ2519": {
+"tissue": "lung",
+"name": "right posterior segmental bronchial tree"
+},
+"FJ2520": {
+"tissue": "lung",
+"name": "right apical segmental bronchial tree"
+},
+"FJ2521": {
+"tissue": "lung",
+"name": "right apical segmental bronchial tree"
+},
+"FJ2522": {
+"tissue": "lung",
+"name": "right apical segmental bronchial tree"
+},
+"FJ2523": {
+"tissue": "lung",
+"name": "right apical segmental bronchial tree"
+},
+"FJ2524": {
+"tissue": "lung",
+"name": "right apical segmental bronchial tree"
+},
+"FJ2525": {
+"tissue": "lung",
+"name": "right apical segmental bronchial tree"
+},
+"FJ2526": {
+"tissue": "lung",
+"name": "right apical segmental bronchial tree"
+},
+"FJ2527": {
+"tissue": "lung",
+"name": "left posterior basal segmental bronchial tree"
+},
+"FJ2528": {
+"tissue": "lung",
+"name": "left posterior basal segmental bronchial tree"
+},
+"FJ2529": {
+"tissue": "lung",
+"name": "left posterior basal segmental bronchial tree"
+},
+"FJ2530": {
+"tissue": "lung",
+"name": "left posterior basal segmental bronchial tree"
+},
+"FJ2531": {
+"tissue": "lung",
+"name": "left posterior basal segmental bronchial tree"
+},
+"FJ2532": {
+"tissue": "lung",
+"name": "left lateral basal segmental bronchial tree"
+},
+"FJ2533": {
+"tissue": "lung",
+"name": "left lateral basal segmental bronchial tree"
+},
+"FJ2534": {
+"tissue": "lung",
+"name": "left lateral basal segmental bronchial tree"
+},
+"FJ2535": {
+"tissue": "lung",
+"name": "left anterior basal segmental bronchial tree"
+},
+"FJ2536": {
+"tissue": "lung",
+"name": "left anterior basal segmental bronchial tree"
+},
+"FJ2537": {
+"tissue": "lung",
+"name": "left medial basal segmental bronchial tree"
+},
+"FJ2538": {
+"tissue": "lung",
+"name": "left anterior basal segmental bronchial tree"
+},
+"FJ2539": {
+"tissue": "airway",
+"name": "right main bronchus proper"
+},
+"FJ2540": {
+"tissue": "lung",
+"name": "superior lingular bronchial tree"
+},
+"FJ2541": {
+"tissue": "airway",
+"name": "trachea"
+},
+"FJ2542": {
+"tissue": "muscle",
+"name": "left coccygeus"
+},
+"FJ2543": {
+"tissue": "muscle",
+"name": "external anal sphincter"
+},
+"FJ2544": {
+"tissue": "muscle",
+"name": "left iliococcygeus"
+},
+"FJ2545": {
+"tissue": "muscle",
+"name": "left pubococcygeus"
+},
+"FJ2546": {
+"tissue": "muscle",
+"name": "left puborectalis"
+},
+"FJ2547": {
+"tissue": "muscle",
+"name": "right coccygeus"
+},
+"FJ2548": {
+"tissue": "muscle",
+"name": "external anal sphincter"
+},
+"FJ2549": {
+"tissue": "muscle",
+"name": "right iliococcygeus"
+},
+"FJ2550": {
+"tissue": "muscle",
+"name": "right pubococcygeus"
+},
+"FJ2551": {
+"tissue": "muscle",
+"name": "right puborectalis"
+},
+"FJ2552": {
+"tissue": "muscle",
+"name": "tendinous arch of levator ani"
+},
+"FJ2553": {
+"tissue": "muscle",
+"name": "tendinous arch of levator ani"
+},
+"FJ2554": {
+"tissue": "cartilage",
+"name": "right major alar cartilage"
+},
+"FJ2555": {
+"tissue": "cartilage",
+"name": "left major alar cartilage"
+},
+"FJ2556": {
+"tissue": "cartilage",
+"name": "left lateral nasal cartilage"
+},
+"FJ2557": {
+"tissue": "cartilage",
+"name": "septal nasal cartilage"
+},
+"FJ2558": {
+"tissue": "cartilage",
+"name": "right lateral nasal cartilage"
+},
+"FJ2561": {
+"tissue": "gland",
+"name": "spleen"
+},
+"FJ2562": {
+"tissue": "artery",
+"name": "splenic artery"
+},
+"FJ2563": {
+"tissue": "gut",
+"name": "esophagus"
+},
+"FJ2564": {
+"tissue": "gut",
+"name": "stomach"
+},
+"FJ2565": {
+"tissue": "gut",
+"name": "appendix"
+},
+"FJ2566": {
+"tissue": "gut",
+"name": "ascending colon"
+},
+"FJ2567": {
+"tissue": "gut",
+"name": "descending colon"
+},
+"FJ2568": {
+"tissue": "gut",
+"name": "taenia libera"
+},
+"FJ2569": {
+"tissue": "gut",
+"name": "taenia mesocolica"
+},
+"FJ2570": {
+"tissue": "gut",
+"name": "taenia omentalis"
+},
+"FJ2571": {
+"tissue": "gut",
+"name": "rectum"
+},
+"FJ2572": {
+"tissue": "gut",
+"name": "transverse colon"
+},
+"FJ2573": {
+"tissue": "gut",
+"name": "duodenum"
+},
+"FJ2574": {
+"tissue": "gut",
+"name": "proximal part of ileum"
+},
+"FJ2575": {
+"tissue": "gut",
+"name": "proximal part of ileum"
+},
+"FJ2576": {
+"tissue": "gut",
+"name": "middle part of ileum"
+},
+"FJ2577": {
+"tissue": "gut",
+"name": "middle part of ileum"
+},
+"FJ2578": {
+"tissue": "gut",
+"name": "middle part of ileum"
+},
+"FJ2579": {
+"tissue": "gut",
+"name": "middle part of ileum"
+},
+"FJ2580": {
+"tissue": "gut",
+"name": "middle part of ileum"
+},
+"FJ2581": {
+"tissue": "gut",
+"name": "middle part of ileum"
+},
+"FJ2582": {
+"tissue": "gut",
+"name": "middle part of ileum"
+},
+"FJ2583": {
+"tissue": "gut",
+"name": "middle part of ileum"
+},
+"FJ2584": {
+"tissue": "gut",
+"name": "middle part of ileum"
+},
+"FJ2585": {
+"tissue": "gut",
+"name": "proximal part of ileum"
+},
+"FJ2586": {
+"tissue": "gut",
+"name": "middle part of ileum"
+},
+"FJ2587": {
+"tissue": "gut",
+"name": "distal part of ileum"
+},
+"FJ2588": {
+"tissue": "gut",
+"name": "distal part of ileum"
+},
+"FJ2589": {
+"tissue": "gut",
+"name": "distal part of ileum"
+},
+"FJ2590": {
+"tissue": "gut",
+"name": "distal part of ileum"
+},
+"FJ2591": {
+"tissue": "gut",
+"name": "distal part of ileum"
+},
+"FJ2592": {
+"tissue": "gut",
+"name": "distal part of ileum"
+},
+"FJ2593": {
+"tissue": "gut",
+"name": "distal part of ileum"
+},
+"FJ2594": {
+"tissue": "gut",
+"name": "distal part of ileum"
+},
+"FJ2595": {
+"tissue": "gut",
+"name": "distal part of ileum"
+},
+"FJ2596": {
+"tissue": "gut",
+"name": "proximal part of ileum"
+},
+"FJ2597": {
+"tissue": "gut",
+"name": "distal part of ileum"
+},
+"FJ2598": {
+"tissue": "gut",
+"name": "distal part of ileum"
+},
+"FJ2599": {
+"tissue": "other",
+"name": "ileocecal junction"
+},
+"FJ2600": {
+"tissue": "gut",
+"name": "proximal part of ileum"
+},
+"FJ2601": {
+"tissue": "gut",
+"name": "proximal part of ileum"
+},
+"FJ2602": {
+"tissue": "gut",
+"name": "proximal part of ileum"
+},
+"FJ2603": {
+"tissue": "gut",
+"name": "proximal part of ileum"
+},
+"FJ2604": {
+"tissue": "gut",
+"name": "proximal part of ileum"
+},
+"FJ2605": {
+"tissue": "gut",
+"name": "proximal part of ileum"
+},
+"FJ2606": {
+"tissue": "gut",
+"name": "proximal part of jejunum"
+},
+"FJ2607": {
+"tissue": "gut",
+"name": "middle part of jejunum"
+},
+"FJ2608": {
+"tissue": "gut",
+"name": "middle part of jejunum"
+},
+"FJ2609": {
+"tissue": "gut",
+"name": "middle part of jejunum"
+},
+"FJ2610": {
+"tissue": "gut",
+"name": "middle part of jejunum"
+},
+"FJ2611": {
+"tissue": "gut",
+"name": "distal part of jejunum"
+},
+"FJ2612": {
+"tissue": "gut",
+"name": "distal part of jejunum"
+},
+"FJ2613": {
+"tissue": "gut",
+"name": "distal part of jejunum"
+},
+"FJ2614": {
+"tissue": "gut",
+"name": "distal part of jejunum"
+},
+"FJ2615": {
+"tissue": "gut",
+"name": "distal part of jejunum"
+},
+"FJ2616": {
+"tissue": "gut",
+"name": "distal part of jejunum"
+},
+"FJ2617": {
+"tissue": "gut",
+"name": "proximal part of jejunum"
+},
+"FJ2618": {
+"tissue": "gut",
+"name": "distal part of jejunum"
+},
+"FJ2619": {
+"tissue": "gut",
+"name": "distal part of jejunum"
+},
+"FJ2620": {
+"tissue": "gut",
+"name": "distal part of jejunum"
+},
+"FJ2621": {
+"tissue": "gut",
+"name": "distal part of jejunum"
+},
+"FJ2622": {
+"tissue": "gut",
+"name": "proximal part of jejunum"
+},
+"FJ2623": {
+"tissue": "gut",
+"name": "proximal part of jejunum"
+},
+"FJ2624": {
+"tissue": "gut",
+"name": "proximal part of jejunum"
+},
+"FJ2625": {
+"tissue": "gut",
+"name": "proximal part of jejunum"
+},
+"FJ2626": {
+"tissue": "gut",
+"name": "proximal part of jejunum"
+},
+"FJ2627": {
+"tissue": "gut",
+"name": "proximal part of jejunum"
+},
+"FJ2628": {
+"tissue": "gut",
+"name": "middle part of jejunum"
+},
+"FJ2629": {
+"tissue": "gland",
+"name": "parenchyma"
+},
+"FJ2630": {
+"tissue": "gland",
+"name": "pancreatic duct tree"
+},
+"FJ2631": {
+"tissue": "artery",
+"name": "trunk of anterior interventricular branch of left coronary artery"
+},
+"FJ2632": {
+"tissue": "heart",
+"name": "first right anterior branch of anterior interventricular branch of left coronary artery"
+},
+"FJ2633": {
+"tissue": "artery",
+"name": "diagonal branch of anterior descending branch of left coronary artery"
+},
+"FJ2634": {
+"tissue": "artery",
+"name": "diagonal branch of anterior descending branch of left coronary artery"
+},
+"FJ2635": {
+"tissue": "artery",
+"name": "diagonal branch of anterior descending branch of left coronary artery"
+},
+"FJ2636": {
+"tissue": "artery",
+"name": "diagonal branch of anterior descending branch of left coronary artery"
+},
+"FJ2637": {
+"tissue": "artery",
+"name": "diagonal branch of anterior descending branch of left coronary artery"
+},
+"FJ2638": {
+"tissue": "artery",
+"name": "diagonal branch of anterior descending branch of left coronary artery"
+},
+"FJ2639": {
+"tissue": "artery",
+"name": "diagonal branch of anterior descending branch of left coronary artery"
+},
+"FJ2640": {
+"tissue": "artery",
+"name": "diagonal branch of anterior descending branch of left coronary artery"
+},
+"FJ2641": {
+"tissue": "heart",
+"name": "third right anterior branch of anterior interventricular branch of left coronary artery"
+},
+"FJ2642": {
+"tissue": "artery",
+"name": "diagonal branch of anterior descending branch of left coronary artery"
+},
+"FJ2643": {
+"tissue": "heart",
+"name": "conus branch of anterior interventricular branch of left coronary artery"
+},
+"FJ2644": {
+"tissue": "heart",
+"name": "conus branch of anterior interventricular branch of left coronary artery"
+},
+"FJ2645": {
+"tissue": "heart",
+"name": "first right anterior branch of anterior interventricular branch of left coronary artery"
+},
+"FJ2646": {
+"tissue": "heart",
+"name": "second right anterior branch of anterior interventricular branch of left coronary artery"
+},
+"FJ2647": {
+"tissue": "heart",
+"name": "third right anterior branch of anterior interventricular branch of left coronary artery"
+},
+"FJ2648": {
+"tissue": "artery",
+"name": "diagonal branch of anterior descending branch of left coronary artery"
+},
+"FJ2649": {
+"tissue": "artery",
+"name": "circumflex branch of left coronary artery"
+},
+"FJ2650": {
+"tissue": "artery",
+"name": "circumflex branch of left coronary artery"
+},
+"FJ2651": {
+"tissue": "artery",
+"name": "circumflex branch of left coronary artery"
+},
+"FJ2652": {
+"tissue": "artery",
+"name": "circumflex branch of left coronary artery"
+},
+"FJ2653": {
+"tissue": "artery",
+"name": "circumflex branch of left coronary artery"
+},
+"FJ2654": {
+"tissue": "artery",
+"name": "circumflex branch of left coronary artery"
+},
+"FJ2655": {
+"tissue": "vein",
+"name": "coronary sinus"
+},
+"FJ2656": {
+"tissue": "vein",
+"name": "great cardiac vein"
+},
+"FJ2657": {
+"tissue": "heart",
+"name": "anterior interventricular vein"
+},
+"FJ2658": {
+"tissue": "heart",
+"name": "anterior interventricular vein"
+},
+"FJ2659": {
+"tissue": "heart",
+"name": "anterior interventricular vein"
+},
+"FJ2660": {
+"tissue": "heart",
+"name": "anterior interventricular vein"
+},
+"FJ2661": {
+"tissue": "heart",
+"name": "anterior interventricular vein"
+},
+"FJ2662": {
+"tissue": "heart",
+"name": "anterior interventricular vein"
+},
+"FJ2663": {
+"tissue": "heart",
+"name": "anterior interventricular vein"
+},
+"FJ2664": {
+"tissue": "heart",
+"name": "anterior interventricular vein"
+},
+"FJ2665": {
+"tissue": "heart",
+"name": "anterior interventricular vein"
+},
+"FJ2667": {
+"tissue": "artery",
+"name": "marginal branch of right coronary artery"
+},
+"FJ2668": {
+"tissue": "artery",
+"name": "marginal branch of right coronary artery"
+},
+"FJ2670": {
+"tissue": "artery",
+"name": "right conus artery"
+},
+"FJ2671": {
+"tissue": "artery",
+"name": "first anterior ventricular branch of right coronary artery"
+},
+"FJ2672": {
+"tissue": "artery",
+"name": "marginal branch of right coronary artery"
+},
+"FJ2673": {
+"tissue": "artery",
+"name": "first anterior ventricular branch of right coronary artery"
+},
+"FJ2674": {
+"tissue": "artery",
+"name": "marginal branch of right coronary artery"
+},
+"FJ2675": {
+"tissue": "artery",
+"name": "marginal branch of right coronary artery"
+},
+"FJ2676": {
+"tissue": "artery",
+"name": "right conus artery"
+},
+"FJ2677": {
+"tissue": "artery",
+"name": "first anterior ventricular branch of right coronary artery"
+},
+"FJ2678": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2679": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2680": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2681": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2682": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2683": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2684": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2685": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2686": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2687": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2688": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2689": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2690": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2691": {
+"tissue": "vein",
+"name": "middle cardiac vein"
+},
+"FJ2692": {
+"tissue": "heart",
+"name": "posterior interventricular branch of right coronary artery"
+},
+"FJ2693": {
+"tissue": "heart",
+"name": "posterior interventricular branch of right coronary artery"
+},
+"FJ2694": {
+"tissue": "heart",
+"name": "posterior interventricular branch of right coronary artery"
+},
+"FJ2695": {
+"tissue": "heart",
+"name": "posterior interventricular branch of right coronary artery"
+},
+"FJ2696": {
+"tissue": "heart",
+"name": "posterior interventricular branch of right coronary artery"
+},
+"FJ2697": {
+"tissue": "heart",
+"name": "posterior interventricular branch of right coronary artery"
+},
+"FJ2698": {
+"tissue": "heart",
+"name": "posterior interventricular branch of right coronary artery"
+},
+"FJ2699": {
+"tissue": "heart",
+"name": "posterior interventricular branch of right coronary artery"
+},
+"FJ2700": {
+"tissue": "heart",
+"name": "posterior interventricular branch of right coronary artery"
+},
+"FJ2701": {
+"tissue": "heart",
+"name": "posterior vein of left ventricle"
+},
+"FJ2702": {
+"tissue": "heart",
+"name": "posterior vein of left ventricle"
+},
+"FJ2703": {
+"tissue": "vein",
+"name": "left marginal vein"
+},
+"FJ2704": {
+"tissue": "vein",
+"name": "left marginal vein"
+},
+"FJ2705": {
+"tissue": "vein",
+"name": "left marginal vein"
+},
+"FJ2706": {
+"tissue": "heart",
+"name": "posterior vein of left ventricle"
+},
+"FJ2707": {
+"tissue": "heart",
+"name": "posterior vein of left ventricle"
+},
+"FJ2708": {
+"tissue": "heart",
+"name": "posterior vein of left ventricle"
+},
+"FJ2709": {
+"tissue": "heart",
+"name": "posterior vein of left ventricle"
+},
+"FJ2710": {
+"tissue": "heart",
+"name": "posterior vein of left ventricle"
+},
+"FJ2711": {
+"tissue": "heart",
+"name": "posterior vein of left ventricle"
+},
+"FJ2712": {
+"tissue": "heart",
+"name": "posterior vein of left ventricle"
+},
+"FJ2713": {
+"tissue": "heart",
+"name": "posterior vein of left ventricle"
+},
+"FJ2714": {
+"tissue": "artery",
+"name": "first posterior ventricular branch of right coronary artery"
+},
+"FJ2715": {
+"tissue": "artery",
+"name": "first posterior ventricular branch of right coronary artery"
+},
+"FJ2716": {
+"tissue": "artery",
+"name": "first posterior ventricular branch of right coronary artery"
+},
+"FJ2717": {
+"tissue": "artery",
+"name": "first posterior ventricular branch of right coronary artery"
+},
+"FJ2718": {
+"tissue": "artery",
+"name": "first posterior ventricular branch of right coronary artery"
+},
+"FJ2719": {
+"tissue": "artery",
+"name": "first posterior ventricular branch of right coronary artery"
+},
+"FJ2720": {
+"tissue": "artery",
+"name": "first posterior ventricular branch of right coronary artery"
+},
+"FJ2721": {
+"tissue": "artery",
+"name": "first posterior ventricular branch of right coronary artery"
+},
+"FJ2722": {
+"tissue": "artery",
+"name": "first posterior ventricular branch of right coronary artery"
+},
+"FJ2723": {
+"tissue": "artery",
+"name": "trunk of right coronary artery"
+},
+"FJ2724": {
+"tissue": "vein",
+"name": "small cardiac vein"
+},
+"FJ2725": {
+"tissue": "vein",
+"name": "anterior cardiac vein"
+},
+"FJ2727": {
+"tissue": "vein",
+"name": "right marginal vein"
+},
+"FJ2728": {
+"tissue": "vein",
+"name": "right marginal vein"
+},
+"FJ2729": {
+"tissue": "vein",
+"name": "right marginal vein"
+},
+"FJ2730": {
+"tissue": "vein",
+"name": "anterior cardiac vein"
+},
+"FJ2731": {
+"tissue": "vein",
+"name": "small cardiac vein"
+},
+"FJ2732": {
+"tissue": "heart",
+"name": "septal branch of anterior interventricular artery"
+},
+"FJ2733": {
+"tissue": "heart",
+"name": "septal branch of anterior interventricular artery"
+},
+"FJ2734": {
+"tissue": "heart",
+"name": "septal branch of anterior interventricular artery"
+},
+"FJ2735": {
+"tissue": "heart",
+"name": "first septal branch of right posterior interventricular artery"
+},
+"FJ2736": {
+"tissue": "heart",
+"name": "second septal branch of right posterior interventricular artery"
+},
+"FJ2737": {
+"tissue": "artery",
+"name": "trunk of left coronary artery"
+},
+"FJ2738": {
+"tissue": "muscle",
+"name": "left genioglossus"
+},
+"FJ2739": {
+"tissue": "muscle",
+"name": "left hyoglossus"
+},
+"FJ2740": {
+"tissue": "muscle",
+"name": "left inferior pharyngeal constrictor"
+},
+"FJ2741": {
+"tissue": "muscle",
+"name": "left levator veli palatini"
+},
+"FJ2742": {
+"tissue": "muscle",
+"name": "right middle pharyngeal constrictor"
+},
+"FJ2743": {
+"tissue": "muscle",
+"name": "left palatopharyngeus"
+},
+"FJ2744": {
+"tissue": "tendon",
+"name": "left pterygomandibular raphe"
+},
+"FJ2745": {
+"tissue": "muscle",
+"name": "left salpingopharyngeus"
+},
+"FJ2746": {
+"tissue": "muscle",
+"name": "left stylopharyngeus"
+},
+"FJ2747": {
+"tissue": "muscle",
+"name": "left superior pharyngeal constrictor"
+},
+"FJ2748": {
+"tissue": "muscle",
+"name": "left tensor veli palatini"
+},
+"FJ2749": {
+"tissue": "tendon",
+"name": "pharyngeal raphe"
+},
+"FJ2750": {
+"tissue": "muscle",
+"name": "right genioglossus"
+},
+"FJ2751": {
+"tissue": "muscle",
+"name": "right hyoglossus"
+},
+"FJ2752": {
+"tissue": "muscle",
+"name": "right inferior pharyngeal constrictor"
+},
+"FJ2753": {
+"tissue": "muscle",
+"name": "right levator veli palatini"
+},
+"FJ2754": {
+"tissue": "muscle",
+"name": "left middle pharyngeal constrictor"
+},
+"FJ2755": {
+"tissue": "muscle",
+"name": "right palatopharyngeus"
+},
+"FJ2756": {
+"tissue": "tendon",
+"name": "right pterygomandibular raphe"
+},
+"FJ2757": {
+"tissue": "muscle",
+"name": "right salpingopharyngeus"
+},
+"FJ2758": {
+"tissue": "muscle",
+"name": "right stylopharyngeus"
+},
+"FJ2759": {
+"tissue": "muscle",
+"name": "right superior pharyngeal constrictor"
+},
+"FJ2760": {
+"tissue": "muscle",
+"name": "right tensor veli palatini"
+},
+"FJ2761": {
+"tissue": "tongue",
+"name": "tongue"
+},
+"FJ2762": {
+"tissue": "muscle",
+"name": "uvular muscle"
+},
+"FJ2763": {
+"tissue": "tendon",
+"name": "left stylohyoid ligament"
+},
+"FJ2764": {
+"tissue": "tendon",
+"name": "right stylohyoid ligament"
+},
+"FJ2765": {
+"tissue": "gland",
+"name": "left sublingual gland"
+},
+"FJ2766": {
+"tissue": "gland",
+"name": "left submandibular gland"
+},
+"FJ2767": {
+"tissue": "gland",
+"name": "right sublingual gland"
+},
+"FJ2768": {
+"tissue": "gland",
+"name": "right submandibular gland"
+},
+"FJ2769": {
+"tissue": "airway",
+"name": "cricoid cartilage"
+},
+"FJ2770": {
+"tissue": "gut",
+"name": "epiglottis"
+},
+"FJ2771": {
+"tissue": "airway",
+"name": "extrinsic ligament of larynx"
+},
+"FJ2772": {
+"tissue": "bone",
+"name": "hyoid bone"
+},
+"FJ2773": {
+"tissue": "cartilage",
+"name": "left cuneiform cartilage"
+},
+"FJ2774": {
+"tissue": "airway",
+"name": "left aryepiglotticus"
+},
+"FJ2775": {
+"tissue": "airway",
+"name": "left arytenoid cartilage"
+},
+"FJ2776": {
+"tissue": "cartilage",
+"name": "left corniculate cartilage"
+},
+"FJ2777": {
+"tissue": "tendon",
+"name": "left conus elasticus"
+},
+"FJ2778": {
+"tissue": "airway",
+"name": "left lateral crico-arytenoid"
+},
+"FJ2779": {
+"tissue": "tendon",
+"name": "left lateral thyrohyoid ligament"
+},
+"FJ2780": {
+"tissue": "airway",
+"name": "left oblique arytenoid"
+},
+"FJ2781": {
+"tissue": "muscle",
+"name": "oblique part of left cricothyroid"
+},
+"FJ2782": {
+"tissue": "airway",
+"name": "left posterior crico-arytenoid"
+},
+"FJ2783": {
+"tissue": "muscle",
+"name": "straight part of left cricothyroid"
+},
+"FJ2784": {
+"tissue": "airway",
+"name": "left thyro-arytenoid"
+},
+"FJ2785": {
+"tissue": "airway",
+"name": "left thyro-arytenoid"
+},
+"FJ2786": {
+"tissue": "tendon",
+"name": "left thyrohyoid membrane"
+},
+"FJ2787": {
+"tissue": "tendon",
+"name": "left vocal ligament"
+},
+"FJ2788": {
+"tissue": "muscle",
+"name": "left vocalis"
+},
+"FJ2789": {
+"tissue": "tendon",
+"name": "cricothyroid ligament"
+},
+"FJ2790": {
+"tissue": "tendon",
+"name": "median thyrohyoid ligament"
+},
+"FJ2791": {
+"tissue": "airway",
+"name": "right aryepiglotticus"
+},
+"FJ2792": {
+"tissue": "airway",
+"name": "right arytenoid cartilage"
+},
+"FJ2793": {
+"tissue": "cartilage",
+"name": "right corniculate cartilage"
+},
+"FJ2794": {
+"tissue": "tendon",
+"name": "right conus elasticus"
+},
+"FJ2795": {
+"tissue": "cartilage",
+"name": "right cuneiform cartilage"
+},
+"FJ2796": {
+"tissue": "airway",
+"name": "right lateral crico-arytenoid"
+},
+"FJ2797": {
+"tissue": "tendon",
+"name": "right lateral thyrohyoid ligament"
+},
+"FJ2798": {
+"tissue": "airway",
+"name": "right oblique arytenoid"
+},
+"FJ2799": {
+"tissue": "muscle",
+"name": "oblique part of right cricothyroid"
+},
+"FJ2800": {
+"tissue": "airway",
+"name": "right posterior crico-arytenoid"
+},
+"FJ2801": {
+"tissue": "muscle",
+"name": "straight part of right cricothyroid"
+},
+"FJ2802": {
+"tissue": "airway",
+"name": "right thyro-arytenoid"
+},
+"FJ2803": {
+"tissue": "airway",
+"name": "right thyro-arytenoid"
+},
+"FJ2804": {
+"tissue": "tendon",
+"name": "right thyrohyoid membrane"
+},
+"FJ2805": {
+"tissue": "tendon",
+"name": "right vocal ligament"
+},
+"FJ2806": {
+"tissue": "muscle",
+"name": "right vocalis"
+},
+"FJ2807": {
+"tissue": "airway",
+"name": "intrinsic ligament of larynx"
+},
+"FJ2808": {
+"tissue": "airway",
+"name": "thyroid cartilage"
+},
+"FJ2809": {
+"tissue": "airway",
+"name": "transverse arytenoid"
+},
+"FJ2810": {
+"tissue": "skip",
+"name": "skin"
+},
+"FJ2811": {
+"tissue": "muscle",
+"name": "external ear"
+},
+"FJ2812": {
+"tissue": "skip",
+"name": "eyebrow"
+},
+"FJ2813": {
+"tissue": "skip",
+"name": "hair of head"
+},
+"FJ2814": {
+"tissue": "other",
+"name": "lip"
+},
+"FJ2815": {
+"tissue": "skip",
+"name": "hair of trunk"
+},
+"FJ2816": {
+"tissue": "liver",
+"name": "caudate lobe of liver"
+},
+"FJ2817": {
+"tissue": "liver",
+"name": "gallbladder"
+},
+"FJ2818": {
+"tissue": "liver",
+"name": "hepatovenous segment ii"
+},
+"FJ2819": {
+"tissue": "liver",
+"name": "hepatovenous segment iii"
+},
+"FJ2820": {
+"tissue": "liver",
+"name": "hepatovenous segment iv"
+},
+"FJ2821": {
+"tissue": "liver",
+"name": "hepatovenous segment v"
+},
+"FJ2822": {
+"tissue": "liver",
+"name": "hepatovenous segment vi"
+},
+"FJ2823": {
+"tissue": "liver",
+"name": "hepatovenous segment viii"
+},
+"FJ2824": {
+"tissue": "liver",
+"name": "hepatovenous segment viii"
+},
+"FJ2881": {
+"tissue": "artery",
+"name": "left posterior basal segmental artery"
+},
+"FJ2882": {
+"tissue": "artery",
+"name": "lateral basal segmental artery"
+},
+"FJ2883": {
+"tissue": "artery",
+"name": "anterior basal segmental artery"
+},
+"FJ2884": {
+"tissue": "artery",
+"name": "left medial basal segmental artery"
+},
+"FJ2885": {
+"tissue": "artery",
+"name": "left medial basal segmental artery"
+},
+"FJ2886": {
+"tissue": "artery",
+"name": "anterior basal segmental artery"
+},
+"FJ2887": {
+"tissue": "artery",
+"name": "anterior basal segmental artery"
+},
+"FJ2888": {
+"tissue": "artery",
+"name": "left superior segmental artery"
+},
+"FJ2889": {
+"tissue": "artery",
+"name": "left superior segmental artery"
+},
+"FJ2890": {
+"tissue": "artery",
+"name": "left superior segmental artery"
+},
+"FJ2891": {
+"tissue": "artery",
+"name": "left superior segmental artery"
+},
+"FJ2892": {
+"tissue": "artery",
+"name": "left posterior basal segmental artery"
+},
+"FJ2893": {
+"tissue": "artery",
+"name": "left superior segmental artery"
+},
+"FJ2894": {
+"tissue": "artery",
+"name": "left superior segmental artery"
+},
+"FJ2895": {
+"tissue": "artery",
+"name": "left superior segmental artery"
+},
+"FJ2896": {
+"tissue": "artery",
+"name": "inferior lingular artery"
+},
+"FJ2897": {
+"tissue": "artery",
+"name": "inferior lingular artery"
+},
+"FJ2898": {
+"tissue": "artery",
+"name": "superior lingular artery"
+},
+"FJ2899": {
+"tissue": "artery",
+"name": "superior lingular artery"
+},
+"FJ2900": {
+"tissue": "artery",
+"name": "superior lingular artery"
+},
+"FJ2901": {
+"tissue": "artery",
+"name": "superior lingular artery"
+},
+"FJ2902": {
+"tissue": "artery",
+"name": "left anterior segmental artery"
+},
+"FJ2903": {
+"tissue": "artery",
+"name": "left posterior basal segmental artery"
+},
+"FJ2904": {
+"tissue": "artery",
+"name": "left anterior segmental artery"
+},
+"FJ2905": {
+"tissue": "artery",
+"name": "left anterior segmental artery"
+},
+"FJ2906": {
+"tissue": "artery",
+"name": "left anterior segmental artery"
+},
+"FJ2907": {
+"tissue": "artery",
+"name": "left anterior segmental artery"
+},
+"FJ2908": {
+"tissue": "artery",
+"name": "left anterior segmental artery"
+},
+"FJ2909": {
+"tissue": "artery",
+"name": "left anterior segmental artery"
+},
+"FJ2910": {
+"tissue": "artery",
+"name": "left anterior segmental artery"
+},
+"FJ2911": {
+"tissue": "artery",
+"name": "left posterior segmental artery"
+},
+"FJ2912": {
+"tissue": "artery",
+"name": "left posterior segmental artery"
+},
+"FJ2913": {
+"tissue": "artery",
+"name": "left posterior segmental artery"
+},
+"FJ2914": {
+"tissue": "artery",
+"name": "left posterior basal segmental artery"
+},
+"FJ2915": {
+"tissue": "artery",
+"name": "apical segmental artery"
+},
+"FJ2916": {
+"tissue": "artery",
+"name": "apical segmental artery"
+},
+"FJ2917": {
+"tissue": "artery",
+"name": "apical segmental artery"
+},
+"FJ2918": {
+"tissue": "artery",
+"name": "apical segmental artery"
+},
+"FJ2919": {
+"tissue": "artery",
+"name": "left posterior basal segmental artery"
+},
+"FJ2920": {
+"tissue": "artery",
+"name": "left posterior basal segmental artery"
+},
+"FJ2921": {
+"tissue": "artery",
+"name": "lateral basal segmental artery"
+},
+"FJ2922": {
+"tissue": "artery",
+"name": "lateral basal segmental artery"
+},
+"FJ2923": {
+"tissue": "artery",
+"name": "lateral basal segmental artery"
+},
+"FJ2924": {
+"tissue": "artery",
+"name": "left pulmonary artery"
+},
+"FJ2925": {
+"tissue": "vein",
+"name": "left superior pulmonary vein"
+},
+"FJ2926": {
+"tissue": "vein",
+"name": "left posterior segmental vein"
+},
+"FJ2927": {
+"tissue": "vein",
+"name": "left posterior segmental vein"
+},
+"FJ2928": {
+"tissue": "vein",
+"name": "left posterior segmental vein"
+},
+"FJ2929": {
+"tissue": "vein",
+"name": "left posterior segmental vein"
+},
+"FJ2930": {
+"tissue": "vein",
+"name": "left anterior segmental vein"
+},
+"FJ2931": {
+"tissue": "vein",
+"name": "left anterior segmental vein"
+},
+"FJ2932": {
+"tissue": "vein",
+"name": "left anterior segmental vein"
+},
+"FJ2933": {
+"tissue": "vein",
+"name": "left superior pulmonary vein"
+},
+"FJ2934": {
+"tissue": "vein",
+"name": "inferior lingular vein"
+},
+"FJ2935": {
+"tissue": "vein",
+"name": "inferior lingular vein"
+},
+"FJ2936": {
+"tissue": "vein",
+"name": "apical segmental vein"
+},
+"FJ2937": {
+"tissue": "vein",
+"name": "superior lingular vein"
+},
+"FJ2938": {
+"tissue": "vein",
+"name": "superior lingular vein"
+},
+"FJ2939": {
+"tissue": "vein",
+"name": "left posterior segmental vein"
+},
+"FJ2940": {
+"tissue": "vein",
+"name": "left posterior segmental vein"
+},
+"FJ2941": {
+"tissue": "vein",
+"name": "left posterior segmental vein"
+},
+"FJ2942": {
+"tissue": "vein",
+"name": "left posterior segmental vein"
+},
+"FJ2943": {
+"tissue": "vein",
+"name": "left posterior segmental vein"
+},
+"FJ2944": {
+"tissue": "vein",
+"name": "left inferior pulmonary vein"
+},
+"FJ2945": {
+"tissue": "vein",
+"name": "left posterior basal segmental vein"
+},
+"FJ2946": {
+"tissue": "vein",
+"name": "left posterior basal segmental vein"
+},
+"FJ2947": {
+"tissue": "vein",
+"name": "apical segmental vein"
+},
+"FJ2948": {
+"tissue": "vein",
+"name": "left posterior basal segmental vein"
+},
+"FJ2949": {
+"tissue": "vein",
+"name": "left posterior basal segmental vein"
+},
+"FJ2950": {
+"tissue": "vein",
+"name": "left inferior pulmonary vein"
+},
+"FJ2951": {
+"tissue": "vein",
+"name": "left lateral basal segmental vein"
+},
+"FJ2952": {
+"tissue": "vein",
+"name": "left lateral basal segmental vein"
+},
+"FJ2953": {
+"tissue": "vein",
+"name": "left lateral basal segmental vein"
+},
+"FJ2954": {
+"tissue": "vein",
+"name": "left lateral basal segmental vein"
+},
+"FJ2955": {
+"tissue": "vein",
+"name": "left inferior pulmonary vein"
+},
+"FJ2956": {
+"tissue": "vein",
+"name": "left anterior basal segmental vein"
+},
+"FJ2957": {
+"tissue": "vein",
+"name": "left anterior basal segmental vein"
+},
+"FJ2958": {
+"tissue": "vein",
+"name": "apical segmental vein"
+},
+"FJ2959": {
+"tissue": "vein",
+"name": "left anterior basal segmental vein"
+},
+"FJ2960": {
+"tissue": "vein",
+"name": "left anterior basal segmental vein"
+},
+"FJ2961": {
+"tissue": "vein",
+"name": "apical segmental vein"
+},
+"FJ2962": {
+"tissue": "vein",
+"name": "apical segmental vein"
+},
+"FJ2963": {
+"tissue": "vein",
+"name": "apical segmental vein"
+},
+"FJ2964": {
+"tissue": "vein",
+"name": "apical segmental vein"
+},
+"FJ2965": {
+"tissue": "vein",
+"name": "left posterior segmental vein"
+},
+"FJ2966": {
+"tissue": "artery",
+"name": "pulmonary arterial trunk"
+},
+"FJ2967": {
+"tissue": "artery",
+"name": "apical part of apical segmental artery"
+},
+"FJ2968": {
+"tissue": "artery",
+"name": "apical part of posterior segmental artery"
+},
+"FJ2969": {
+"tissue": "artery",
+"name": "apical part of posterior segmental artery"
+},
+"FJ2970": {
+"tissue": "artery",
+"name": "posterior part of posterior segmental artery"
+},
+"FJ2971": {
+"tissue": "artery",
+"name": "posterior part of posterior segmental artery"
+},
+"FJ2972": {
+"tissue": "artery",
+"name": "posterior part of posterior segmental artery"
+},
+"FJ2973": {
+"tissue": "artery",
+"name": "lobar artery"
+},
+"FJ2974": {
+"tissue": "artery",
+"name": "posterior branch of right anterior segmental artery"
+},
+"FJ2975": {
+"tissue": "artery",
+"name": "anterior branch of anterior segmental artery"
+},
+"FJ2976": {
+"tissue": "artery",
+"name": "anterior branch of anterior segmental artery"
+},
+"FJ2977": {
+"tissue": "artery",
+"name": "anterior branch of anterior segmental artery"
+},
+"FJ2978": {
+"tissue": "artery",
+"name": "anterior part of apical segmental artery"
+},
+"FJ2979": {
+"tissue": "artery",
+"name": "anterior branch of anterior segmental artery"
+},
+"FJ2980": {
+"tissue": "artery",
+"name": "posterior branch of right anterior segmental artery"
+},
+"FJ2981": {
+"tissue": "artery",
+"name": "posterior branch of right anterior segmental artery"
+},
+"FJ2982": {
+"tissue": "artery",
+"name": "anterior branch of lateral segmental artery"
+},
+"FJ2983": {
+"tissue": "artery",
+"name": "posterior branch of lateral segmental artery"
+},
+"FJ2984": {
+"tissue": "artery",
+"name": "posterior branch of lateral segmental artery"
+},
+"FJ2985": {
+"tissue": "artery",
+"name": "anterior branch of lateral segmental artery"
+},
+"FJ2986": {
+"tissue": "artery",
+"name": "superior branch of medial segmental artery"
+},
+"FJ2987": {
+"tissue": "artery",
+"name": "inferior branch of medial segmental artery"
+},
+"FJ2988": {
+"tissue": "artery",
+"name": "inferior branch of medial segmental artery"
+},
+"FJ2989": {
+"tissue": "artery",
+"name": "anterior part of apical segmental artery"
+},
+"FJ2990": {
+"tissue": "artery",
+"name": "superior branch of medial segmental artery"
+},
+"FJ2991": {
+"tissue": "artery",
+"name": "lateral branch of right superior segmental artery"
+},
+"FJ2992": {
+"tissue": "artery",
+"name": "lateral branch of right superior segmental artery"
+},
+"FJ2993": {
+"tissue": "artery",
+"name": "lateral branch of right superior segmental artery"
+},
+"FJ2994": {
+"tissue": "artery",
+"name": "medial branch of right superior segmental artery"
+},
+"FJ2995": {
+"tissue": "artery",
+"name": "medial branch of right superior segmental artery"
+},
+"FJ2996": {
+"tissue": "artery",
+"name": "medial branch of right superior segmental artery"
+},
+"FJ2997": {
+"tissue": "artery",
+"name": "superior branch of right superior segmental artery"
+},
+"FJ2998": {
+"tissue": "artery",
+"name": "superior branch of right superior segmental artery"
+},
+"FJ2999": {
+"tissue": "artery",
+"name": "superior branch of right superior segmental artery"
+},
+"FJ3000": {
+"tissue": "artery",
+"name": "anterior part of apical segmental artery"
+},
+"FJ3001": {
+"tissue": "artery",
+"name": "lateral branch of anterior basal segmental artery"
+},
+"FJ3002": {
+"tissue": "artery",
+"name": "basal branch of anterior basal segmental artery"
+},
+"FJ3003": {
+"tissue": "artery",
+"name": "basal branch of anterior basal segmental artery"
+},
+"FJ3004": {
+"tissue": "artery",
+"name": "lateral branch of right lateral basal segmental artery"
+},
+"FJ3005": {
+"tissue": "artery",
+"name": "lateral branch of right lateral basal segmental artery"
+},
+"FJ3006": {
+"tissue": "artery",
+"name": "lateral branch of right lateral basal segmental artery"
+},
+"FJ3007": {
+"tissue": "artery",
+"name": "lateral branch of right lateral basal segmental artery"
+},
+"FJ3008": {
+"tissue": "artery",
+"name": "mediobasal branch of posterior basal segmental artery"
+},
+"FJ3009": {
+"tissue": "artery",
+"name": "accessory subsuperior branch of posterior basal segmental artery"
+},
+"FJ3010": {
+"tissue": "artery",
+"name": "accessory subsuperior branch of posterior basal segmental artery"
+},
+"FJ3011": {
+"tissue": "artery",
+"name": "anterior part of apical segmental artery"
+},
+"FJ3012": {
+"tissue": "artery",
+"name": "mediobasal branch of posterior basal segmental artery"
+},
+"FJ3013": {
+"tissue": "artery",
+"name": "laterobasal branch of posterior basal segmental artery"
+},
+"FJ3014": {
+"tissue": "artery",
+"name": "laterobasal branch of posterior basal segmental artery"
+},
+"FJ3015": {
+"tissue": "artery",
+"name": "apical part of apical segmental artery"
+},
+"FJ3016": {
+"tissue": "artery",
+"name": "apical part of apical segmental artery"
+},
+"FJ3017": {
+"tissue": "artery",
+"name": "apical part of apical segmental artery"
+},
+"FJ3018": {
+"tissue": "artery",
+"name": "apical part of posterior segmental artery"
+},
+"FJ3019": {
+"tissue": "artery",
+"name": "right pulmonary artery"
+},
+"FJ3020": {
+"tissue": "vein",
+"name": "right superior pulmonary vein"
+},
+"FJ3021": {
+"tissue": "vein",
+"name": "inferior part of anterior segmental vein"
+},
+"FJ3022": {
+"tissue": "vein",
+"name": "right posterior segmental vein"
+},
+"FJ3023": {
+"tissue": "vein",
+"name": "right posterior segmental vein"
+},
+"FJ3024": {
+"tissue": "vein",
+"name": "right posterior segmental vein"
+},
+"FJ3025": {
+"tissue": "vein",
+"name": "right posterior segmental vein"
+},
+"FJ3026": {
+"tissue": "vein",
+"name": "right posterior segmental vein"
+},
+"FJ3027": {
+"tissue": "vein",
+"name": "superior part of anterior segmental vein"
+},
+"FJ3028": {
+"tissue": "vein",
+"name": "right anterior segmental vein"
+},
+"FJ3029": {
+"tissue": "vein",
+"name": "right anterior segmental vein"
+},
+"FJ3030": {
+"tissue": "vein",
+"name": "superior part of medial segmental vein"
+},
+"FJ3031": {
+"tissue": "vein",
+"name": "trunk of apical segmental vein"
+},
+"FJ3032": {
+"tissue": "vein",
+"name": "inferior part of medial segmental vein"
+},
+"FJ3033": {
+"tissue": "vein",
+"name": "inferior part of medial segmental vein"
+},
+"FJ3034": {
+"tissue": "vein",
+"name": "anterior part of lateral segmental vein"
+},
+"FJ3035": {
+"tissue": "vein",
+"name": "anterior part of lateral segmental vein"
+},
+"FJ3036": {
+"tissue": "vein",
+"name": "anterior part of lateral segmental vein"
+},
+"FJ3037": {
+"tissue": "vein",
+"name": "posterior part of lateral segmental vein"
+},
+"FJ3038": {
+"tissue": "vein",
+"name": "posterior part of lateral segmental vein"
+},
+"FJ3039": {
+"tissue": "vein",
+"name": "posterior part of lateral segmental vein"
+},
+"FJ3040": {
+"tissue": "vein",
+"name": "right inferior pulmonary vein"
+},
+"FJ3041": {
+"tissue": "vein",
+"name": "right posterior basal segmental vein"
+},
+"FJ3042": {
+"tissue": "vein",
+"name": "anterior part of apical segmental vein"
+},
+"FJ3043": {
+"tissue": "vein",
+"name": "right posterior basal segmental vein"
+},
+"FJ3044": {
+"tissue": "vein",
+"name": "right posterior basal segmental vein"
+},
+"FJ3045": {
+"tissue": "vein",
+"name": "right posterior basal segmental vein"
+},
+"FJ3046": {
+"tissue": "vein",
+"name": "right posterior basal segmental vein"
+},
+"FJ3047": {
+"tissue": "vein",
+"name": "right posterior basal segmental vein"
+},
+"FJ3048": {
+"tissue": "vein",
+"name": "right posterior basal segmental vein"
+},
+"FJ3049": {
+"tissue": "vein",
+"name": "right anterior basal segmental vein"
+},
+"FJ3050": {
+"tissue": "vein",
+"name": "right superior segmental vein"
+},
+"FJ3051": {
+"tissue": "vein",
+"name": "right superior segmental vein"
+},
+"FJ3052": {
+"tissue": "vein",
+"name": "right superior segmental vein"
+},
+"FJ3053": {
+"tissue": "vein",
+"name": "anterior part of apical segmental vein"
+},
+"FJ3054": {
+"tissue": "vein",
+"name": "medial basal segmental vein"
+},
+"FJ3055": {
+"tissue": "vein",
+"name": "medial basal segmental vein"
+},
+"FJ3056": {
+"tissue": "vein",
+"name": "right anterior basal segmental vein"
+},
+"FJ3057": {
+"tissue": "vein",
+"name": "right posterior basal segmental vein"
+},
+"FJ3058": {
+"tissue": "vein",
+"name": "right posterior basal segmental vein"
+},
+"FJ3059": {
+"tissue": "vein",
+"name": "right lateral basal segmental vein"
+},
+"FJ3060": {
+"tissue": "vein",
+"name": "right lateral basal segmental vein"
+},
+"FJ3061": {
+"tissue": "vein",
+"name": "right lateral basal segmental vein"
+},
+"FJ3062": {
+"tissue": "vein",
+"name": "right lateral basal segmental vein"
+},
+"FJ3063": {
+"tissue": "vein",
+"name": "right superior segmental vein"
+},
+"FJ3064": {
+"tissue": "vein",
+"name": "apical part of apical segmental vein"
+},
+"FJ3065": {
+"tissue": "vein",
+"name": "right superior segmental vein"
+},
+"FJ3066": {
+"tissue": "vein",
+"name": "right superior segmental vein"
+},
+"FJ3067": {
+"tissue": "vein",
+"name": "apical part of apical segmental vein"
+},
+"FJ3068": {
+"tissue": "vein",
+"name": "apical part of apical segmental vein"
+},
+"FJ3069": {
+"tissue": "vein",
+"name": "right posterior segmental vein"
+},
+"FJ3070": {
+"tissue": "vein",
+"name": "right posterior segmental vein"
+},
+"FJ3071": {
+"tissue": "liver",
+"name": "anterior superior tributary of right hepatic biliary tree"
+},
+"FJ3072": {
+"tissue": "liver",
+"name": "anterior inferior tributary of right hepatic biliary tree"
+},
+"FJ3073": {
+"tissue": "vein",
+"name": "anterior superior segmental branch of right portal vein"
+},
+"FJ3074": {
+"tissue": "vein",
+"name": "anterior inferior segmental branch of right portal vein"
+},
+"FJ3075": {
+"tissue": "liver",
+"name": "anterior inferior segmental hepatic artery"
+},
+"FJ3076": {
+"tissue": "liver",
+"name": "anterior superior segmental hepatic artery"
+},
+"FJ3077": {
+"tissue": "liver",
+"name": "caudate lobe branch of left hepatic artery"
+},
+"FJ3078": {
+"tissue": "liver",
+"name": "common hepatic artery"
+},
+"FJ3079": {
+"tissue": "liver",
+"name": "common hepatic duct"
+},
+"FJ3080": {
+"tissue": "liver",
+"name": "cystic duct"
+},
+"FJ3081": {
+"tissue": "liver",
+"name": "hepatic artery proper"
+},
+"FJ3082": {
+"tissue": "liver",
+"name": "pre-hepatic portal vein"
+},
+"FJ3083": {
+"tissue": "liver",
+"name": "anterior inferior segmental tributary of middle hepatic vein"
+},
+"FJ3084": {
+"tissue": "liver",
+"name": "medial inferior segmental tributary of middle hepatic vein"
+},
+"FJ3085": {
+"tissue": "liver",
+"name": "medial inferior segmental tributary of middle hepatic vein"
+},
+"FJ3086": {
+"tissue": "liver",
+"name": "anterior inferior segmental tributary of middle hepatic vein"
+},
+"FJ3088": {
+"tissue": "liver",
+"name": "lateral superior tributary of left hepatic biliary tree"
+},
+"FJ3089": {
+"tissue": "liver",
+"name": "lateral inferior tributary of left hepatic biliary tree"
+},
+"FJ3090": {
+"tissue": "liver",
+"name": "lateral superior tributary of left hepatic biliary tree"
+},
+"FJ3091": {
+"tissue": "liver",
+"name": "lateral superior segmental hepatic artery"
+},
+"FJ3092": {
+"tissue": "liver",
+"name": "lateral inferior segmental hepatic artery"
+},
+"FJ3093": {
+"tissue": "liver",
+"name": "lateral superior segmental hepatic artery"
+},
+"FJ3094": {
+"tissue": "liver",
+"name": "left duct of caudate lobe of liver"
+},
+"FJ3095": {
+"tissue": "liver",
+"name": "trunk of left hepatic artery"
+},
+"FJ3096": {
+"tissue": "liver",
+"name": "left hepatic duct"
+},
+"FJ3097": {
+"tissue": "liver",
+"name": "lateral inferior segmental tributary of left hepatic vein"
+},
+"FJ3098": {
+"tissue": "liver",
+"name": "lateral superior segmental tributary of left hepatic vein"
+},
+"FJ3099": {
+"tissue": "liver",
+"name": "lateral inferior segmental tributary of left hepatic vein"
+},
+"FJ3100": {
+"tissue": "liver",
+"name": "lateral inferior segmental tributary of left hepatic vein"
+},
+"FJ3101": {
+"tissue": "liver",
+"name": "medial superior segmental tributary of left hepatic vein"
+},
+"FJ3102": {
+"tissue": "vein",
+"name": "trunk of left portal vein"
+},
+"FJ3103": {
+"tissue": "liver",
+"name": "medial inferior tributary of left hepatic biliary tree"
+},
+"FJ3104": {
+"tissue": "liver",
+"name": "medial superior tributary of left hepatic biliary tree"
+},
+"FJ3105": {
+"tissue": "liver",
+"name": "medial superior tributary of left hepatic biliary tree"
+},
+"FJ3106": {
+"tissue": "liver",
+"name": "medial inferior segmental hepatic artery"
+},
+"FJ3107": {
+"tissue": "liver",
+"name": "medial superior segmental hepatic artery"
+},
+"FJ3108": {
+"tissue": "liver",
+"name": "posterior inferior tributary of right hepatic biliary tree"
+},
+"FJ3109": {
+"tissue": "liver",
+"name": "posterior superior tributary of right hepatic biliary tree"
+},
+"FJ3110": {
+"tissue": "liver",
+"name": "posterior superior tributary of right hepatic biliary tree"
+},
+"FJ3111": {
+"tissue": "vein",
+"name": "posterior inferior segmental branch of right portal vein"
+},
+"FJ3112": {
+"tissue": "vein",
+"name": "posterior superior segmental branch of right portal vein"
+},
+"FJ3113": {
+"tissue": "vein",
+"name": "posterior superior segmental branch of right portal vein"
+},
+"FJ3114": {
+"tissue": "liver",
+"name": "posterior inferior segmental hepatic artery"
+},
+"FJ3115": {
+"tissue": "liver",
+"name": "posterior superior segmental hepatic artery"
+},
+"FJ3116": {
+"tissue": "liver",
+"name": "posterior superior segmental hepatic artery"
+},
+"FJ3117": {
+"tissue": "liver",
+"name": "trunk of right hepatic artery"
+},
+"FJ3118": {
+"tissue": "liver",
+"name": "posterior inferior segmental tributary of right hepatic vein"
+},
+"FJ3119": {
+"tissue": "liver",
+"name": "posterior superior segmental tributary of right hepatic vein"
+},
+"FJ3120": {
+"tissue": "liver",
+"name": "posterior inferior segmental tributary of right hepatic vein"
+},
+"FJ3121": {
+"tissue": "liver",
+"name": "anterior superior segmental tributary of right hepatic vein"
+},
+"FJ3122": {
+"tissue": "vein",
+"name": "trunk of right portal vein"
+},
+"FJ3123": {
+"tissue": "liver",
+"name": "right hepatic duct"
+},
+"FJ3124": {
+"tissue": "vein",
+"name": "caudate lobe branch of left portal vein"
+},
+"FJ3125": {
+"tissue": "vein",
+"name": "lateral inferior segmental branch of left portal vein"
+},
+"FJ3126": {
+"tissue": "vein",
+"name": "lateral superior segmental branch of left portal vein"
+},
+"FJ3127": {
+"tissue": "vein",
+"name": "medial superior segmental branch of left portal vein"
+},
+"FJ3128": {
+"tissue": "vein",
+"name": "medial inferior segmental branch of left portal vein"
+},
+"FJ3129": {
+"tissue": "gland",
+"name": "left adrenal gland"
+},
+"FJ3130": {
+"tissue": "gland",
+"name": "right adrenal gland"
+},
+"FJ3131": {
+"tissue": "muscle",
+"name": "diaphragm"
+},
+"FJ3132": {
+"tissue": "gland",
+"name": "corpus cavernosum of penis"
+},
+"FJ3133": {
+"tissue": "gland",
+"name": "cavernous organ"
+},
+"FJ3134": {
+"tissue": "gland",
+"name": "glans penis"
+},
+"FJ3135": {
+"tissue": "gland",
+"name": "left deferent duct"
+},
+"FJ3136": {
+"tissue": "gland",
+"name": "left epididymis"
+},
+"FJ3137": {
+"tissue": "gland",
+"name": "left seminal vesicle"
+},
+"FJ3138": {
+"tissue": "gland",
+"name": "left testis"
+},
+"FJ3139": {
+"tissue": "gland",
+"name": "prostate"
+},
+"FJ3140": {
+"tissue": "gland",
+"name": "right deferent duct"
+},
+"FJ3141": {
+"tissue": "gland",
+"name": "right epididymis"
+},
+"FJ3142": {
+"tissue": "gland",
+"name": "right testis"
+},
+"FJ3143": {
+"tissue": "gland",
+"name": "right seminal vesicle"
+},
+"FJ3144": {
+"tissue": "bladder",
+"name": "left ureter"
+},
+"FJ3145": {
+"tissue": "kidney",
+"name": "left kidney"
+},
+"FJ3146": {
+"tissue": "bladder",
+"name": "right ureter"
+},
+"FJ3147": {
+"tissue": "kidney",
+"name": "right kidney"
+},
+"FJ3148": {
+"tissue": "bladder",
+"name": "urethra"
+},
+"FJ3149": {
+"tissue": "bladder",
+"name": "urinary bladder"
+},
+"FJ3150": {
+"tissue": "gland",
+"name": "left lobe of thymus"
+},
+"FJ3151": {
+"tissue": "gland",
+"name": "right lobe of thymus"
+},
+"FJ3152": {
+"tissue": "bone",
+"name": "right hip bone"
+},
+"FJ3153": {
+"tissue": "other",
+"name": "process of organ"
+},
+"FJ3154": {
+"tissue": "bone",
+"name": "tenth thoracic vertebra"
+},
+"FJ3155": {
+"tissue": "bone",
+"name": "eleventh thoracic vertebra"
+},
+"FJ3156": {
+"tissue": "bone",
+"name": "twelfth thoracic vertebra"
+},
+"FJ3157": {
+"tissue": "bone",
+"name": "first lumbar vertebra"
+},
+"FJ3158": {
+"tissue": "bone",
+"name": "first thoracic vertebra"
+},
+"FJ3159": {
+"tissue": "bone",
+"name": "second lumbar vertebra"
+},
+"FJ3160": {
+"tissue": "bone",
+"name": "second thoracic vertebra"
+},
+"FJ3161": {
+"tissue": "bone",
+"name": "third cervical vertebra"
+},
+"FJ3162": {
+"tissue": "bone",
+"name": "third lumbar vertebra"
+},
+"FJ3163": {
+"tissue": "bone",
+"name": "third thoracic vertebra"
+},
+"FJ3164": {
+"tissue": "bone",
+"name": "fourth cervical vertebra"
+},
+"FJ3165": {
+"tissue": "bone",
+"name": "fourth lumbar vertebra"
+},
+"FJ3166": {
+"tissue": "bone",
+"name": "fourth thoracic vertebra"
+},
+"FJ3167": {
+"tissue": "bone",
+"name": "fifth cervical vertebra"
+},
+"FJ3168": {
+"tissue": "bone",
+"name": "fifth lumbar vertebra"
+},
+"FJ3169": {
+"tissue": "bone",
+"name": "fifth thoracic vertebra"
+},
+"FJ3170": {
+"tissue": "bone",
+"name": "sixth cervical vertebra"
+},
+"FJ3171": {
+"tissue": "bone",
+"name": "sixth thoracic vertebra"
+},
+"FJ3172": {
+"tissue": "bone",
+"name": "seventh cervical vertebra"
+},
+"FJ3173": {
+"tissue": "bone",
+"name": "seventh thoracic vertebra"
+},
+"FJ3174": {
+"tissue": "bone",
+"name": "eighth thoracic vertebra"
+},
+"FJ3175": {
+"tissue": "bone",
+"name": "ninth thoracic vertebra"
+},
+"FJ3176": {
+"tissue": "bone",
+"name": "atlas"
+},
+"FJ3177": {
+"tissue": "bone",
+"name": "axis"
+},
+"FJ3178": {
+"tissue": "bone",
+"name": "body of organ"
+},
+"FJ3179": {
+"tissue": "bone",
+"name": "distal phalanx of left second toe"
+},
+"FJ3180": {
+"tissue": "bone",
+"name": "distal phalanx of left third toe"
+},
+"FJ3181": {
+"tissue": "bone",
+"name": "distal phalanx of left fourth toe"
+},
+"FJ3182": {
+"tissue": "bone",
+"name": "distal phalanx of left big toe"
+},
+"FJ3183": {
+"tissue": "bone",
+"name": "distal phalanx of left index finger"
+},
+"FJ3184": {
+"tissue": "bone",
+"name": "distal phalanx of left little finger"
+},
+"FJ3185": {
+"tissue": "bone",
+"name": "distal phalanx of left little toe"
+},
+"FJ3186": {
+"tissue": "bone",
+"name": "distal phalanx of left middle finger"
+},
+"FJ3187": {
+"tissue": "bone",
+"name": "distal phalanx of left ring finger"
+},
+"FJ3188": {
+"tissue": "bone",
+"name": "distal phalanx of left thumb"
+},
+"FJ3189": {
+"tissue": "bone",
+"name": "distal phalanx of right second toe"
+},
+"FJ3190": {
+"tissue": "bone",
+"name": "distal phalanx of right third toe"
+},
+"FJ3191": {
+"tissue": "bone",
+"name": "distal phalanx of right fourth toe"
+},
+"FJ3192": {
+"tissue": "bone",
+"name": "distal phalanx of right big toe"
+},
+"FJ3193": {
+"tissue": "bone",
+"name": "distal phalanx of right index finger"
+},
+"FJ3194": {
+"tissue": "bone",
+"name": "distal phalanx of right little finger"
+},
+"FJ3195": {
+"tissue": "bone",
+"name": "distal phalanx of right little toe"
+},
+"FJ3196": {
+"tissue": "bone",
+"name": "distal phalanx of right middle finger"
+},
+"FJ3197": {
+"tissue": "bone",
+"name": "distal phalanx of right ring finger"
+},
+"FJ3198": {
+"tissue": "bone",
+"name": "distal phalanx of right thumb"
+},
+"FJ3199": {
+"tissue": "bone",
+"name": "ethmoid"
+},
+"FJ3200": {
+"tissue": "bone",
+"name": "frontal bone"
+},
+"FJ3201": {
+"tissue": "bone",
+"name": "hyoid bone"
+},
+"FJ3202": {
+"tissue": "cartilage",
+"name": "intervertebral disk of axis"
+},
+"FJ3203": {
+"tissue": "cartilage",
+"name": "intervertebral disk of fourth thoracic vertebra"
+},
+"FJ3204": {
+"tissue": "cartilage",
+"name": "intervertebral disk of fifth thoracic vertebra"
+},
+"FJ3205": {
+"tissue": "cartilage",
+"name": "intervertebral disk of sixth thoracic vertebra"
+},
+"FJ3206": {
+"tissue": "cartilage",
+"name": "intervertebral disk of seventh thoracic vertebra"
+},
+"FJ3207": {
+"tissue": "cartilage",
+"name": "intervertebral disk of eighth thoracic vertebra"
+},
+"FJ3208": {
+"tissue": "cartilage",
+"name": "intervertebral disk of ninth thoracic vertebra"
+},
+"FJ3209": {
+"tissue": "cartilage",
+"name": "intervertebral disk of tenth thoracic vertebra"
+},
+"FJ3210": {
+"tissue": "cartilage",
+"name": "intervertebral disk of eleventh thoracic vertebra"
+},
+"FJ3211": {
+"tissue": "cartilage",
+"name": "articular disk of symphysis"
+},
+"FJ3212": {
+"tissue": "cartilage",
+"name": "intervertebral disk of first lumbar vertebra"
+},
+"FJ3213": {
+"tissue": "cartilage",
+"name": "intervertebral disk of third cervical vertebra"
+},
+"FJ3214": {
+"tissue": "cartilage",
+"name": "intervertebral disk of second lumbar vertebra"
+},
+"FJ3215": {
+"tissue": "cartilage",
+"name": "intervertebral disk of third lumbar vertebra"
+},
+"FJ3216": {
+"tissue": "cartilage",
+"name": "intervertebral disk of fourth lumbar vertebra"
+},
+"FJ3217": {
+"tissue": "cartilage",
+"name": "intervertebral disk of fifth lumbar vertebra"
+},
+"FJ3218": {
+"tissue": "cartilage",
+"name": "intervertebral disk of fourth cervical vertebra"
+},
+"FJ3219": {
+"tissue": "cartilage",
+"name": "intervertebral disk of fifth cervical vertebra"
+},
+"FJ3220": {
+"tissue": "cartilage",
+"name": "intervertebral disk of sixth cervical vertebra"
+},
+"FJ3221": {
+"tissue": "cartilage",
+"name": "intervertebral disk of seventh cervical vertebra"
+},
+"FJ3222": {
+"tissue": "cartilage",
+"name": "intervertebral disk of first thoracic vertebra"
+},
+"FJ3223": {
+"tissue": "cartilage",
+"name": "intervertebral disk of second thoracic vertebra"
+},
+"FJ3224": {
+"tissue": "cartilage",
+"name": "intervertebral disk of third thoracic vertebra"
+},
+"FJ3225": {
+"tissue": "bone",
+"name": "left tenth rib"
+},
+"FJ3226": {
+"tissue": "bone",
+"name": "left eleventh rib"
+},
+"FJ3227": {
+"tissue": "bone",
+"name": "left twelfth rib"
+},
+"FJ3228": {
+"tissue": "bone",
+"name": "left first rib"
+},
+"FJ3229": {
+"tissue": "bone",
+"name": "left second rib"
+},
+"FJ3230": {
+"tissue": "bone",
+"name": "left third rib"
+},
+"FJ3231": {
+"tissue": "bone",
+"name": "left fourth rib"
+},
+"FJ3232": {
+"tissue": "bone",
+"name": "left fifth rib"
+},
+"FJ3233": {
+"tissue": "bone",
+"name": "left sixth rib"
+},
+"FJ3234": {
+"tissue": "bone",
+"name": "left seventh rib"
+},
+"FJ3235": {
+"tissue": "bone",
+"name": "left eighth rib"
+},
+"FJ3236": {
+"tissue": "bone",
+"name": "left ninth rib"
+},
+"FJ3237": {
+"tissue": "bone",
+"name": "left clavicle"
+},
+"FJ3239": {
+"tissue": "cartilage",
+"name": "left first costal cartilage"
+},
+"FJ3240": {
+"tissue": "bone",
+"name": "left first metacarpal bone"
+},
+"FJ3241": {
+"tissue": "bone",
+"name": "left first metatarsal bone"
+},
+"FJ3242": {
+"tissue": "cartilage",
+"name": "left second costal cartilage"
+},
+"FJ3243": {
+"tissue": "bone",
+"name": "left second metacarpal bone"
+},
+"FJ3244": {
+"tissue": "bone",
+"name": "left second metatarsal bone"
+},
+"FJ3245": {
+"tissue": "cartilage",
+"name": "left third costal cartilage"
+},
+"FJ3246": {
+"tissue": "bone",
+"name": "left third metacarpal bone"
+},
+"FJ3247": {
+"tissue": "bone",
+"name": "left third metatarsal bone"
+},
+"FJ3248": {
+"tissue": "cartilage",
+"name": "left fourth costal cartilage"
+},
+"FJ3249": {
+"tissue": "bone",
+"name": "left fourth metacarpal bone"
+},
+"FJ3250": {
+"tissue": "bone",
+"name": "left fourth metatarsal bone"
+},
+"FJ3251": {
+"tissue": "cartilage",
+"name": "left fifth costal cartilage"
+},
+"FJ3252": {
+"tissue": "bone",
+"name": "left fifth metacarpal bone"
+},
+"FJ3253": {
+"tissue": "bone",
+"name": "left fifth metatarsal bone"
+},
+"FJ3254": {
+"tissue": "cartilage",
+"name": "left sixth costal cartilage"
+},
+"FJ3255": {
+"tissue": "cartilage",
+"name": "left seventh costal cartilage"
+},
+"FJ3256": {
+"tissue": "bone",
+"name": "left calcaneus"
+},
+"FJ3257": {
+"tissue": "bone",
+"name": "left capitate"
+},
+"FJ3258": {
+"tissue": "bone",
+"name": "left cuboid bone"
+},
+"FJ3259": {
+"tissue": "bone",
+"name": "left femur"
+},
+"FJ3260": {
+"tissue": "bone",
+"name": "left fibula"
+},
+"FJ3261": {
+"tissue": "bone",
+"name": "left hamate"
+},
+"FJ3262": {
+"tissue": "bone",
+"name": "left humerus"
+},
+"FJ3263": {
+"tissue": "bone",
+"name": "left inferior nasal concha"
+},
+"FJ3264": {
+"tissue": "bone",
+"name": "left intermediate cuneiform bone"
+},
+"FJ3265": {
+"tissue": "gland",
+"name": "left lacrimal bone"
+},
+"FJ3266": {
+"tissue": "bone",
+"name": "sesamoid bone of left foot"
+},
+"FJ3267": {
+"tissue": "bone",
+"name": "left lateral cuneiform bone"
+},
+"FJ3268": {
+"tissue": "bone",
+"name": "left lunate"
+},
+"FJ3269": {
+"tissue": "bone",
+"name": "left maxilla"
+},
+"FJ3270": {
+"tissue": "bone",
+"name": "sesamoid bone of left foot"
+},
+"FJ3271": {
+"tissue": "bone",
+"name": "left medial cuneiform bone"
+},
+"FJ3272": {
+"tissue": "bone",
+"name": "left nasal bone"
+},
+"FJ3273": {
+"tissue": "bone",
+"name": "left palatine bone"
+},
+"FJ3274": {
+"tissue": "bone",
+"name": "left parietal bone"
+},
+"FJ3275": {
+"tissue": "bone",
+"name": "left patella"
+},
+"FJ3276": {
+"tissue": "bone",
+"name": "left pisiform"
+},
+"FJ3277": {
+"tissue": "bone",
+"name": "left radius"
+},
+"FJ3278": {
+"tissue": "bone",
+"name": "left scaphoid"
+},
+"FJ3279": {
+"tissue": "bone",
+"name": "left scapula"
+},
+"FJ3280": {
+"tissue": "bone",
+"name": "left talus"
+},
+"FJ3281": {
+"tissue": "bone",
+"name": "left temporal bone"
+},
+"FJ3282": {
+"tissue": "bone",
+"name": "left tibia"
+},
+"FJ3283": {
+"tissue": "bone",
+"name": "left trapezium"
+},
+"FJ3284": {
+"tissue": "bone",
+"name": "left trapezoid"
+},
+"FJ3285": {
+"tissue": "bone",
+"name": "left triquetral"
+},
+"FJ3286": {
+"tissue": "bone",
+"name": "left ulna"
+},
+"FJ3287": {
+"tissue": "bone",
+"name": "left zygomatic bone"
+},
+"FJ3288": {
+"tissue": "bone",
+"name": "left hip bone"
+},
+"FJ3289": {
+"tissue": "bone",
+"name": "mandible"
+},
+"FJ3290": {
+"tissue": "bone",
+"name": "manubrium"
+},
+"FJ3291": {
+"tissue": "bone",
+"name": "middle phalanx of left ring finger"
+},
+"FJ3292": {
+"tissue": "bone",
+"name": "middle phalanx of right ring finger"
+},
+"FJ3293": {
+"tissue": "bone",
+"name": "middle phalanx of left second toe"
+},
+"FJ3294": {
+"tissue": "bone",
+"name": "middle phalanx of left third toe"
+},
+"FJ3295": {
+"tissue": "bone",
+"name": "middle phalanx of left fourth toe"
+},
+"FJ3296": {
+"tissue": "bone",
+"name": "middle phalanx of left index finger"
+},
+"FJ3297": {
+"tissue": "bone",
+"name": "middle phalanx of left little finger"
+},
+"FJ3298": {
+"tissue": "bone",
+"name": "middle phalanx of left little toe"
+},
+"FJ3299": {
+"tissue": "bone",
+"name": "middle phalanx of left middle finger"
+},
+"FJ3300": {
+"tissue": "bone",
+"name": "middle phalanx of right second toe"
+},
+"FJ3301": {
+"tissue": "bone",
+"name": "middle phalanx of right third toe"
+},
+"FJ3302": {
+"tissue": "bone",
+"name": "middle phalanx of right fourth toe"
+},
+"FJ3303": {
+"tissue": "bone",
+"name": "middle phalanx of right index finger"
+},
+"FJ3304": {
+"tissue": "bone",
+"name": "middle phalanx of right little finger"
+},
+"FJ3305": {
+"tissue": "bone",
+"name": "middle phalanx of right little toe"
+},
+"FJ3306": {
+"tissue": "bone",
+"name": "middle phalanx of right middle finger"
+},
+"FJ3307": {
+"tissue": "bone",
+"name": "navicular bone of left foot"
+},
+"FJ3308": {
+"tissue": "bone",
+"name": "navicular bone of right foot"
+},
+"FJ3309": {
+"tissue": "bone",
+"name": "occipital bone"
+},
+"FJ3310": {
+"tissue": "bone",
+"name": "proximal phalanx of right big toe"
+},
+"FJ3311": {
+"tissue": "bone",
+"name": "proximal phalanx of left third toe"
+},
+"FJ3312": {
+"tissue": "bone",
+"name": "proximal phalanx of left fourth toe"
+},
+"FJ3313": {
+"tissue": "bone",
+"name": "proximal phalanx of left index finger"
+},
+"FJ3314": {
+"tissue": "bone",
+"name": "proximal phalanx of left little finger"
+},
+"FJ3315": {
+"tissue": "bone",
+"name": "proximal phalanx of left little toe"
+},
+"FJ3316": {
+"tissue": "bone",
+"name": "proximal phalanx of left middle finger"
+},
+"FJ3317": {
+"tissue": "bone",
+"name": "proximal phalanx of left ring finger"
+},
+"FJ3318": {
+"tissue": "bone",
+"name": "proximal phalanx of left thumb"
+},
+"FJ3319": {
+"tissue": "bone",
+"name": "proximal phalanx of right second toe"
+},
+"FJ3320": {
+"tissue": "bone",
+"name": "proximal phalanx of right third toe"
+},
+"FJ3321": {
+"tissue": "bone",
+"name": "proximal phalanx of right fourth toe"
+},
+"FJ3322": {
+"tissue": "bone",
+"name": "proximal phalanx of right index finger"
+},
+"FJ3323": {
+"tissue": "bone",
+"name": "proximal phalanx of right little finger"
+},
+"FJ3324": {
+"tissue": "bone",
+"name": "proximal phalanx of right little toe"
+},
+"FJ3325": {
+"tissue": "bone",
+"name": "proximal phalanx of right middle finger"
+},
+"FJ3326": {
+"tissue": "bone",
+"name": "proximal phalanx of right ring finger"
+},
+"FJ3327": {
+"tissue": "bone",
+"name": "proximal phalanx of right thumb"
+},
+"FJ3328": {
+"tissue": "bone",
+"name": "proximal phalanx of left second toe"
+},
+"FJ3329": {
+"tissue": "bone",
+"name": "proximal phalanx of left big toe"
+},
+"FJ3330": {
+"tissue": "bone",
+"name": "right tenth rib"
+},
+"FJ3331": {
+"tissue": "bone",
+"name": "right eleventh rib"
+},
+"FJ3332": {
+"tissue": "bone",
+"name": "right twelfth rib"
+},
+"FJ3333": {
+"tissue": "cartilage",
+"name": "right first costal cartilage"
+},
+"FJ3334": {
+"tissue": "bone",
+"name": "right first rib"
+},
+"FJ3335": {
+"tissue": "cartilage",
+"name": "right second costal cartilage"
+},
+"FJ3336": {
+"tissue": "bone",
+"name": "right second rib"
+},
+"FJ3337": {
+"tissue": "cartilage",
+"name": "right third costal cartilage"
+},
+"FJ3338": {
+"tissue": "bone",
+"name": "right third rib"
+},
+"FJ3339": {
+"tissue": "cartilage",
+"name": "right fourth costal cartilage"
+},
+"FJ3340": {
+"tissue": "bone",
+"name": "right fourth rib"
+},
+"FJ3341": {
+"tissue": "cartilage",
+"name": "right fifth costal cartilage"
+},
+"FJ3342": {
+"tissue": "bone",
+"name": "right fifth rib"
+},
+"FJ3343": {
+"tissue": "cartilage",
+"name": "right sixth costal cartilage"
+},
+"FJ3344": {
+"tissue": "bone",
+"name": "right sixth rib"
+},
+"FJ3345": {
+"tissue": "cartilage",
+"name": "right seventh costal cartilage"
+},
+"FJ3346": {
+"tissue": "bone",
+"name": "right seventh rib"
+},
+"FJ3347": {
+"tissue": "bone",
+"name": "right eighth rib"
+},
+"FJ3348": {
+"tissue": "bone",
+"name": "right ninth rib"
+},
+"FJ3349": {
+"tissue": "bone",
+"name": "right radius"
+},
+"FJ3350": {
+"tissue": "bone",
+"name": "right first metacarpal bone"
+},
+"FJ3351": {
+"tissue": "bone",
+"name": "right first metatarsal bone"
+},
+"FJ3352": {
+"tissue": "bone",
+"name": "right second metacarpal bone"
+},
+"FJ3353": {
+"tissue": "bone",
+"name": "right second metatarsal bone"
+},
+"FJ3354": {
+"tissue": "bone",
+"name": "right third metacarpal bone"
+},
+"FJ3355": {
+"tissue": "bone",
+"name": "right third metatarsal bone"
+},
+"FJ3356": {
+"tissue": "bone",
+"name": "right fourth metacarpal bone"
+},
+"FJ3357": {
+"tissue": "bone",
+"name": "right fourth metatarsal bone"
+},
+"FJ3358": {
+"tissue": "bone",
+"name": "right fifth metacarpal bone"
+},
+"FJ3359": {
+"tissue": "bone",
+"name": "right fifth metatarsal bone"
+},
+"FJ3360": {
+"tissue": "bone",
+"name": "right calcaneus"
+},
+"FJ3361": {
+"tissue": "bone",
+"name": "right capitate"
+},
+"FJ3362": {
+"tissue": "bone",
+"name": "right clavicle"
+},
+"FJ3364": {
+"tissue": "bone",
+"name": "right cuboid bone"
+},
+"FJ3365": {
+"tissue": "bone",
+"name": "right femur"
+},
+"FJ3366": {
+"tissue": "bone",
+"name": "right fibula"
+},
+"FJ3367": {
+"tissue": "bone",
+"name": "right hamate"
+},
+"FJ3368": {
+"tissue": "bone",
+"name": "right humerus"
+},
+"FJ3369": {
+"tissue": "bone",
+"name": "right inferior nasal concha"
+},
+"FJ3370": {
+"tissue": "bone",
+"name": "right intermediate cuneiform bone"
+},
+"FJ3371": {
+"tissue": "gland",
+"name": "right lacrimal bone"
+},
+"FJ3372": {
+"tissue": "bone",
+"name": "sesamoid bone of right foot"
+},
+"FJ3373": {
+"tissue": "bone",
+"name": "right lateral cuneiform bone"
+},
+"FJ3374": {
+"tissue": "bone",
+"name": "right lunate"
+},
+"FJ3375": {
+"tissue": "bone",
+"name": "right maxilla"
+},
+"FJ3376": {
+"tissue": "bone",
+"name": "sesamoid bone of right foot"
+},
+"FJ3377": {
+"tissue": "bone",
+"name": "right medial cuneiform bone"
+},
+"FJ3378": {
+"tissue": "bone",
+"name": "right nasal bone"
+},
+"FJ3379": {
+"tissue": "bone",
+"name": "right palatine bone"
+},
+"FJ3380": {
+"tissue": "bone",
+"name": "right parietal bone"
+},
+"FJ3381": {
+"tissue": "bone",
+"name": "right patella"
+},
+"FJ3382": {
+"tissue": "bone",
+"name": "right pisiform"
+},
+"FJ3383": {
+"tissue": "bone",
+"name": "right scaphoid"
+},
+"FJ3384": {
+"tissue": "bone",
+"name": "right scapula"
+},
+"FJ3385": {
+"tissue": "bone",
+"name": "right talus"
+},
+"FJ3386": {
+"tissue": "bone",
+"name": "right temporal bone"
+},
+"FJ3387": {
+"tissue": "bone",
+"name": "right tibia"
+},
+"FJ3388": {
+"tissue": "bone",
+"name": "right trapezium"
+},
+"FJ3389": {
+"tissue": "bone",
+"name": "right trapezoid"
+},
+"FJ3390": {
+"tissue": "bone",
+"name": "right triquetral"
+},
+"FJ3391": {
+"tissue": "bone",
+"name": "right ulna"
+},
+"FJ3392": {
+"tissue": "bone",
+"name": "right zygomatic bone"
+},
+"FJ3393": {
+"tissue": "bone",
+"name": "sacrum"
+},
+"FJ3394": {
+"tissue": "bone",
+"name": "sphenoid bone"
+},
+"FJ3395": {
+"tissue": "bone",
+"name": "vomer"
+},
+"FJ3396": {
+"tissue": "gut",
+"name": "mesentery of small intestine"
+},
+"FJ3397": {
+"tissue": "gut",
+"name": "mesoappendix"
+},
+"FJ3398": {
+"tissue": "gut",
+"name": "transverse mesocolon"
+},
+"FJ3399": {
+"tissue": "artery",
+"name": "ascending branch of left colic artery"
+},
+"FJ3400": {
+"tissue": "vein",
+"name": "left colic vein"
+},
+"FJ3401": {
+"tissue": "gut",
+"name": "anterior inferior pancreaticoduodenal artery"
+},
+"FJ3406": {
+"tissue": "artery",
+"name": "anterior cecal artery"
+},
+"FJ3409": {
+"tissue": "gut",
+"name": "anterior superior pancreaticoduodenal artery"
+},
+"FJ3410": {
+"tissue": "artery",
+"name": "appendicular artery"
+},
+"FJ3411": {
+"tissue": "artery",
+"name": "arch of aorta"
+},
+"FJ3413": {
+"tissue": "artery",
+"name": "ascending aorta"
+},
+"FJ3414": {
+"tissue": "artery",
+"name": "ascending branch of inferior branch of ileocolic artery"
+},
+"FJ3415": {
+"tissue": "vein",
+"name": "ileocolic vein"
+},
+"FJ3416": {
+"tissue": "vein",
+"name": "azygos vein"
+},
+"FJ3417": {
+"tissue": "artery",
+"name": "brachiocephalic artery"
+},
+"FJ3418": {
+"tissue": "airway",
+"name": "bronchial branch of arch of aorta"
+},
+"FJ3419": {
+"tissue": "artery",
+"name": "caudal pancreatic artery"
+},
+"FJ3420": {
+"tissue": "artery",
+"name": "splenic artery"
+},
+"FJ3421": {
+"tissue": "artery",
+"name": "celiac trunk"
+},
+"FJ3426": {
+"tissue": "gland",
+"name": "left superficial dorsal vein of penis"
+},
+"FJ3427": {
+"tissue": "artery",
+"name": "descending aorta"
+},
+"FJ3428": {
+"tissue": "artery",
+"name": "descending branch of left colic artery"
+},
+"FJ3429": {
+"tissue": "vein",
+"name": "left colic vein"
+},
+"FJ3430": {
+"tissue": "artery",
+"name": "dorsal pancreatic artery"
+},
+"FJ3431": {
+"tissue": "gut",
+"name": "set of oesophageal branches of thoracic aorta"
+},
+"FJ3432": {
+"tissue": "gut",
+"name": "trunk of gastroduodenal artery"
+},
+"FJ3433": {
+"tissue": "artery",
+"name": "great pancreatic artery"
+},
+"FJ3434": {
+"tissue": "vein",
+"name": "hemiazygos vein"
+},
+"FJ3437": {
+"tissue": "artery",
+"name": "ileal artery"
+},
+"FJ3438": {
+"tissue": "vein",
+"name": "ileal vein"
+},
+"FJ3439": {
+"tissue": "artery",
+"name": "ileocolic artery"
+},
+"FJ3440": {
+"tissue": "vein",
+"name": "ileocolic vein"
+},
+"FJ3441": {
+"tissue": "vein",
+"name": "inferior vena cava"
+},
+"FJ3442": {
+"tissue": "artery",
+"name": "inferior mesenteric artery"
+},
+"FJ3443": {
+"tissue": "vein",
+"name": "inferior mesenteric vein"
+},
+"FJ3444": {
+"tissue": "artery",
+"name": "inferior pancreatic artery"
+},
+"FJ3446": {
+"tissue": "gut",
+"name": "inferior pancreaticoduodenal artery"
+},
+"FJ3447": {
+"tissue": "vein",
+"name": "inferior phrenic vein"
+},
+"FJ3448": {
+"tissue": "vein",
+"name": "inferior phrenic vein"
+},
+"FJ3449": {
+"tissue": "vein",
+"name": "inferior phrenic vein"
+},
+"FJ3450": {
+"tissue": "vein",
+"name": "inferior phrenic vein"
+},
+"FJ3451": {
+"tissue": "vein",
+"name": "inferior phrenic vein"
+},
+"FJ3452": {
+"tissue": "vein",
+"name": "inferior phrenic vein"
+},
+"FJ3458": {
+"tissue": "artery",
+"name": "anterior division of left renal artery"
+},
+"FJ3459": {
+"tissue": "artery",
+"name": "anterior division of left renal artery"
+},
+"FJ3460": {
+"tissue": "artery",
+"name": "anterior division of left renal artery"
+},
+"FJ3461": {
+"tissue": "artery",
+"name": "anterior division of left renal artery"
+},
+"FJ3462": {
+"tissue": "artery",
+"name": "anterior division of left renal artery"
+},
+"FJ3463": {
+"tissue": "artery",
+"name": "anterior division of left renal artery"
+},
+"FJ3464": {
+"tissue": "artery",
+"name": "left common iliac artery"
+},
+"FJ3465": {
+"tissue": "vein",
+"name": "left common iliac vein"
+},
+"FJ3466": {
+"tissue": "artery",
+"name": "left external iliac artery"
+},
+"FJ3467": {
+"tissue": "gland",
+"name": "left inferior suprarenal artery"
+},
+"FJ3468": {
+"tissue": "artery",
+"name": "left internal iliac artery"
+},
+"FJ3469": {
+"tissue": "vein",
+"name": "left internal iliac vein"
+},
+"FJ3470": {
+"tissue": "vein",
+"name": "left internal iliac vein"
+},
+"FJ3471": {
+"tissue": "vein",
+"name": "left internal iliac vein"
+},
+"FJ3472": {
+"tissue": "gland",
+"name": "left middle suprarenal artery"
+},
+"FJ3473": {
+"tissue": "artery",
+"name": "posterior division of left renal artery"
+},
+"FJ3474": {
+"tissue": "artery",
+"name": "posterior division of left renal artery"
+},
+"FJ3475": {
+"tissue": "artery",
+"name": "posterior division of left renal artery"
+},
+"FJ3476": {
+"tissue": "artery",
+"name": "trunk of left renal artery"
+},
+"FJ3477": {
+"tissue": "vein",
+"name": "left renal vein"
+},
+"FJ3478": {
+"tissue": "vein",
+"name": "left renal vein"
+},
+"FJ3479": {
+"tissue": "artery",
+"name": "left subclavian artery"
+},
+"FJ3480": {
+"tissue": "gland",
+"name": "left suprarenal vein"
+},
+"FJ3481": {
+"tissue": "bladder",
+"name": "ureteric segment of left renal artery"
+},
+"FJ3482": {
+"tissue": "vein",
+"name": "left brachiocephalic vein"
+},
+"FJ3483": {
+"tissue": "artery",
+"name": "left common carotid artery"
+},
+"FJ3484": {
+"tissue": "vein",
+"name": "left external iliac vein"
+},
+"FJ3485": {
+"tissue": "vein",
+"name": "left internal jugular vein"
+},
+"FJ3486": {
+"tissue": "vein",
+"name": "left subclavian vein"
+},
+"FJ3493": {
+"tissue": "vein",
+"name": "left ascending lumbar vein"
+},
+"FJ3494": {
+"tissue": "artery",
+"name": "left colic artery"
+},
+"FJ3495": {
+"tissue": "vein",
+"name": "left colic vein"
+},
+"FJ3496": {
+"tissue": "gland",
+"name": "left dorsal artery of penis"
+},
+"FJ3497": {
+"tissue": "gland",
+"name": "left dorsal artery of penis"
+},
+"FJ3499": {
+"tissue": "artery",
+"name": "left gastric artery"
+},
+"FJ3500": {
+"tissue": "vein",
+"name": "left gastric vein"
+},
+"FJ3501": {
+"tissue": "artery",
+"name": "left gastro-epiploic artery"
+},
+"FJ3502": {
+"tissue": "vein",
+"name": "left gastroepiploic vein"
+},
+"FJ3510": {
+"tissue": "vein",
+"name": "left iliolumbar vein"
+},
+"FJ3511": {
+"tissue": "artery",
+"name": "left inferior epigastric artery"
+},
+"FJ3512": {
+"tissue": "vein",
+"name": "left inferior epigastric vein"
+},
+"FJ3513": {
+"tissue": "vein",
+"name": "left inferior gluteal vein"
+},
+"FJ3514": {
+"tissue": "artery",
+"name": "left inferior phrenic artery"
+},
+"FJ3515": {
+"tissue": "artery",
+"name": "left inferior phrenic artery"
+},
+"FJ3516": {
+"tissue": "artery",
+"name": "left inferior phrenic artery"
+},
+"FJ3517": {
+"tissue": "artery",
+"name": "left inferior phrenic artery"
+},
+"FJ3518": {
+"tissue": "artery",
+"name": "left inferior phrenic artery"
+},
+"FJ3519": {
+"tissue": "artery",
+"name": "left inferior phrenic artery"
+},
+"FJ3520": {
+"tissue": "artery",
+"name": "left inferior phrenic artery"
+},
+"FJ3522": {
+"tissue": "vein",
+"name": "left external iliac vein"
+},
+"FJ3523": {
+"tissue": "vein",
+"name": "left external iliac vein"
+},
+"FJ3524": {
+"tissue": "vein",
+"name": "left external iliac vein"
+},
+"FJ3525": {
+"tissue": "vein",
+"name": "left internal pudendal vein"
+},
+"FJ3526": {
+"tissue": "vein",
+"name": "left lateral sacral vein"
+},
+"FJ3527": {
+"tissue": "vein",
+"name": "left obturator vein"
+},
+"FJ3529": {
+"tissue": "artery",
+"name": "left superficial epigastric artery"
+},
+"FJ3530": {
+"tissue": "vein",
+"name": "left superior epigastric vein"
+},
+"FJ3531": {
+"tissue": "vein",
+"name": "left superior gluteal vein"
+},
+"FJ3532": {
+"tissue": "artery",
+"name": "left testicular artery"
+},
+"FJ3533": {
+"tissue": "vein",
+"name": "left testicular vein"
+},
+"FJ3534": {
+"tissue": "gut",
+"name": "marginal artery of colon"
+},
+"FJ3541": {
+"tissue": "vein",
+"name": "median sacral vein"
+},
+"FJ3542": {
+"tissue": "artery",
+"name": "middle colic artery"
+},
+"FJ3543": {
+"tissue": "vein",
+"name": "middle colic vein"
+},
+"FJ3544": {
+"tissue": "artery",
+"name": "splenic artery"
+},
+"FJ3545": {
+"tissue": "gut",
+"name": "pancreaticoduodenal vein"
+},
+"FJ3546": {
+"tissue": "gut",
+"name": "posterior inferior pancreaticoduodenal artery"
+},
+"FJ3553": {
+"tissue": "artery",
+"name": "posterior cecal artery"
+},
+"FJ3557": {
+"tissue": "gut",
+"name": "posterior superior pancreaticoduodenal artery"
+},
+"FJ3558": {
+"tissue": "artery",
+"name": "anterior division of right renal artery"
+},
+"FJ3559": {
+"tissue": "artery",
+"name": "anterior division of right renal artery"
+},
+"FJ3560": {
+"tissue": "artery",
+"name": "anterior division of right renal artery"
+},
+"FJ3561": {
+"tissue": "artery",
+"name": "anterior division of right renal artery"
+},
+"FJ3562": {
+"tissue": "artery",
+"name": "anterior division of right renal artery"
+},
+"FJ3563": {
+"tissue": "artery",
+"name": "anterior division of right renal artery"
+},
+"FJ3564": {
+"tissue": "artery",
+"name": "right common carotid artery"
+},
+"FJ3565": {
+"tissue": "artery",
+"name": "right common iliac artery"
+},
+"FJ3566": {
+"tissue": "vein",
+"name": "right common iliac vein"
+},
+"FJ3567": {
+"tissue": "artery",
+"name": "right external iliac artery"
+},
+"FJ3568": {
+"tissue": "vein",
+"name": "right external iliac vein"
+},
+"FJ3569": {
+"tissue": "artery",
+"name": "right internal iliac artery"
+},
+"FJ3570": {
+"tissue": "vein",
+"name": "right internal iliac vein"
+},
+"FJ3571": {
+"tissue": "vein",
+"name": "right internal iliac vein"
+},
+"FJ3572": {
+"tissue": "vein",
+"name": "right internal iliac vein"
+},
+"FJ3573": {
+"tissue": "artery",
+"name": "posterior division of right renal artery"
+},
+"FJ3574": {
+"tissue": "artery",
+"name": "posterior division of right renal artery"
+},
+"FJ3575": {
+"tissue": "artery",
+"name": "posterior division of right renal artery"
+},
+"FJ3576": {
+"tissue": "artery",
+"name": "trunk of right renal artery"
+},
+"FJ3577": {
+"tissue": "vein",
+"name": "right renal vein"
+},
+"FJ3578": {
+"tissue": "vein",
+"name": "right renal vein"
+},
+"FJ3579": {
+"tissue": "artery",
+"name": "right subclavian artery"
+},
+"FJ3580": {
+"tissue": "gland",
+"name": "right suprarenal vein"
+},
+"FJ3581": {
+"tissue": "bladder",
+"name": "ureteric segment of right renal artery"
+},
+"FJ3582": {
+"tissue": "bladder",
+"name": "ureteric segment of right renal artery"
+},
+"FJ3583": {
+"tissue": "vein",
+"name": "right brachiocephalic vein"
+},
+"FJ3584": {
+"tissue": "gland",
+"name": "right inferior suprarenal artery"
+},
+"FJ3585": {
+"tissue": "vein",
+"name": "right internal jugular vein"
+},
+"FJ3586": {
+"tissue": "gland",
+"name": "right middle suprarenal artery"
+},
+"FJ3587": {
+"tissue": "vein",
+"name": "right subclavian vein"
+},
+"FJ3589": {
+"tissue": "vein",
+"name": "right ascending lumbar vein"
+},
+"FJ3590": {
+"tissue": "artery",
+"name": "right colic artery"
+},
+"FJ3591": {
+"tissue": "vein",
+"name": "right colic vein"
+},
+"FJ3592": {
+"tissue": "gland",
+"name": "right dorsal artery of penis"
+},
+"FJ3593": {
+"tissue": "gland",
+"name": "right dorsal artery of penis"
+},
+"FJ3594": {
+"tissue": "artery",
+"name": "right gastric artery"
+},
+"FJ3595": {
+"tissue": "vein",
+"name": "right gastric vein"
+},
+"FJ3596": {
+"tissue": "artery",
+"name": "right gastro-epiploic artery"
+},
+"FJ3597": {
+"tissue": "vein",
+"name": "right gastroepiploic vein"
+},
+"FJ3603": {
+"tissue": "vein",
+"name": "right iliolumbar vein"
+},
+"FJ3604": {
+"tissue": "artery",
+"name": "right inferior epigastric artery"
+},
+"FJ3605": {
+"tissue": "vein",
+"name": "right inferior epigastric vein"
+},
+"FJ3606": {
+"tissue": "vein",
+"name": "right inferior gluteal vein"
+},
+"FJ3607": {
+"tissue": "vein",
+"name": "right internal iliac vein"
+},
+"FJ3608": {
+"tissue": "vein",
+"name": "right internal iliac vein"
+},
+"FJ3609": {
+"tissue": "vein",
+"name": "right internal iliac vein"
+},
+"FJ3610": {
+"tissue": "vein",
+"name": "right internal pudendal vein"
+},
+"FJ3611": {
+"tissue": "vein",
+"name": "right lateral sacral vein"
+},
+"FJ3612": {
+"tissue": "vein",
+"name": "right obturator vein"
+},
+"FJ3614": {
+"tissue": "artery",
+"name": "right superficial epigastric artery"
+},
+"FJ3615": {
+"tissue": "vein",
+"name": "right superior epigastric vein"
+},
+"FJ3616": {
+"tissue": "vein",
+"name": "right superior gluteal vein"
+},
+"FJ3617": {
+"tissue": "artery",
+"name": "right testicular artery"
+},
+"FJ3618": {
+"tissue": "vein",
+"name": "right testicular vein"
+},
+"FJ3619": {
+"tissue": "artery",
+"name": "right inferior phrenic artery"
+},
+"FJ3620": {
+"tissue": "artery",
+"name": "right inferior phrenic artery"
+},
+"FJ3621": {
+"tissue": "artery",
+"name": "right inferior phrenic artery"
+},
+"FJ3622": {
+"tissue": "artery",
+"name": "right inferior phrenic artery"
+},
+"FJ3623": {
+"tissue": "artery",
+"name": "right inferior phrenic artery"
+},
+"FJ3624": {
+"tissue": "artery",
+"name": "right inferior phrenic artery"
+},
+"FJ3625": {
+"tissue": "artery",
+"name": "right inferior phrenic artery"
+},
+"FJ3626": {
+"tissue": "artery",
+"name": "right inferior phrenic artery"
+},
+"FJ3631": {
+"tissue": "vein",
+"name": "lumbar vein"
+},
+"FJ3632": {
+"tissue": "artery",
+"name": "lumbar artery"
+},
+"FJ3635": {
+"tissue": "vein",
+"name": "lumbar vein"
+},
+"FJ3636": {
+"tissue": "artery",
+"name": "lumbar artery"
+},
+"FJ3637": {
+"tissue": "gland",
+"name": "right superficial dorsal vein of penis"
+},
+"FJ3638": {
+"tissue": "gut",
+"name": "sigmoid artery"
+},
+"FJ3639": {
+"tissue": "gut",
+"name": "sigmoid vein"
+},
+"FJ3640": {
+"tissue": "artery",
+"name": "splenic artery"
+},
+"FJ3641": {
+"tissue": "vein",
+"name": "splenic vein"
+},
+"FJ3644": {
+"tissue": "artery",
+"name": "trunk of superior mesenteric artery"
+},
+"FJ3645": {
+"tissue": "vein",
+"name": "superior vena cava"
+},
+"FJ3646": {
+"tissue": "gut",
+"name": "pancreaticoduodenal vein"
+},
+"FJ3647": {
+"tissue": "vein",
+"name": "superior mesenteric vein"
+},
+"FJ3648": {
+"tissue": "vein",
+"name": "superior phrenic vein"
+},
+"FJ3649": {
+"tissue": "vein",
+"name": "superior phrenic vein"
+},
+"FJ3650": {
+"tissue": "vein",
+"name": "superior phrenic vein"
+},
+"FJ3651": {
+"tissue": "vein",
+"name": "superior phrenic vein"
+},
+"FJ3652": {
+"tissue": "vein",
+"name": "superior phrenic vein"
+},
+"FJ3653": {
+"tissue": "vein",
+"name": "superior phrenic vein"
+},
+"FJ3654": {
+"tissue": "vein",
+"name": "superior phrenic vein"
+},
+"FJ3655": {
+"tissue": "gut",
+"name": "pancreaticoduodenal vein"
+},
+"FJ3656": {
+"tissue": "artery",
+"name": "superior rectal artery"
+},
+"FJ3657": {
+"tissue": "vein",
+"name": "superior rectal vein"
+},
+"FJ3658": {
+"tissue": "vein",
+"name": "ascending lumbar vein"
+},
+"FJ3659": {
+"tissue": "vein",
+"name": "inferior vena cava"
+}
+}

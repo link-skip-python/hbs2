@@ -3,3 +3,10 @@ build/
 native/bin/*.pdb
 native/obj/
 *.tmp
+RawAssets/
+override.cfg
+native/godot-cpp/
+native/.sconsign.dblite
+*.obj
+*.obj.import
+__pycache__/

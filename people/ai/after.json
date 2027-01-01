@@ -1,0 +1,108 @@
+{
+ "_comment": "Once it is quiet: grief, going back to look, laying flowers, telling others, calling home, being shaken.",
+ "families": [
+
+  {"id": "mourn", "exec": "mourn", "modes": ["after", "danger"], "w": 1.2,
+   "s": [["grief", "rise", 0.1, 0.6, 0.05], ["threat_near", "fall", 0.5, 0.9, 0.1]],
+   "t": {"kind": 0.5, "loyal": 0.8, "stoic": -0.4},
+   "fixed": {"dur": [9, 22], "then": "next", "gait": "walk_sad", "near": 1.0},
+   "axes": [
+    ["who", {
+     "mate": {"w": 3.0, "s": [["mate_dead", "is"]], "set": {"target": "mate_body", "look": "other"}},
+     "stranger": {"w": 0.5, "s": [["body_near", "rise", 0.1, 0.6]], "t": {"kind": 0.8}, "set": {"target": "body", "look": "other"}},
+     "memorial": {"w": 1.2, "s": [["memorial_near", "is"]], "set": {"target": "memorial", "look": "scene"}},
+     "scene": {"w": 0.6, "s": [["scene_known", "is"], ["quiet", "rise", 0.4, 1.0]], "set": {"target": "scene", "near": "close", "look": "scene"}}
+    }],
+    ["clip", {
+     "kneel": {"w": 1.0, "set": {"clip": "kneel"}},
+     "cry": {"w": 1.0, "set": {"clip": "cry"}},
+     "sob": {"w": 0.8, "t": {"calm": -0.6}, "set": {"clip": "cry_b"}},
+     "sad": {"w": 0.8, "set": {"clip": "sad"}},
+     "stand": {"w": 0.5, "t": {"stoic": 0.7}, "set": {"clip": "stand"}},
+     "rage": {"w": 0.4, "s": [["anger", "rise", 0.2, 0.7]], "set": {"clip": "upset"}}
+    }],
+    ["voice", {
+     "mourning": {"w": 1.0, "set": {"voice": "mourning"}},
+     "sad": {"w": 0.7, "set": {"voice": "sad"}},
+     "visit": {"w": 0.8, "s": [["memorial_near", "is", 0.2]], "set": {"voice": "visit"}},
+     "after": {"w": 0.5, "set": {"voice": "after"}},
+     "silent": {"w": 0.6, "set": {"voice": ""}}
+    }]
+   ]},
+
+  {"id": "return", "exec": "approach", "modes": ["after"], "w": 0.8,
+   "s": [["scene_known", "is"], ["quiet", "rise", 0.35, 1.0], ["fear", "fall", 0.3, 0.7]],
+   "t": {"nosy": 0.8, "kind": 0.3},
+   "fixed": {"dur": [10, 30], "then": "stroll", "look": "scene"},
+   "axes": [
+    ["gait", {
+     "sad": {"w": 1.0, "s": [["shaken", "rise", 0.1, 0.5, 0.3]], "set": {"gait": "walk_sad"}},
+     "careful": {"w": 0.8, "set": {"gait": "walk_careful"}},
+     "plain": {"w": 0.6, "t": {"brave": 0.5}, "set": {"gait": "walk"}}
+    }],
+    ["to", {
+     "scene": {"w": 1.0, "set": {"target": "scene", "near": "mid"}},
+     "memorial": {"w": 1.0, "s": [["memorial_near", "is"]], "set": {"target": "memorial", "near": 1.2}},
+     "where_heard": {"w": 0.5, "set": {"target": "sound", "near": "far"}}
+    }],
+    ["clip", {
+     "look": {"w": 1.0, "set": {"clip": "look"}},
+     "stand": {"w": 0.8, "set": {"clip": "stand"}},
+     "film": {"w": 0.5, "t": {"phone": 0.8, "nosy": 0.5}, "set": {"clip": "film"}},
+     "cry": {"w": 0.5, "s": [["shaken", "rise", 0.2, 0.6]], "set": {"clip": "cry"}},
+     "lay_flowers": {"w": 0.8, "t": {"kind": 0.8}, "set": {"clip": "plant"}},
+     "kneel": {"w": 0.5, "set": {"clip": "kneel"}},
+     "tell_others": {"w": 0.6, "t": {"social": 0.8}, "set": {"clip": "explain"}},
+     "rant": {"w": 0.3, "t": {"temper": 0.8}, "set": {"clip": "argue"}},
+     "smoke": {"w": 0.5, "s": [["smoker", "is"]], "set": {"clip": "smoke"}}
+    }],
+    ["voice", {
+     "after": {"w": 1.0, "set": {"voice": "after"}},
+     "crowd": {"w": 0.7, "set": {"voice": "crowd"}},
+     "shaken": {"w": 0.7, "s": [["shaken", "rise", 0.1, 0.5]], "set": {"voice": "shaken"}},
+     "visit": {"w": 0.8, "set": {"voice": "visit"}},
+     "silent": {"w": 0.7, "set": {"voice": ""}}
+    }]
+   ],
+   "rules": [
+    {"if": {"clip": ["lay_flowers"]}, "only": {"to": ["memorial", "scene"]}},
+    {"if": {"voice": ["visit"]}, "only": {"to": ["memorial"]}}
+   ]},
+
+  {"id": "shaken", "exec": "act", "modes": ["after"], "w": 0.9,
+   "s": [["shaken", "rise", 0.1, 0.6], ["fear", "fall", 0.5, 0.9]],
+   "t": {"calm": -0.5, "stoic": -0.6},
+   "fixed": {"dur": [6, 16], "then": "stroll"},
+   "axes": [
+    ["clip", {
+     "cry": {"w": 1.0, "set": {"clip": "cry"}},
+     "sob": {"w": 0.6, "s": [["grief", "rise", 0.1, 0.5, 0.3]], "set": {"clip": "cry_b"}},
+     "sad": {"w": 1.0, "set": {"clip": "sad"}},
+     "stand": {"w": 0.7, "set": {"clip": "stand"}},
+     "look": {"w": 0.8, "set": {"clip": "look"}},
+     "nervous_smoke": {"w": 1.0, "s": [["smoker", "is"]], "set": {"clip": "smoke"}},
+     "steady_drink": {"w": 0.6, "t": {"drinker": 0.9}, "set": {"clip": "chug"}},
+     "water": {"w": 0.5, "set": {"clip": "water"}},
+     "call_home": {"w": 0.9, "t": {"social": 0.6, "loyal": 0.4}, "set": {"clip": "dial"}},
+     "text_home": {"w": 0.8, "t": {"phone": 0.7}, "set": {"clip": "phone_b"}},
+     "tremble": {"w": 0.6, "s": [["shock", "rise", 0.1, 0.5, 0.3]], "set": {"clip": "cold"}},
+     "upset": {"w": 0.4, "s": [["anger", "rise", 0.1, 0.5, 0.2]], "set": {"clip": "upset"}}
+    }],
+    ["voice", {
+     "shaken": {"w": 1.0, "set": {"voice": "shaken"}},
+     "sad": {"w": 0.7, "set": {"voice": "sad"}},
+     "call": {"w": 0.8, "set": {"voice": "call"}},
+     "silent": {"w": 0.8, "set": {"voice": ""}}
+    }],
+    ["look", {
+     "around": {"w": 1.0, "set": {"look": "around"}},
+     "ground": {"w": 0.7, "set": {"look": "ground"}},
+     "scene": {"w": 0.6, "s": [["scene_known", "is"]], "set": {"look": "scene"}}
+    }]
+   ],
+   "rules": [
+    {"if": {"voice": ["call"]}, "only": {"clip": ["call_home"]}},
+    {"if": {"clip": ["call_home"]}, "only": {"voice": ["call", "shaken", "silent"]}}
+   ]}
+ ]
+}

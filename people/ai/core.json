@@ -1,0 +1,556 @@
+{
+ "_comment": "Crowd AI behaviour tables (native/src/ai_library.cpp). Every valid combination of a family's axis values is one behaviour; combinations that look and sound the same as another are counted once. Inputs, traits, modes and targets: native/src/ai_defs.h. Executors: people/brain.gd. Count them: godot --headless --path . --script tools/count_behaviours.gd",
+ "near": {"close": 3.0, "mid": 8.0, "far": 16.0, "couple": 0.55, "friends": 0.9, "family": 0.7, "cowork": 1.4},
+ "archetypes": [
+  {"name": "timid", "t": {"brave": 0.1, "calm": 0.3}, "fam": {"flee": 1.3, "hide": 1.6, "freeze": 1.5, "submit": 1.4, "fight": 0.2, "film": 0.5, "confront": 0.3, "throw": 0.3}},
+  {"name": "tough", "t": {"brave": 0.9, "temper": 0.8}, "fam": {"fight": 2.5, "confront": 2.0, "throw": 1.8, "flee": 0.8, "hide": 0.6, "submit": 0.5, "group": 1.5}},
+  {"name": "gawker", "t": {"nosy": 0.9}, "fam": {"film": 2.6, "gawk": 2.2, "hover": 1.8, "return": 1.6}},
+  {"name": "carer", "t": {"kind": 0.9, "calm": 0.7}, "fam": {"help": 2.6, "call": 1.8, "warn": 1.6, "mourn": 1.3, "hover": 0.5}},
+  {"name": "hothead", "t": {"temper": 0.95}, "fam": {"confront": 2.4, "throw": 2.0, "fight": 1.5, "recognise": 1.5}},
+  {"name": "follower", "t": {"social": 0.8, "calm": 0.2}, "fam": {"group": 2.2, "flee": 1.2, "warn": 0.6}},
+  {"name": "loner", "t": {"social": 0.1}, "fam": {"group": 0.4, "hide": 1.4, "warn": 0.4, "help": 0.6}},
+  {"name": "organiser", "t": {"social": 0.9, "calm": 0.8, "brave": 0.7}, "fam": {"warn": 2.5, "group": 1.8, "call": 1.6, "police": 1.8, "help": 1.4}},
+  {"name": "stoic", "t": {"stoic": 0.95, "calm": 0.8}, "fam": {"call": 1.8, "freeze": 0.4, "submit": 0.7, "shaken": 0.6, "help": 1.3}},
+  {"name": "fragile", "t": {"calm": 0.1, "stoic": 0.1}, "fam": {"freeze": 2.0, "lie": 2.0, "shaken": 1.8, "mourn": 1.4, "submit": 1.3}},
+  {"name": "drinker", "t": {"drinker": 0.9}, "fam": {"confront": 1.4, "everyday": 1.1, "gawk": 1.3}},
+  {"name": "phone addict", "t": {"phone": 0.9, "nosy": 0.6}, "fam": {"film": 2.4, "call": 1.4, "hover": 1.4}},
+  {"name": "loyal", "t": {"loyal": 0.9, "kind": 0.6}, "fam": {"help": 1.8, "group": 1.6, "mourn": 1.8}},
+  {"name": "plain", "t": {}, "fam": {}}
+ ],
+ "families": [
+
+  {"id": "unsure", "exec": "act", "modes": ["alert"], "w": 1.0,
+   "s": [["heard", "rise", 0.0, 0.6, 0.3], ["fear", "fall", 0.4, 0.8]],
+   "t": {"calm": 0.3},
+   "fixed": {"dur": [3, 7]},
+   "axes": [
+    ["clip", {
+     "look": {"set": {"clip": "look"}},
+     "stand": {"w": 0.7, "set": {"clip": "stand"}},
+     "search": {"w": 0.5, "t": {"nosy": 0.6}, "set": {"clip": "search"}},
+     "wait": {"w": 0.5, "t": {"calm": 0.5}, "set": {"clip": "wait"}},
+     "inspect": {"w": 0.3, "t": {"nosy": 0.7}, "set": {"clip": "inspect"}},
+     "torch": {"w": 0.8, "s": [["night", "is"]], "set": {"clip": "torch"}},
+     "scared": {"w": 0.4, "t": {"brave": -0.6}, "set": {"clip": "scared"}}
+    }],
+    ["look", {
+     "sound": {"set": {"look": "sound"}},
+     "threat": {"w": 0.6, "s": [["threat_seen", "is"]], "set": {"look": "threat"}},
+     "around": {"w": 0.7, "set": {"look": "around"}}
+    }],
+    ["voice", {
+     "gawk": {"w": 0.6, "set": {"voice": "gawk"}},
+     "silent": {"w": 1.0, "set": {"voice": ""}},
+     "silent_gun": {"w": 0.4, "s": [["shots", "band", 0.15, 0.25]], "set": {"voice": "silent_gun"}},
+     "copy": {"w": 0.5, "s": [["crowd_fleeing", "rise", 0.05, 0.3]], "set": {"voice": "copy"}}
+    }],
+    ["then", {
+     "carry_on": {"w": 1.0, "s": [["shots", "fall", 0.1, 0.3, 0.2]], "set": {"then": "stroll"}},
+     "think_again": {"w": 0.8, "set": {"then": "next"}}
+    }]
+   ]},
+
+  {"id": "flee", "exec": "flee", "modes": ["danger"], "w": 1.6,
+   "s": [["fear", "rise", 0.2, 0.9, 0.15], ["mobile", "rise", 0.4, 0.9]],
+   "t": {"brave": -0.5},
+   "fixed": {"dur": [9, 16], "then": "next"},
+   "axes": [
+    ["target", {
+     "away": {"w": 1.0, "set": {"target": "away"}},
+     "exit": {"w": 0.8, "s": [["exit_near", "is", 0.2], ["threat_near", "rise", 0.0, 0.6, 0.4]], "t": {"calm": 0.5}, "set": {"target": "exit"}},
+     "home": {"w": 0.6, "s": [["has_home", "is"]], "t": {"homebody": 0.8}, "set": {"target": "home"}},
+     "mate": {"w": 0.9, "s": [["mate_near", "is"]], "t": {"loyal": 0.6}, "set": {"target": "mate"}},
+     "group": {"w": 0.8, "s": [["in_group", "is"], ["leader", "not"]], "set": {"target": "group"}},
+     "police": {"w": 0.7, "s": [["police", "is"]], "t": {"calm": 0.4}, "set": {"target": "police"}},
+     "crowd": {"w": 0.8, "s": [["crowd_fleeing", "rise", 0.1, 0.6]], "t": {"social": 0.5, "calm": -0.4}, "set": {"target": "crowd"}},
+     "wall": {"w": 0.5, "s": [["cover_near", "is"]], "t": {"calm": 0.4}, "set": {"target": "along_wall"}},
+     "zigzag": {"w": 0.35, "s": [["aimed", "rise", 0.0, 0.6, 0.15]], "t": {"calm": 0.5}, "set": {"target": "zigzag"}}
+    }],
+    ["gait", {
+     "run": {"w": 1.0, "s": [["panic", "rise", 0.0, 0.5, 0.4]], "set": {"gait": "run"}},
+     "scared": {"w": 0.35, "s": [["fear", "band", 0.3, 0.75, 0.2]], "set": {"gait": "scared"}},
+     "creep": {"w": 0.3, "s": [["threat_seen", "not", 0.3]], "t": {"calm": 0.8}, "set": {"gait": "creep"}},
+     "brisk": {"w": 0.3, "s": [["threat_near", "fall", 0.2, 0.6]], "t": {"calm": 0.5}, "set": {"gait": "walk_quick"}},
+     "careful": {"w": 0.2, "s": [["threat_near", "fall", 0.3, 0.7]], "t": {"calm": 0.6, "brave": 0.3}, "set": {"gait": "walk_careful"}}
+    }],
+    ["look", {
+     "ahead": {"w": 1.0, "set": {"look": "ahead"}},
+     "back": {"w": 0.6, "t": {"nosy": 0.5}, "set": {"look": "back"}}
+    }],
+    ["voice", {
+     "scream": {"w": 0.8, "s": [["panic", "rise", 0.2, 0.9, 0.1]], "set": {"voice": "scream"}},
+     "panic": {"w": 1.0, "set": {"voice": "panic"}},
+     "mate": {"w": 0.9, "s": [["mate_near", "is"]], "set": {"voice": "mate_run"}},
+     "warn": {"w": 0.5, "t": {"social": 0.8, "kind": 0.4}, "set": {"voice": "warn"}},
+     "gun": {"w": 0.4, "s": [["gun_seen", "is"]], "set": {"voice": "gun"}},
+     "silent": {"w": 0.5, "t": {"calm": 0.7}, "set": {"voice": ""}}
+    }]
+   ],
+   "rules": [{"if": {"gait": ["creep", "careful"]}, "only": {"voice": ["silent", "panic"]}}]},
+
+  {"id": "hide", "exec": "hide", "modes": ["danger"], "w": 0.8,
+   "s": [["fear", "rise", 0.3, 0.9, 0.2], ["mobile", "rise", 0.3, 0.8]],
+   "t": {"brave": -0.6, "calm": 0.3},
+   "fixed": {"dur": [14, 30], "then": "next"},
+   "axes": [
+    ["spot", {
+     "cover": {"w": 1.0, "s": [["cover_near", "is", 0.3]], "set": {"target": "cover"}},
+     "car": {"w": 0.8, "s": [["car_near", "is"]], "set": {"target": "cover_car"}},
+     "corner": {"w": 0.6, "s": [["cover_near", "is", 0.2]], "set": {"target": "corner"}},
+     "home": {"w": 0.9, "s": [["has_home", "is"]], "t": {"homebody": 0.6}, "set": {"target": "home"}},
+     "lawn": {"w": 0.4, "s": [["lawn_near", "is"]], "set": {"target": "lawn"}},
+     "here": {"w": 0.35, "s": [["threat_near", "fall", 0.2, 0.7, 0.2]], "set": {"target": "here"}}
+    }],
+    ["pose", {
+     "cower": {"w": 1.0, "set": {"clip": "cower"}},
+     "kneel": {"w": 0.6, "set": {"clip": "kneel"}},
+     "peek": {"w": 0.5, "t": {"nosy": 0.6}, "set": {"clip": "look"}},
+     "freeze": {"w": 0.4, "t": {"calm": -0.5}, "set": {"clip": "freeze"}},
+     "cry": {"w": 0.4, "s": [["grief", "rise", 0.0, 0.5, 0.3]], "t": {"calm": -0.6}, "set": {"clip": "cry"}}
+    }],
+    ["voice", {
+     "whisper": {"w": 0.8, "set": {"voice": "hiding"}},
+     "silent": {"w": 1.0, "t": {"calm": 0.5}, "set": {"voice": ""}},
+     "pray": {"w": 0.3, "t": {"brave": -0.4}, "set": {"voice": "pray"}},
+     "text": {"w": 0.6, "t": {"phone": 0.7, "social": 0.3}, "set": {"voice": "#text"}}
+    }],
+    ["gait", {
+     "run": {"w": 1.0, "set": {"gait": "run"}},
+     "creep": {"w": 0.5, "s": [["threat_near", "fall", 0.3, 0.8, 0.2]], "t": {"calm": 0.7}, "set": {"gait": "creep"}}
+    }]
+   ],
+   "rules": [{"if": {"spot": ["here"]}, "only": {"gait": ["run"]}}]},
+
+  {"id": "freeze", "exec": "act", "modes": ["danger", "alert"], "w": 0.5,
+   "s": [["fear", "rise", 0.5, 1.0], ["threat_near", "rise", 0.1, 0.8, 0.3]],
+   "t": {"brave": -0.7, "calm": -0.6, "stoic": -0.5},
+   "fixed": {"dur": [2, 6], "then": "next"},
+   "axes": [
+    ["clip", {
+     "freeze": {"w": 1.0, "set": {"clip": "freeze"}},
+     "scared": {"w": 1.0, "set": {"clip": "scared"}},
+     "flinch": {"w": 0.5, "s": [["heard", "rise", 0.5, 1.0]], "set": {"clip": "flinch", "dur": [1, 2]}},
+     "tremble": {"w": 0.5, "set": {"clip": "cold"}},
+     "stare": {"w": 0.6, "t": {"stoic": 0.3}, "set": {"clip": "stand"}},
+     "look": {"w": 0.6, "set": {"clip": "look"}},
+     "sob": {"w": 0.4, "s": [["shock", "rise", 0.2, 0.7, 0.2]], "set": {"clip": "cry"}},
+     "sob_hard": {"w": 0.3, "s": [["grief", "rise", 0.1, 0.6, 0.1]], "set": {"clip": "cry_b"}},
+     "knees": {"w": 0.4, "s": [["shock", "rise", 0.3, 0.8, 0.1]], "set": {"clip": "kneel"}}
+    }],
+    ["look", {
+     "threat": {"w": 1.0, "set": {"look": "threat"}},
+     "body": {"w": 1.0, "s": [["body_near", "rise", 0.1, 0.6]], "set": {"look": "body"}},
+     "ground": {"w": 0.5, "s": [["shock", "rise", 0.2, 0.6, 0.2]], "set": {"look": "ground"}},
+     "around": {"w": 0.6, "set": {"look": "around"}}
+    }],
+    ["voice", {
+     "rigid": {"w": 0.6, "s": [["threat_near", "rise", 0.6, 0.9]], "set": {"voice": "rigid"}},
+     "gun": {"w": 0.6, "s": [["gun_seen", "is"]], "set": {"voice": "gun"}},
+     "panic": {"w": 0.7, "set": {"voice": "panic"}},
+     "silent": {"w": 1.0, "set": {"voice": ""}},
+     "shock": {"w": 0.5, "s": [["fresh_death", "rise", 0.2, 0.8]], "set": {"voice": "shock"}}
+    }]
+   ]},
+
+  {"id": "submit", "exec": "plead", "modes": ["danger"], "w": 0.9,
+   "s": [["threat_near", "rise", 0.75, 0.95], ["fear", "rise", 0.5, 1.0], ["aimed", "rise", 0.0, 0.5, 0.3]],
+   "t": {"brave": -0.8},
+   "fixed": {"dur": [5, 9], "then": "next", "look": "threat"},
+   "axes": [
+    ["clip", {
+     "hands_up": {"w": 1.4, "set": {"clip": "hands_up", "exec": "beg"}},
+     "kneel": {"w": 0.8, "set": {"clip": "kneel"}},
+     "offer_money": {"w": 0.4, "t": {"calm": 0.5}, "set": {"clip": "buy"}},
+     "sob": {"w": 0.5, "t": {"calm": -0.6}, "set": {"clip": "cry"}},
+     "explain": {"w": 0.5, "t": {"calm": 0.6, "social": 0.4}, "set": {"clip": "explain"}},
+     "shake": {"w": 0.6, "set": {"clip": "scared"}},
+     "cower": {"w": 0.7, "set": {"clip": "cower"}}
+    }],
+    ["look", {
+     "threat": {"w": 1.0, "set": {"look": "threat"}},
+     "ground": {"w": 0.6, "t": {"brave": -0.5}, "set": {"look": "ground"}}
+    }],
+    ["voice", {
+     "beg": {"w": 1.4, "set": {"voice": "beg"}},
+     "pray": {"w": 0.3, "set": {"voice": "pray"}},
+     "silent": {"w": 0.5, "set": {"voice": ""}},
+     "sad": {"w": 0.3, "set": {"voice": "sad"}}
+    }]
+   ]},
+
+  {"id": "lie", "exec": "lie", "modes": ["danger"], "w": 0.35,
+   "s": [["fear", "rise", 0.6, 1.0], ["threat_near", "rise", 0.3, 0.8, 0.2]],
+   "t": {"brave": -0.6, "calm": 0.2},
+   "fixed": {"dur": [12, 25], "then": "next"},
+   "axes": [
+    ["how", {
+     "faint": {"w": 0.5, "s": [["shock", "rise", 0.3, 0.9, 0.1]], "t": {"stoic": -0.8}, "set": {"clip": "faint"}},
+     "play_dead": {"w": 1.0, "t": {"calm": 0.6}, "set": {"clip": "pretend"}},
+     "among_bodies": {"w": 1.2, "s": [["body_near", "rise", 0.2, 0.8]], "set": {"clip": "pretend", "target": "body"}},
+     "drop": {"w": 0.6, "s": [["shots", "rise", 0.2, 0.6]], "set": {"clip": "drop"}}
+    }],
+    ["after", {
+     "run": {"w": 1.0, "set": {"then": "up_run"}},
+     "sneak": {"w": 0.8, "t": {"calm": 0.7}, "set": {"then": "up_creep"}},
+     "brisk": {"w": 0.5, "set": {"then": "up_walk_quick"}}
+    }]
+   ]},
+
+  {"id": "fight", "exec": "fight", "modes": ["danger"], "w": 0.45,
+   "s": [["solo", "is"], ["threat_near", "rise", 0.55, 0.9], ["aimed", "fall", 0.1, 0.5, 0.1], ["anger", "rise", 0.0, 0.6, 0.4]],
+   "t": {"brave": 1.0, "temper": 0.9},
+   "fixed": {"dur": [12, 22], "then": "next", "look": "threat", "target": "threat"},
+   "axes": [
+    ["blow", {
+     "punch": {"w": 1.0, "set": {"clip": "punch"}},
+     "kick": {"w": 0.7, "set": {"clip": "kick"}}
+    }],
+    ["first", {
+     "straight_in": {"w": 1.0, "set": {"then": "next"}},
+     "threaten": {"w": 0.6, "t": {"temper": 0.6}, "set": {"then": "threaten"}},
+     "square_up": {"w": 0.5, "set": {"then": "ready"}}
+    }],
+    ["approach", {
+     "charge": {"w": 1.0, "set": {"gait": "run"}},
+     "swagger": {"w": 0.4, "t": {"temper": 0.6}, "set": {"gait": "walk_macho"}},
+     "stride": {"w": 0.4, "set": {"gait": "walk_stern"}},
+     "from_behind": {"w": 0.6, "s": [["threat_seen", "is"]], "t": {"calm": 0.6}, "set": {"gait": "sneak"}}
+    }],
+    ["voice", {
+     "fight": {"w": 1.0, "set": {"voice": "fight"}},
+     "shout": {"w": 0.7, "set": {"voice": "shout_at"}},
+     "silent": {"w": 0.4, "t": {"calm": 0.6}, "set": {"voice": ""}}
+    }],
+    ["with", {
+     "alone": {"w": 1.0, "set": {"look": "threat"}},
+     "mob": {"w": 0.8, "s": [["in_group", "is"]], "t": {"social": 0.5}, "set": {"look": "mob"}}
+    }]
+   ],
+   "rules": [{"if": {"approach": ["from_behind"]}, "only": {"voice": ["silent"]}}]},
+
+  {"id": "throw", "exec": "throw", "modes": ["danger"], "w": 0.4,
+   "s": [["solo", "is"], ["threat_near", "band", 0.55, 0.92], ["aimed", "fall", 0.2, 0.6, 0.1]],
+   "t": {"temper": 0.9, "brave": 0.6},
+   "fixed": {"dur": [6, 14], "then": "next", "clip": "throw", "look": "threat"},
+   "axes": [
+    ["from", {
+     "open": {"w": 1.0, "set": {"target": "here"}},
+     "cover": {"w": 0.7, "s": [["cover_near", "is"]], "t": {"calm": 0.5}, "set": {"target": "cover"}}
+    }],
+    ["gait", {
+     "run": {"w": 1.0, "set": {"gait": "run"}},
+     "walk": {"w": 0.4, "set": {"gait": "walk_stern"}}
+    }],
+    ["voice", {
+     "throw": {"w": 1.0, "set": {"voice": "throw"}},
+     "shout": {"w": 0.7, "set": {"voice": "shout_at"}},
+     "silent": {"w": 0.3, "set": {"voice": ""}}
+    }]
+   ]},
+
+  {"id": "confront", "exec": "act", "modes": ["danger", "alert"], "w": 0.45,
+   "s": [["threat_known", "is"], ["anger", "rise", 0.0, 0.6, 0.3], ["aimed", "fall", 0.1, 0.4, 0.05]],
+   "t": {"temper": 1.0, "brave": 0.7},
+   "fixed": {"dur": [2.5, 5], "then": "next", "look": "threat"},
+   "axes": [
+    ["clip", {
+     "point": {"w": 1.0, "set": {"clip": "point"}},
+     "argue": {"w": 0.8, "set": {"clip": "argue"}},
+     "threaten": {"w": 0.8, "t": {"temper": 0.6}, "set": {"clip": "threaten"}},
+     "quarrel": {"w": 0.6, "set": {"clip": "quarrel"}},
+     "upset": {"w": 0.6, "set": {"clip": "upset"}},
+     "lecture": {"w": 0.4, "t": {"calm": 0.6}, "set": {"clip": "explain"}}
+    }],
+    ["voice", {
+     "shout": {"w": 1.0, "set": {"voice": "shout_at"}},
+     "bloody": {"w": 0.8, "s": [["bloody_player", "rise", 0.1, 0.5]], "set": {"voice": "bloody_you"}},
+     "warn": {"w": 0.5, "set": {"voice": "warn"}},
+     "upset": {"w": 0.5, "set": {"voice": "upset"}}
+    }],
+    ["near", {
+     "in_face": {"w": 0.6, "s": [["threat_near", "rise", 0.7, 0.95]], "set": {"target": "threat", "near": "close", "gait": "walk_stern"}},
+     "from_afar": {"w": 1.0, "set": {"target": "here"}}
+    }]
+   ]},
+
+  {"id": "warn", "exec": "warn", "modes": ["danger", "alert"], "w": 0.5,
+   "s": [["fear", "rise", 0.3, 0.8], ["alone", "not", 0.1], ["threat_near", "fall", 0.5, 0.9, 0.2]],
+   "t": {"social": 0.9, "kind": 0.6, "calm": 0.4},
+   "fixed": {"dur": [2, 4], "look": "around"},
+   "axes": [
+    ["clip", {
+     "point": {"w": 1.0, "set": {"clip": "point"}},
+     "wave_arms": {"w": 0.8, "set": {"clip": "traffic"}},
+     "explain": {"w": 0.5, "set": {"clip": "explain"}},
+     "wave": {"w": 0.4, "set": {"clip": "wave"}}
+    }],
+    ["voice", {
+     "warn": {"w": 1.0, "set": {"voice": "warn"}},
+     "panic": {"w": 0.6, "set": {"voice": "panic"}},
+     "copy": {"w": 0.4, "set": {"voice": "copy"}}
+    }],
+    ["then", {
+     "run": {"w": 1.0, "set": {"then": "flee"}},
+     "hide": {"w": 0.5, "set": {"then": "next"}},
+     "keep_warning": {"w": 0.3, "t": {"brave": 0.8}, "set": {"then": "stay"}}
+    }]
+   ]},
+
+  {"id": "call", "exec": "call", "modes": ["danger", "alert", "after"], "w": 0.5,
+   "s": [["threat_known", "is", 0.3], ["threat_near", "fall", 0.4, 0.8, 0.1], ["random", "rise", 0.0, 0.3, 0.5]],
+   "t": {"calm": 0.8, "social": 0.3, "phone": 0.4},
+   "fixed": {"dur": [6, 9], "then": "next"},
+   "axes": [
+    ["clip", {
+     "dial": {"w": 1.0, "set": {"clip": "dial"}},
+     "phone": {"w": 0.8, "set": {"clip": "phone"}},
+     "text": {"w": 0.4, "t": {"phone": 0.6}, "set": {"clip": "phone_b"}}
+    }],
+    ["place", {
+     "here": {"w": 0.8, "s": [["threat_near", "fall", 0.3, 0.7]], "set": {"target": "here"}},
+     "cover": {"w": 1.0, "s": [["cover_near", "is", 0.2]], "set": {"target": "cover", "gait": "run"}},
+     "away": {"w": 0.8, "set": {"target": "away", "gait": "run"}},
+     "home": {"w": 0.6, "s": [["has_home", "is"]], "set": {"target": "home", "gait": "run"}}
+    }],
+    ["look", {
+     "threat": {"w": 0.8, "s": [["threat_seen", "is", 0.2]], "set": {"look": "threat"}},
+     "around": {"w": 1.0, "set": {"look": "around"}},
+     "scene": {"w": 0.7, "s": [["scene_known", "is"]], "set": {"look": "scene"}}
+    }],
+    ["voice", {
+     "police": {"w": 1.0, "set": {"voice": "police_call"}},
+     "whisper": {"w": 0.5, "s": [["threat_near", "rise", 0.4, 0.8, 0.2]], "set": {"voice": "hiding"}}
+    }]
+   ]},
+
+  {"id": "film", "exec": "film", "modes": ["danger", "alert", "after"], "w": 0.55,
+   "s": [["threat_known", "is", 0.2], ["threat_near", "fall", 0.6, 0.9], ["fear", "fall", 0.6, 1.0, 0.1]],
+   "t": {"nosy": 1.0, "phone": 0.8, "brave": 0.3},
+   "fixed": {"dur": [8, 20], "then": "next"},
+   "axes": [
+    ["clip", {
+     "film": {"w": 1.0, "set": {"clip": "film"}},
+     "hold_up": {"w": 0.6, "set": {"clip": "phone"}},
+     "point_and_film": {"w": 0.4, "set": {"clip": "point"}}
+    }],
+    ["spot", {
+     "far": {"w": 1.0, "set": {"target": "scene", "near": "far", "gait": "walk_quick"}},
+     "mid": {"w": 0.6, "t": {"brave": 0.5}, "set": {"target": "scene", "near": "mid", "gait": "walk_careful"}},
+     "cover": {"w": 0.7, "s": [["cover_near", "is"]], "set": {"target": "cover", "gait": "run"}},
+     "with_people": {"w": 0.6, "s": [["alone", "not"]], "t": {"social": 0.5}, "set": {"target": "people", "near": "friends", "gait": "walk"}},
+     "here": {"w": 0.8, "set": {"target": "here"}}
+    }],
+    ["look", {
+     "threat": {"w": 1.0, "s": [["threat_seen", "is", 0.3]], "set": {"look": "threat"}},
+     "scene": {"w": 0.8, "s": [["scene_known", "is", 0.3]], "set": {"look": "scene"}}
+    }],
+    ["voice", {
+     "film": {"w": 1.0, "set": {"voice": "film"}},
+     "gawk": {"w": 0.7, "set": {"voice": "gawk"}},
+     "crowd": {"w": 0.5, "s": [["alone", "not"]], "set": {"voice": "crowd"}},
+     "silent": {"w": 0.6, "set": {"voice": ""}},
+     "selfie": {"w": 0.15, "t": {"kind": -0.9, "lively": 0.5}, "set": {"voice": "selfie"}}
+    }]
+   ]},
+
+  {"id": "gawk", "exec": "approach", "modes": ["alert", "after"], "w": 0.8,
+   "s": [["curiosity", "rise", 0.1, 0.7, 0.1], ["fear", "fall", 0.4, 0.9]],
+   "t": {"nosy": 1.0, "brave": 0.4},
+   "fixed": {"dur": [5, 14], "then": "next", "near": "close"},
+   "axes": [
+    ["what", {
+     "sound": {"w": 1.0, "s": [["heard", "rise", 0.1, 0.5, 0.1]], "set": {"target": "sound", "near": "mid", "look": "sound"}},
+     "body": {"w": 1.4, "s": [["bodies", "rise", 0.0, 0.3]], "set": {"target": "body", "look": "body"}},
+     "blood": {"w": 0.7, "s": [["scene_known", "is"]], "set": {"target": "scene", "look": "ground"}},
+     "police": {"w": 0.8, "s": [["police", "is"]], "set": {"target": "police", "near": "mid", "look": "other"}},
+     "crowd": {"w": 0.6, "s": [["alone", "not"]], "set": {"target": "people", "near": "friends", "look": "scene"}}
+    }],
+    ["clip", {
+     "look": {"w": 1.0, "set": {"clip": "look"}},
+     "stand": {"w": 0.7, "set": {"clip": "stand"}},
+     "search": {"w": 0.5, "set": {"clip": "search"}},
+     "torch": {"w": 0.9, "s": [["night", "is"]], "set": {"clip": "torch"}},
+     "wait": {"w": 0.5, "set": {"clip": "wait"}},
+     "inspect": {"w": 0.8, "set": {"clip": "inspect"}},
+     "poke": {"w": 0.4, "t": {"kind": -0.6}, "set": {"clip": "poke"}},
+     "kneel": {"w": 0.6, "t": {"kind": 0.5}, "set": {"clip": "kneel"}},
+     "cry": {"w": 0.4, "s": [["shock", "rise", 0.1, 0.5, 0.2]], "set": {"clip": "cry"}},
+     "sad": {"w": 0.5, "set": {"clip": "sad"}},
+     "point": {"w": 0.4, "set": {"clip": "point"}},
+     "tell": {"w": 0.4, "t": {"social": 0.6}, "set": {"clip": "explain"}}
+    }],
+    ["gait", {
+     "careful": {"w": 1.0, "set": {"gait": "walk_careful"}},
+     "sneak": {"w": 0.4, "t": {"brave": -0.4}, "set": {"gait": "sneak"}},
+     "casual": {"w": 0.6, "t": {"brave": 0.5}, "set": {"gait": "walk"}},
+     "searching": {"w": 0.6, "set": {"gait": "search_walk"}},
+     "hurry": {"w": 0.5, "set": {"gait": "walk_quick"}}
+    }],
+    ["voice", {
+     "gawk": {"w": 1.0, "set": {"voice": "gawk"}},
+     "crowd": {"w": 0.6, "set": {"voice": "crowd"}},
+     "silent": {"w": 0.8, "set": {"voice": ""}},
+     "body": {"w": 1.2, "set": {"voice": "body"}},
+     "blood": {"w": 1.2, "set": {"voice": "blood"}}
+    }]
+   ],
+   "rules": [
+    {"if": {"what": ["sound"]}, "only": {"clip": ["look", "stand", "search", "torch", "wait"]}},
+    {"if": {"what": ["body"]}, "only": {"clip": ["look", "inspect", "poke", "kneel", "stand", "cry", "sad"]}},
+    {"if": {"what": ["blood"]}, "only": {"clip": ["inspect", "look", "poke", "search"]}},
+    {"if": {"what": ["police"]}, "only": {"clip": ["look", "stand", "wait", "point"]}},
+    {"if": {"what": ["crowd"]}, "only": {"clip": ["look", "stand", "tell"]}},
+    {"if": {"voice": ["body"]}, "only": {"what": ["body"]}},
+    {"if": {"voice": ["blood"]}, "only": {"what": ["blood"]}}
+   ]},
+
+  {"id": "help", "exec": "tend", "modes": ["danger", "alert", "after"], "w": 1.0,
+   "s": [["injured_near", "rise", 0.0, 0.5], ["threat_near", "fall", 0.5, 0.85, 0.1], ["bystanders", "fall", 0.0, 1.0, 0.25]],
+   "t": {"kind": 1.0, "brave": 0.5, "loyal": 0.3},
+   "fixed": {"target": "injured", "dur": [20, 30], "then": "next"},
+   "axes": [
+    ["who", {
+     "mate": {"w": 3.0, "s": [["mate_hurt", "is"]], "set": {"look": "mate"}},
+     "stranger": {"w": 1.0, "s": [["mate_hurt", "not"]], "set": {"look": "other"}},
+     "group": {"w": 1.5, "s": [["in_group", "is"], ["mate_hurt", "not"]], "set": {"look": "group"}}
+    }],
+    ["gait", {
+     "run": {"w": 1.0, "set": {"gait": "run"}},
+     "hurry": {"w": 0.6, "s": [["threat_known", "not", 0.3]], "set": {"gait": "walk_quick"}},
+     "creep": {"w": 0.5, "s": [["threat_known", "is"]], "t": {"calm": 0.6}, "set": {"gait": "creep"}}
+    }],
+    ["aid", {
+     "press": {"w": 1.0, "set": {"clip": "kneel"}},
+     "comfort": {"w": 0.7, "t": {"kind": 0.6}, "set": {"clip": "kneel", "exec": "comfort"}},
+     "phone_ambulance": {"w": 0.6, "t": {"calm": 0.6}, "set": {"clip": "dial"}},
+     "wave_for_help": {"w": 0.5, "t": {"social": 0.6}, "set": {"clip": "traffic"}},
+     "stand_guard": {"w": 0.4, "t": {"brave": 0.8}, "set": {"clip": "guard"}}
+    }],
+    ["voice", {
+     "patching": {"w": 1.0, "set": {"voice": "patching"}},
+     "stranger": {"w": 0.8, "set": {"voice": "help_stranger"}},
+     "silent": {"w": 0.4, "set": {"voice": ""}}
+    }]
+   ]},
+
+  {"id": "hover", "exec": "approach", "modes": ["after", "alert"], "w": 0.6,
+   "s": [["injured_near", "rise", 0.0, 0.5], ["bystanders", "rise", 0.0, 0.4, 0.3]],
+   "t": {"kind": -0.4, "nosy": 0.6, "brave": -0.3},
+   "fixed": {"target": "injured", "dur": [8, 18], "then": "next", "gait": "walk_careful", "look": "other"},
+   "axes": [
+    ["clip", {
+     "look": {"w": 1.0, "set": {"clip": "look"}},
+     "wait": {"w": 0.7, "set": {"clip": "wait"}},
+     "stand": {"w": 0.7, "set": {"clip": "stand"}},
+     "scared": {"w": 0.5, "set": {"clip": "scared"}},
+     "texting": {"w": 0.6, "t": {"phone": 0.7}, "set": {"clip": "phone_b"}}
+    }],
+    ["voice", {
+     "gawk": {"w": 1.0, "set": {"voice": "gawk"}},
+     "crowd": {"w": 0.8, "set": {"voice": "crowd"}},
+     "silent": {"w": 0.8, "set": {"voice": ""}}
+    }],
+    ["near", {
+     "close": {"w": 0.6, "set": {"near": "close"}},
+     "far": {"w": 1.0, "set": {"near": "mid"}}
+    }]
+   ]},
+
+  {"id": "group", "exec": "group", "modes": ["danger"], "ctx": ["danger", "group", "next", "auto", "alert"], "w": 1.3,
+   "s": [["in_group", "is"], ["fear", "rise", 0.2, 0.8, 0.2]],
+   "t": {"social": 0.8, "loyal": 0.8},
+   "fixed": {"dur": [8, 15], "then": "next"},
+   "axes": [
+    ["action", {
+     "flee_together": {"w": 1.4, "set": {"exec": "group_flee", "target": "away", "gait": "run"}},
+     "huddle": {"w": 0.6, "s": [["threat_near", "fall", 0.3, 0.8]], "set": {"exec": "group_huddle", "target": "cover", "clip": "cower", "gait": "run"}},
+     "shield": {"w": 0.5, "s": [["threat_near", "rise", 0.4, 0.9]], "t": {"brave": 0.9}, "set": {"exec": "group_shield", "target": "here", "clip": "guard"}},
+     "argue_what_to_do": {"w": 0.4, "s": [["threat_near", "fall", 0.2, 0.6]], "set": {"exec": "group_argue", "target": "here", "clip": "argue"}},
+     "search_missing": {"w": 0.8, "s": [["group_missing", "is"]], "t": {"loyal": 0.8}, "set": {"exec": "group_search", "target": "group", "gait": "search_walk", "clip": "search"}},
+     "wait_for_them": {"w": 0.5, "s": [["group_missing", "is"]], "set": {"exec": "group_wait", "target": "cover", "clip": "wait", "gait": "walk_quick"}}
+    }],
+    ["role", {
+     "leader": {"w": 1.0, "s": [["leader", "is"]], "set": {"look": "group"}},
+     "follower": {"w": 1.0, "s": [["leader", "not"]], "set": {"look": "leader"}}
+    }],
+    ["relation", {
+     "couple": {"w": 1.0, "s": [["rel_couple", "is"]], "set": {"near": "couple"}},
+     "friends": {"w": 1.0, "s": [["rel_friends", "is"]], "set": {"near": "friends"}},
+     "workmates": {"w": 1.0, "s": [["rel_cowork", "is"]], "set": {"near": "cowork"}},
+     "family": {"w": 1.0, "s": [["rel_family", "is"]], "set": {"near": "family"}}
+    }],
+    ["voice", {
+     "call_name": {"w": 1.0, "set": {"voice": "mate_run"}},
+     "warn": {"w": 0.6, "set": {"voice": "warn"}},
+     "panic": {"w": 0.7, "set": {"voice": "panic"}},
+     "silent": {"w": 0.5, "set": {"voice": ""}}
+    }]
+   ],
+   "rules": [{"if": {"role": ["follower"]}, "only": {"voice": ["panic", "silent", "call_name"]}}]},
+
+  {"id": "police", "exec": "approach", "modes": ["danger", "after"], "w": 0.5,
+   "s": [["police", "is"], ["police_near", "is", 0.3]],
+   "t": {"calm": 0.6, "social": 0.5},
+   "fixed": {"target": "police", "dur": [4, 10], "then": "next", "look": "other"},
+   "axes": [
+    ["what", {
+     "run_to_them": {"w": 1.0, "s": [["fear", "rise", 0.4, 0.9]], "set": {"clip": "scared", "near": "close"}},
+     "point_out_shooter": {"w": 0.8, "s": [["threat_known", "is"]], "set": {"clip": "point", "look": "threat", "near": "close"}},
+     "give_statement": {"w": 0.8, "s": [["quiet", "rise", 0.3, 0.8]], "set": {"clip": "explain", "near": "close"}},
+     "comply": {"w": 0.5, "s": [["police_near", "is"]], "set": {"clip": "hands_up", "near": "mid"}},
+     "argue_with_them": {"w": 0.3, "t": {"temper": 0.9}, "set": {"clip": "argue", "near": "close"}}
+    }],
+    ["voice", {
+     "warn": {"w": 1.0, "set": {"voice": "warn"}},
+     "panic": {"w": 0.7, "s": [["fear", "rise", 0.5, 0.9]], "set": {"voice": "panic"}},
+     "crowd": {"w": 0.5, "set": {"voice": "crowd"}},
+     "silent": {"w": 0.5, "set": {"voice": ""}}
+    }],
+    ["gait", {
+     "run": {"w": 1.0, "s": [["fear", "rise", 0.4, 0.8, 0.2]], "set": {"gait": "run"}},
+     "walk": {"w": 0.8, "s": [["fear", "fall", 0.4, 0.8, 0.2]], "set": {"gait": "walk_quick"}}
+    }]
+   ]},
+
+  {"id": "barricade", "exec": "barricade", "modes": ["danger"], "w": 0.8,
+   "s": [["indoors", "is"], ["threat_near", "fall", 0.6, 0.9, 0.1]],
+   "t": {"brave": 0.3, "calm": 0.4, "homebody": 0.5},
+   "fixed": {"target": "door", "dur": [8, 20], "then": "next", "look": "threat", "gait": "run"},
+   "axes": [
+    ["how", {
+     "push_furniture": {"w": 1.0, "set": {"clip": "box_carry"}},
+     "hold_the_door": {"w": 0.8, "t": {"brave": 0.6}, "set": {"clip": "guard"}},
+     "lock_and_kneel": {"w": 0.7, "set": {"clip": "kneel", "look": "ground"}}
+    }],
+    ["voice", {
+     "hiding": {"w": 1.0, "set": {"voice": "hiding"}},
+     "panic": {"w": 0.6, "set": {"voice": "panic"}},
+     "silent": {"w": 0.8, "set": {"voice": ""}}
+    }],
+    ["with", {
+     "alone": {"w": 1.0, "s": [["mate_near", "not"]], "set": {"exec": "barricade"}},
+     "with_housemate": {"w": 1.0, "s": [["mate_near", "is"]], "set": {"exec": "barricade_both"}}
+    }]
+   ]},
+
+  {"id": "recognise", "exec": "act", "modes": ["calm", "after", "alert"], "ctx": ["recognise", "auto", "next"], "w": 1.5,
+   "s": [["recognised", "is"], ["threat_seen", "is"], ["gun_seen", "not"]],
+   "t": {"nosy": 0.3},
+   "fixed": {"dur": [4, 9], "then": "next"},
+   "axes": [
+    ["what", {
+     "cross_away": {"w": 1.0, "set": {"exec": "flee", "target": "away", "gait": "walk_quick", "look": "back"}},
+     "stare": {"w": 0.8, "set": {"clip": "look", "look": "player"}},
+     "whisper_to_friend": {"w": 0.7, "s": [["mate_near", "is"]], "set": {"clip": "explain", "look": "mate"}},
+     "point_them_out": {"w": 0.5, "t": {"temper": 0.6}, "set": {"clip": "point", "look": "player"}},
+     "quietly_call": {"w": 0.6, "t": {"calm": 0.6}, "set": {"exec": "call", "clip": "phone", "look": "player"}},
+     "hurry_home": {"w": 0.6, "s": [["has_home", "is"]], "set": {"exec": "flee", "target": "home", "gait": "walk_quick", "look": "ahead"}}
+    }],
+    ["voice", {
+     "bloody": {"w": 1.0, "s": [["bloody_player", "rise", 0.1, 0.4, 0.2]], "set": {"voice": "bloody_you"}},
+     "gawk": {"w": 0.7, "set": {"voice": "gawk"}},
+     "silent": {"w": 1.0, "set": {"voice": ""}}
+    }]
+   ]}
+ ]
+}

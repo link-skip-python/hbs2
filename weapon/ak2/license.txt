@@ -1,0 +1,11 @@
+Model Information:
+* title:	AK-47(Disassembly of weapons)
+* source:	https://sketchfab.com/3d-models/ak-47disassembly-of-weapons-a1a1750320864923884608db5dc0ea33
+* author:	skartemka (https://sketchfab.com/skartemka)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "AK-47(Disassembly of weapons)" (https://sketchfab.com/3d-models/ak-47disassembly-of-weapons-a1a1750320864923884608db5dc0ea33) by skartemka (https://sketchfab.com/skartemka) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -92,3 +92,21 @@ Built from 100 answers (Dec 2026). The Unreal version is archived in `archive/un
 - Private GitHub repo for this project (LFS for big files).
 - **Build order: gore and the gun first**, then look / city, people, cars, police.
 - Screenshots + playable .exe at each milestone.
+
+## Graphics answers (130-question round, Jan 2027) — these override older lines above where they clash
+- Speed: 60 fps, DLSS Quality + DLSS frame gen kept on. If too heavy, cut shadows first. Precompile shaders at start. Smooth dither LOD fades. Medium sharpening.
+- Surfaces (FIRST TO BUILD): parallax bumps on every surface type; real blade grass out to ~30 m that bends, takes blood, burns, flattens from explosions; sun makes leaves/grass glow.
+- City: lived-in, current style, all street props (breakable, debris fades), facade detail, a few wires, leafy trees, blowing leaves/paper/flags, all wall materials, CC0 decals (dirt, cracks, graffiti, markings), some tags. Bullet holes + blood fade quickly. Rust/edge wear on metal, smudges on glass. Steam from manholes, moths at lamps.
+- Puddles everywhere: rippled by bullets/steps/rain/drips, tinted by blood.
+- Reflections: shiny floors slightly blurry; shop windows see-in, crack then shatter into lots of shards; full body in reflections; dark tinted towers. No bathroom mirrors.
+- Volumetrics: heavy always, all beam types, warm haze, dust in beams (indoors too), distance haze. Muzzle/flamer/explosions/blood mist show in haze; bullets cut swirls through smoke. Heat shimmer from fire, explosions, barrels, hot roads.
+- Lighting: sharp-near/soft-far shadows, contact shadows, realistic AO, best GI. Muzzle flash, explosions and flickering fire cast light WITH shadows. Neon casts coloured light. Night lights: shadows only nearby. Player casts a shadow.
+- Look: natural film grade, chromatic aberration, subtle DOF always, no motion blur, bright sun, eye adaptation, subtle bloom, moving 3D clouds, no cloud shadows, time frozen. No HDR output; brightness setup screen at first start.
+- Night: moon + few stars, orange city glow on clouds, neon, lit windows, flickering lights, traffic lights.
+- Weather: rain, fog, storm, snow. Full wet look; rain streaks lit by lamps, distance rain mist, rain running down glass (no lens drops). Snow footprints, blood on snow, breath. Lightning with shadows.
+- People: pore + subsurface skin, wet shiny eyes, expressions, simple hair, clothes wrinkles + bullet holes, clothes soak blood, get wet/sooty.
+- Gore look: dark realistic blood that dries darker, shiny fresh pools, wall splats drip down, blood on screen when close, skin/fat/muscle/bone wound layers.
+- FX: good flipbook fire, smoke ~10 s lit by fire/lamps, scorch marks fade slowly, concrete dust+chips, bouncing metal sparks, casings bounce then vanish, bright tracers. No kicked-up dust, skid marks or wet footprints.
+- Guns: wear, reflections, heat/smoke, dirt/blood. Real PGO-7 scope picture. Gun uses world FOV.
+- Interiors: fully furnished, steady shootable lights.
+- Cars: moving traffic, simple paint, damage = bullet holes + glass; shot cars leak fuel with sheen that can ignite.

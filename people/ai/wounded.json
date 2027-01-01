@@ -1,0 +1,100 @@
+{
+ "_comment": "What the wounded do, by where they are hit (the hand on the wound is placed by npc.gd _hold_at) and how well they can still move. 'pain' and 'help' are resolved by people/brain.gd: hurt_arm / hurt_leg / hurt, and help_friend (with their friend near) / help_alone.",
+ "families": [
+
+  {"id": "wounded_move", "exec": "wounded_move", "modes": ["wounded"], "w": 1.4,
+   "s": [["wounded", "is"], ["hp", "rise", 0.05, 0.3, 0.2]],
+   "t": {"brave": -0.2},
+   "fixed": {"dur": [6, 12], "then": "next"},
+   "axes": [
+    ["wound", {
+     "arm_L": {"s": [["w_arm", "is"], ["w_left", "is"]], "set": {"wound": "arm_L"}},
+     "arm_R": {"s": [["w_arm", "is"], ["w_left", "not"]], "set": {"wound": "arm_R"}},
+     "leg_L": {"s": [["w_leg", "is"], ["w_left", "is"]], "set": {"wound": "leg_L"}},
+     "leg_R": {"s": [["w_leg", "is"], ["w_left", "not"]], "set": {"wound": "leg_R"}},
+     "belly": {"s": [["w_belly", "is"]], "set": {"wound": "belly"}},
+     "chest": {"s": [["w_chest", "is"]], "set": {"wound": "chest"}},
+     "neck": {"s": [["w_neck", "is"]], "set": {"wound": "neck"}},
+     "head": {"s": [["w_head", "is"]], "set": {"wound": "head"}}
+    }],
+    ["to", {
+     "cover": {"w": 1.0, "s": [["threat_known", "is", 0.3]], "t": {"calm": 0.5}, "set": {"target": "cover"}},
+     "away": {"w": 1.0, "s": [["threat_near", "rise", 0.0, 0.6, 0.3]], "set": {"target": "away"}},
+     "people": {"w": 0.8, "s": [["alone", "not", 0.3]], "t": {"social": 0.6}, "set": {"target": "people", "near": "close"}},
+     "mate": {"w": 1.5, "s": [["mate_near", "is"]], "set": {"target": "mate", "near": "friends"}},
+     "police": {"w": 1.2, "s": [["police", "is"]], "set": {"target": "police", "near": "close"}},
+     "home": {"w": 0.8, "s": [["has_home", "is"]], "t": {"homebody": 0.6}, "set": {"target": "home"}}
+    }],
+    ["gait", {
+     "run": {"w": 1.0, "s": [["crawling", "not"], ["panic", "rise", 0.0, 0.6, 0.3]], "set": {"gait": "run"}},
+     "hurry": {"w": 0.7, "s": [["crawling", "not"]], "set": {"gait": "walk_quick"}},
+     "stagger": {"w": 0.8, "s": [["crawling", "not"]], "set": {"gait": "scared"}},
+     "limp": {"w": 1.0, "s": [["crawling", "not"], ["bleeding", "fall", 0.6, 1.0, 0.3]], "set": {"gait": "limp"}},
+     "drag_leg": {"w": 0.9, "s": [["crawling", "not"], ["mobile", "fall", 0.3, 0.7, 0.3]], "set": {"gait": "drag_leg"}},
+     "hunched": {"w": 1.0, "s": [["crawling", "not"]], "set": {"gait": "hold_belly"}},
+     "bent_over": {"w": 0.5, "s": [["crawling", "not"], ["hp", "fall", 0.3, 0.8, 0.2]], "set": {"gait": "walk_old"}},
+     "dazed": {"w": 1.0, "s": [["crawling", "not"]], "set": {"gait": "drunk_a"}},
+     "reeling": {"w": 0.7, "s": [["crawling", "not"]], "set": {"gait": "drunk_b"}},
+     "crawl": {"w": 1.0, "s": [["crawling", "is"]], "set": {"gait": "crawl"}}
+    }],
+    ["voice", {
+     "pain": {"w": 1.0, "set": {"voice": "pain"}},
+     "dying": {"w": 0.8, "s": [["hp", "fall", 0.2, 0.6, 0.1], ["bleeding", "rise", 0.0, 0.5, 0.3]], "set": {"voice": "dying"}},
+     "help": {"w": 0.9, "set": {"voice": "help"}},
+     "silent": {"w": 0.5, "t": {"stoic": 0.8}, "set": {"voice": ""}},
+     "scream": {"w": 0.5, "s": [["panic", "rise", 0.3, 0.9]], "set": {"voice": "scream"}}
+    }]
+   ],
+   "rules": [
+    {"if": {"wound": ["arm_L", "arm_R"]}, "only": {"gait": ["run", "hurry", "stagger", "crawl"]}},
+    {"if": {"wound": ["leg_L", "leg_R"]}, "only": {"gait": ["limp", "drag_leg", "crawl"]}},
+    {"if": {"wound": ["belly"]}, "only": {"gait": ["hunched", "stagger", "crawl"]}},
+    {"if": {"wound": ["chest"]}, "only": {"gait": ["hunched", "stagger", "bent_over", "crawl"]}},
+    {"if": {"wound": ["neck"]}, "only": {"gait": ["hunched", "crawl"]}},
+    {"if": {"wound": ["head"]}, "only": {"gait": ["dazed", "reeling", "stagger", "crawl"]}}
+   ]},
+
+  {"id": "wounded_stay", "exec": "wounded_stay", "modes": ["wounded"], "w": 0.9,
+   "s": [["wounded", "is"]],
+   "t": {"brave": -0.3},
+   "fixed": {"dur": [6, 12], "then": "next", "target": "here"},
+   "axes": [
+    ["wound", {
+     "arm_L": {"s": [["w_arm", "is"], ["w_left", "is"]], "set": {"wound": "arm_L"}},
+     "arm_R": {"s": [["w_arm", "is"], ["w_left", "not"]], "set": {"wound": "arm_R"}},
+     "leg_L": {"s": [["w_leg", "is"], ["w_left", "is"]], "set": {"wound": "leg_L"}},
+     "leg_R": {"s": [["w_leg", "is"], ["w_left", "not"]], "set": {"wound": "leg_R"}},
+     "belly": {"s": [["w_belly", "is"]], "set": {"wound": "belly"}},
+     "chest": {"s": [["w_chest", "is"]], "set": {"wound": "chest"}},
+     "neck": {"s": [["w_neck", "is"]], "set": {"wound": "neck"}},
+     "head": {"s": [["w_head", "is"]], "set": {"wound": "head"}}
+    }],
+    ["do", {
+     "call_kneeling": {"w": 1.0, "s": [["crawling", "not"]], "set": {"clip": "kneel", "look": "around"}},
+     "call_standing": {"w": 0.6, "s": [["crawling", "not"], ["mobile", "rise", 0.4, 0.9]], "set": {"clip": "stand", "look": "around"}},
+     "press_wound": {"w": 1.0, "s": [["crawling", "not"], ["bleeding", "rise", 0.0, 0.4, 0.3]], "t": {"calm": 0.6}, "set": {"clip": "kneel", "look": "ground"}},
+     "beg": {"w": 1.2, "s": [["crawling", "not"], ["threat_near", "rise", 0.7, 0.95]], "set": {"exec": "beg", "clip": "hands_up", "look": "threat"}},
+     "plead_kneeling": {"w": 1.0, "s": [["crawling", "not"], ["threat_near", "rise", 0.7, 0.95]], "set": {"clip": "kneel", "look": "threat"}},
+     "shock": {"w": 0.8, "s": [["crawling", "not"], ["shock", "rise", 0.3, 0.9, 0.2]], "t": {"stoic": -0.6}, "set": {"clip": "freeze", "look": "ground"}},
+     "tremble": {"w": 0.7, "s": [["crawling", "not"], ["hp", "fall", 0.3, 0.8, 0.2]], "set": {"clip": "cold", "look": "around"}},
+     "stare": {"w": 0.5, "s": [["crawling", "not"], ["shock", "rise", 0.4, 1.0]], "set": {"clip": "stand", "look": "ground"}},
+     "collapse": {"w": 0.6, "s": [["hp", "fall", 0.1, 0.45], ["bleeding", "rise", 0.1, 0.6, 0.2]], "set": {"exec": "collapse", "clip": "faint"}},
+     "call_from_ground": {"w": 1.0, "s": [["crawling", "is"]], "set": {"exec": "crawl_stay", "clip": "crawl", "look": "around"}}
+    }],
+    ["voice", {
+     "pain": {"w": 1.0, "set": {"voice": "pain"}},
+     "dying": {"w": 0.8, "s": [["hp", "fall", 0.2, 0.6, 0.1]], "set": {"voice": "dying"}},
+     "help": {"w": 1.0, "set": {"voice": "help"}},
+     "silent": {"w": 0.4, "t": {"stoic": 0.8}, "set": {"voice": ""}},
+     "scream": {"w": 0.4, "s": [["panic", "rise", 0.3, 0.9]], "set": {"voice": "scream"}},
+     "beg": {"w": 1.2, "set": {"voice": "beg"}}
+    }]
+   ],
+   "rules": [
+    {"if": {"voice": ["beg"]}, "only": {"do": ["beg", "plead_kneeling"]}},
+    {"if": {"do": ["beg", "plead_kneeling"]}, "only": {"voice": ["beg", "pain", "silent"]}},
+    {"if": {"do": ["collapse"]}, "only": {"voice": ["dying", "silent"]}},
+    {"if": {"do": ["press_wound", "stare", "shock"]}, "not": {"voice": ["scream"]}}
+   ]}
+ ]
+}

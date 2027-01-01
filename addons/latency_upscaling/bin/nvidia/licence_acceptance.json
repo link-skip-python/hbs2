@@ -1,0 +1,15 @@
+{
+ "accepted_by": "the developer (in chat)",
+ "when": "2026-12-18T21:28:56",
+ "how": "told Claude 'YES I ACCEPT ALL FORMS OF licences'",
+ "licences": [
+  {
+   "name": "NVIDIA RTX SDKs licence (the DLSS runtime: nvngx_dlss.dll and nvngx_dlssg.dll)",
+   "accepted": true
+  },
+  {
+   "name": "Streamline licence (MIT, sl.*.dll)",
+   "accepted": false
+  }
+ ]
+}
