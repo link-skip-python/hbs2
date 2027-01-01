@@ -10,6 +10,8 @@ run/main_scene="res://start.tscn"
 
 [autoload]
 
+DataPack="*res://datapack.gd"
+
 Settings="*res://settings.gd"
 Net="*res://net/net.gd"
 Pad="*res://pad.gd"
